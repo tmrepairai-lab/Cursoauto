@@ -1,6 +1,6 @@
 # Notas para continuar
 
-Estado a 14/12/2026, ao fim da tarde. Lê isto antes de mexer no manual.
+Estado a 14/12/2026, 18h45. Lê isto antes de mexer no manual.
 
 ## O que é este repositório
 
@@ -27,20 +27,18 @@ py build.py artifact
 
 Depois copiar o conteúdo de `manual/dist/` para a raiz do repositório (substitui `index.html`, `css/`, `js/`, `img/`) e fazer commit.
 
-## O que estava a meio
+## O que e## O que falta
 
-1. **Nível 5 (16 lições)**: as lições estão escritas, mas o redator ainda estava a fechar a lista de imagens; `manual/imagens/n5.json` pode não existir. As lições do N5 aparecem sem fotografias até haver manifesto. Verificar se alguma lição do N5 referencia `commons:` sem manifesto.
-2. **Nível 4**: o manifesto `n4.json` chegou depois do primeiro download; faltam descarregar as fotografias do N4 e algumas do N2. Correr `py baixar_imagens.py` e voltar a gerar.
-3. **Fotografias que o Wikimedia recusou (429)**: correr de novo `baixar_imagens.py` mais tarde. Imagens sem ficheiro são simplesmente omitidas pelo build.
-4. **6.6–6.9 sem fotografias**: o Commons esteve bloqueado para esse redator; só tem diagramas. Opcional: acrescentar 1–2 imagens por lição (JTAG, pinça SOIC, chave com transponder, Speeduino).
-5. **Lições sem secção de vídeos** (intencional): 2.3.5, 6.6.4, 6.9.2.
-6. **Revisão humana pendente**: cada redator marcou no texto o que não conseguiu confirmar («confirma no datasheet», «relatado pela comunidade», «a confirmar»). Vale a pena uma leitura crítica, sobretudo no N6 e nos números de lei/fiscalidade do 6.9.
-7. **Publicar**:
-   - artifact do claude.ai «Curso de eletrónica automóvel» (slug `3d397d1c-4de8-4e88-b423-2be8d5883bea`): republicar com os ficheiros de `manual/dist/` (modo replace) e capacidades `db` + `assets` + `downloads`. O manual guarda as lidas em `lidas/<id-com-hífenes>`, o material em `material/n<nível>` e a última lição em `state/leitura`.
-   - ficheiro único para enviar: `py build.py single Manual-eletronica-automovel.html` (usa imagens remotas; precisa de internet para as fotos).
-8. **Visibilidade**: este repositório estava a passar a privado (faltava a confirmação por email no GitHub). Privado no plano gratuito ⇒ o GitHub Pages deixa de funcionar.
+Feito: 128 lições escritas (cerca de 322 mil palavras), 117 diagramas, 105 das 118 fotografias do Commons, artifact do claude.ai atualizado («Manual de eletrónica automóvel», slug `3d397d1c-4de8-4e88-b423-2be8d5883bea`) e ficheiro único gerado.
 
-## Para retomar com o Claude
+1. **13 fotografias recusadas pelo Wikimedia (erro 429)**: Bad_cap_PS, Alternator1, CrocodileClamponBattery, fusíveis de encaixe, pinça HIOKI, LambdasondeRB, MAF VAG-Pierburg, turbo de geometria variável, Chipbond, wire bonds MD6100, Xenonlamp e mais duas. Correr `py baixar_imagens.py` mais tarde (num dia diferente, de preferência), voltar a gerar e copiar `manual/dist/` para a raiz. Até lá estas imagens são simplesmente omitidas.
+2. **Nível 5 sem fotografias**: o redator não chegou a fazer o manifesto `n5.json`. As lições têm diagramas e vídeos. Opcional: acrescentar 1–2 fotografias por lição (sondas de corrente, osciloscópio automóvel, medição de injetores).
+3. **6.6–6.9 sem fotografias**: só diagramas. Opcional: pinça SOIC, JTAG, chave com transponder.
+4. **Lições sem secção de vídeos** (intencional): 2.3.5, 6.6.4, 6.9.2.
+5. **Revisão humana**: os redatores deixaram no texto avisos como «confirma no datasheet», «relatado pela comunidade» ou «a confirmar». Rever sobretudo o N6 e os valores de lei e fiscalidade do 6.9. No N4 ficaram também por confirmar: injetores piezo ou solenoide por variante EA189, códigos de componentes VAG, resistências LSU 4.2/4.9, valores de ralenti.
+6. **Visibilidade**: o repositório estava a passar a privado (faltava a confirmação por email no GitHub). Privado no plano gratuito ⇒ o GitHub Pages deixa de funcionar.
+
+tomar com o Claude
 
 Diz: «continua o manual a partir de NOTAS.md no repositório Cursoauto». O trabalho foi feito num clone em `Cursoauto-repo`; numa máquina nova, clona `https://github.com/tmrepairai-lab/Cursoauto` e abre a sessão nessa pasta.
 

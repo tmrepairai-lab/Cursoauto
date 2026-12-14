@@ -7,9 +7,9 @@
     <rect x="575" y="50" width="160" height="90" rx="6"/>
   </g>
   <g stroke="var(--acc)" stroke-width="2" fill="none">
-    <polyline points="182,95 202,95 196,89 M202,95 196,101"/>
-    <polyline points="367,95 387,95 381,89 M387,95 381,101"/>
-    <polyline points="552,95 572,95 566,89 M572,95 566,101"/>
+    <path d="M182,95 L202,95 L196,89 M202,95 L196,101"/>
+    <path d="M367,95 L387,95 L381,89 M387,95 L381,101"/>
+    <path d="M552,95 L572,95 L566,89 M572,95 L566,101"/>
   </g>
   <g font-size="14" font-family="inherit" fill="currentColor">
     <text x="32" y="76">1. Fotografar e</text><text x="32" y="96">retirar o trinco</text><text x="32" y="116">secundário (TPA)</text>
