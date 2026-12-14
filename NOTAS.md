@@ -65,4 +65,7 @@ Revisão do manual do ponto de vista de um reparador de ECUs e eletrónica autom
    - imagens duplicadas (`img/` e `manual/img/`, ~36 MB): gerar a raiz no build e pô-la no `.gitignore`, ou deixar de versionar uma das cópias;
    - visibilidade: o repositório está **público**. Se passar a privado no plano gratuito, o GitHub Pages deixa de funcionar. Decidir.
 
-Ordem sugerida: 1 e 2 primeiro, depois 5.
+9. **Pesquisa dentro do HTML**: tudo o que for acrescentado (incluindo as tabelas dos pontos 2 e 3 e os casos do ponto 5) tem de ser encontrável pela pesquisa do site. Verificar se a pesquisa atual (`src/manual.js`) procura no texto completo das lições, nas tabelas e nas legendas, e não só nos títulos; se não procurar, alargá-la. Testar com termos como «SID807», «CJ945», «Marelli» e «boot».
+10. **Também no repositório `conhecimento-eletronica`, fora do HTML**: o mesmo conteúdo deve ficar disponível em Markdown simples no repositório `tmrepairai-lab/conhecimento-eletronica` (base de conhecimento de eletrónica), para consultar e pesquisar sem abrir o site. Antes de copiar, ver a estrutura desse repositório e seguir a organização que lá existe. Ideal: um passo no `build.py` (ou um script à parte) que exporta as lições e as tabelas novas para lá, para as duas versões não se desencontrarem.
+
+Ordem sugerida: 1 e 2 primeiro, depois 5. Os pontos 9 e 10 aplicam-se a tudo o que for feito.
