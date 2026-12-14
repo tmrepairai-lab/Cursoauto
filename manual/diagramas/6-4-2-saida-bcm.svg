@@ -1,0 +1,36 @@
+<svg viewBox="0 0 760 360" xmlns="http://www.w3.org/2000/svg">
+  <text x="30" y="30" font-size="14" font-family="inherit" fill="currentColor">Saída high-side</text>
+  <line x1="40" y1="60" x2="720" y2="60" stroke="currentColor" stroke-width="2"/>
+  <text x="40" y="52" font-size="13" font-family="inherit" fill="currentColor">+30 (fusível)</text>
+  <rect x="80" y="90" width="120" height="60" rx="6" fill="var(--panel)" stroke="currentColor"/>
+  <text x="140" y="125" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">Micro</text>
+  <rect x="280" y="80" width="170" height="80" rx="6" fill="none" stroke="var(--acc)" stroke-width="2"/>
+  <text x="365" y="112" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">Interruptor high-side</text>
+  <text x="365" y="132" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">inteligente</text>
+  <line x1="365" y1="60" x2="365" y2="80" stroke="currentColor" stroke-width="2"/>
+  <line x1="200" y1="110" x2="280" y2="110" stroke="currentColor" stroke-width="2"/>
+  <text x="240" y="102" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">IN</text>
+  <line x1="280" y1="140" x2="200" y2="140" stroke="currentColor" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="240" y="160" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">sense</text>
+  <line x1="450" y1="120" x2="560" y2="120" stroke="currentColor" stroke-width="2"/>
+  <text x="505" y="112" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">OUT</text>
+  <circle cx="590" cy="120" r="28" fill="none" stroke="currentColor" stroke-width="2"/>
+  <line x1="570" y1="100" x2="610" y2="140" stroke="currentColor"/>
+  <line x1="610" y1="100" x2="570" y2="140" stroke="currentColor"/>
+  <text x="590" y="172" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">lâmpada 21 W</text>
+  <line x1="618" y1="120" x2="680" y2="120" stroke="currentColor" stroke-width="2"/>
+  <line x1="680" y1="120" x2="680" y2="150" stroke="currentColor" stroke-width="2"/>
+  <line x1="665" y1="150" x2="695" y2="150" stroke="currentColor" stroke-width="2"/>
+  <text x="30" y="225" font-size="14" font-family="inherit" fill="currentColor">Entrada de interruptor</text>
+  <line x1="80" y1="250" x2="80" y2="270" stroke="currentColor" stroke-width="2"/>
+  <text x="90" y="262" font-size="13" font-family="inherit" fill="currentColor">+5 V ou +12 V comutado</text>
+  <rect x="70" y="270" width="20" height="40" fill="none" stroke="var(--acc)" stroke-width="2"/>
+  <text x="100" y="295" font-size="13" font-family="inherit" fill="currentColor">pull-up (corrente de molhagem)</text>
+  <line x1="80" y1="310" x2="80" y2="330" stroke="currentColor" stroke-width="2"/>
+  <line x1="80" y1="330" x2="420" y2="330" stroke="currentColor" stroke-width="2"/>
+  <text x="250" y="322" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">para o micro (filtro RC)</text>
+  <line x1="420" y1="330" x2="460" y2="310" stroke="currentColor" stroke-width="2"/>
+  <line x1="470" y1="330" x2="520" y2="330" stroke="currentColor" stroke-width="2"/>
+  <line x1="505" y1="340" x2="535" y2="340" stroke="currentColor" stroke-width="2"/>
+  <text x="560" y="335" font-size="13" font-family="inherit" fill="currentColor">interruptor da porta à massa</text>
+</svg>

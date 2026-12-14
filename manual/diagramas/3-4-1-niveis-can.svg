@@ -1,0 +1,19 @@
+<svg viewBox="0 0 760 270" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="26" font-size="15" font-family="inherit" fill="currentColor">Níveis típicos no CAN de alta velocidade (ISO 11898-2), osciloscópio com massa no chassis</text>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="20" y="74">3,5 V</text><text x="20" y="124">2,5 V</text><text x="20" y="174">1,5 V</text>
+  </g>
+  <g stroke="currentColor" stroke-width="1" stroke-dasharray="3 5">
+    <line x1="70" y1="70" x2="740" y2="70"/><line x1="70" y1="120" x2="740" y2="120"/><line x1="70" y1="170" x2="740" y2="170"/>
+  </g>
+  <polyline fill="none" stroke="var(--acc)" stroke-width="3" points="70,118 200,118 200,70 330,70 330,118 420,118 420,70 480,70 480,118 740,118"/>
+  <polyline fill="none" stroke="currentColor" stroke-width="3" points="70,122 200,122 200,170 330,170 330,122 420,122 420,170 480,170 480,122 740,122"/>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="90" y="105">recessivo (1)</text>
+    <text x="215" y="60">dominante (0): CAN-H sobe</text>
+    <text x="215" y="192">dominante (0): CAN-L desce</text>
+    <text x="560" y="105">recessivo</text>
+    <text x="40" y="230">Recessivo: ambos a cerca de 2,5 V, diferença próxima de 0 V.</text>
+    <text x="40" y="250">Dominante: diferença de cerca de 2 V. O recetor só olha para a diferença CAN-H − CAN-L.</text>
+  </g>
+</svg>

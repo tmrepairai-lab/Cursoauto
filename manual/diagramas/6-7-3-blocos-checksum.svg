@@ -1,0 +1,24 @@
+<svg viewBox="0 0 760 360" xmlns="http://www.w3.org/2000/svg">
+  <text x="380" y="24" text-anchor="middle" font-size="15" font-family="inherit" fill="currentColor">Integridade da flash: blocos, CRC e assinatura (conceito)</text>
+  <rect x="40" y="50" width="300" height="50" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="190" y="80" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">Bootloader (protegido)</text>
+  <rect x="40" y="100" width="300" height="80" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="190" y="135" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">Programa</text>
+  <text x="190" y="158" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">CRC bloco 1 · CRC bloco 2</text>
+  <rect x="40" y="180" width="300" height="70" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="190" y="210" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">Calibração</text>
+  <text x="190" y="232" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">CRC bloco 3</text>
+  <rect x="40" y="250" width="300" height="40" fill="none" stroke="var(--acc)" stroke-width="2"/>
+  <text x="190" y="275" text-anchor="middle" font-size="13" font-family="inherit" fill="var(--acc)">Assinatura (gerações recentes)</text>
+  <rect x="40" y="300" width="300" height="40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="190" y="325" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">Flash de dados: cópias + contadores</text>
+  <rect x="430" y="80" width="300" height="200" rx="6" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="580" y="106" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">No arranque, o bootloader:</text>
+  <text x="450" y="136" font-size="13" font-family="inherit" fill="currentColor">1 calcula os CRC dos blocos</text>
+  <text x="450" y="160" font-size="13" font-family="inherit" fill="currentColor">2 verifica a assinatura (se existir)</text>
+  <text x="450" y="184" font-size="13" font-family="inherit" fill="currentColor">3 tudo certo → salta para o programa</text>
+  <text x="450" y="208" font-size="13" font-family="inherit" fill="var(--acc)">4 falha → fica no bootloader,</text>
+  <text x="466" y="228" font-size="13" font-family="inherit" fill="var(--acc)">à espera de reprogramação</text>
+  <text x="450" y="258" font-size="13" font-family="inherit" fill="currentColor">(motor não pega)</text>
+  <line x1="340" y1="160" x2="430" y2="160" stroke="currentColor" stroke-width="1.5"/><polygon points="430,160 421,155 421,165" fill="currentColor"/>
+</svg>

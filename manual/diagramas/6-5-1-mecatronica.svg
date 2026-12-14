@@ -1,0 +1,32 @@
+<svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg">
+  <rect x="270" y="20" width="220" height="70" rx="6" fill="var(--panel)" stroke="var(--acc)" stroke-width="2"/>
+  <text x="380" y="50" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">TCU</text>
+  <text x="380" y="70" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">CAN, sensores, drivers</text>
+  <rect x="30" y="140" width="150" height="60" rx="6" fill="none" stroke="currentColor"/>
+  <text x="105" y="166" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">Motor da bomba</text>
+  <text x="105" y="184" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">(elétrico)</text>
+  <rect x="30" y="250" width="150" height="60" rx="6" fill="none" stroke="var(--acc)" stroke-width="2"/>
+  <text x="105" y="276" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">Acumulador</text>
+  <text x="105" y="294" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">(sob pressão)</text>
+  <line x1="105" y1="200" x2="105" y2="250" stroke="currentColor" stroke-width="2"/>
+  <rect x="270" y="190" width="220" height="70" rx="6" fill="none" stroke="currentColor"/>
+  <text x="380" y="220" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">Electroválvulas</text>
+  <text x="380" y="240" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">pressão e comutação</text>
+  <line x1="180" y1="280" x2="230" y2="280" stroke="currentColor" stroke-width="2"/>
+  <line x1="230" y1="280" x2="230" y2="225" stroke="currentColor" stroke-width="2"/>
+  <line x1="230" y1="225" x2="270" y2="225" stroke="currentColor" stroke-width="2"/>
+  <rect x="580" y="140" width="160" height="60" rx="6" fill="none" stroke="currentColor"/>
+  <text x="660" y="166" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">Atuadores de</text>
+  <text x="660" y="184" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">mudanças</text>
+  <rect x="580" y="250" width="160" height="60" rx="6" fill="none" stroke="currentColor"/>
+  <text x="660" y="276" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">Atuadores das</text>
+  <text x="660" y="294" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">2 embraiagens</text>
+  <line x1="490" y1="215" x2="580" y2="170" stroke="currentColor" stroke-width="2"/>
+  <line x1="490" y1="235" x2="580" y2="280" stroke="currentColor" stroke-width="2"/>
+  <line x1="300" y1="90" x2="140" y2="140" stroke="currentColor" stroke-dasharray="5 4"/>
+  <line x1="380" y1="90" x2="380" y2="190" stroke="currentColor" stroke-dasharray="5 4"/>
+  <line x1="470" y1="90" x2="640" y2="140" stroke="currentColor" stroke-dasharray="5 4"/>
+  <text x="520" y="100" font-size="13" font-family="inherit" fill="currentColor">sensores de posição</text>
+  <text x="140" y="110" font-size="13" font-family="inherit" fill="currentColor">comando</text>
+  <text x="20" y="332" font-size="13" font-family="inherit" fill="currentColor">Tracejado: sinais elétricos. Contínuo: óleo hidráulico.</text>
+</svg>

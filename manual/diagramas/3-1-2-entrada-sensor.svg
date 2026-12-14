@@ -1,0 +1,44 @@
+<svg viewBox="0 0 760 300" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="28" font-size="15" font-family="inherit" fill="currentColor">Entrada analógica típica de uma centralina (sensor resistivo NTC)</text>
+  <!-- 5V ref and pull-up -->
+  <text x="40" y="70" font-size="13" font-family="inherit" fill="currentColor">5 V ref</text>
+  <line x1="60" y1="78" x2="60" y2="100" stroke="currentColor" stroke-width="2"/>
+  <rect x="50" y="100" width="20" height="50" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="78" y="130" font-size="13" font-family="inherit" fill="currentColor">R pull-up</text>
+  <text x="78" y="146" font-size="13" font-family="inherit" fill="currentColor">(ex. 2,2 kΩ)</text>
+  <line x1="60" y1="150" x2="60" y2="190" stroke="currentColor" stroke-width="2"/>
+  <!-- connector pin -->
+  <circle cx="60" cy="190" r="5" fill="var(--acc)"/>
+  <text x="14" y="215" font-size="13" font-family="inherit" fill="currentColor">pino do</text>
+  <text x="14" y="231" font-size="13" font-family="inherit" fill="currentColor">conector</text>
+  <line x1="60" y1="190" x2="60" y2="250" stroke="currentColor" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="70" y="265" font-size="13" font-family="inherit" fill="currentColor">NTC no motor</text>
+  <!-- series resistor -->
+  <line x1="60" y1="190" x2="190" y2="190" stroke="currentColor" stroke-width="2"/>
+  <rect x="190" y="180" width="60" height="20" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="180" y="172" font-size="13" font-family="inherit" fill="currentColor">R série 10 kΩ</text>
+  <line x1="250" y1="190" x2="360" y2="190" stroke="currentColor" stroke-width="2"/>
+  <!-- cap -->
+  <line x1="320" y1="190" x2="320" y2="225" stroke="currentColor" stroke-width="2"/>
+  <line x1="304" y1="225" x2="336" y2="225" stroke="currentColor" stroke-width="2"/>
+  <line x1="304" y1="233" x2="336" y2="233" stroke="currentColor" stroke-width="2"/>
+  <line x1="320" y1="233" x2="320" y2="260" stroke="currentColor" stroke-width="2"/>
+  <text x="270" y="280" font-size="13" font-family="inherit" fill="currentColor">C 100 nF (filtro RC)</text>
+  <!-- clamp diodes -->
+  <line x1="420" y1="190" x2="420" y2="120" stroke="currentColor" stroke-width="2"/>
+  <polygon points="410,145 430,145 420,130" fill="none" stroke="currentColor" stroke-width="2"/>
+  <line x1="410" y1="130" x2="430" y2="130" stroke="currentColor" stroke-width="2"/>
+  <text x="436" y="112" font-size="13" font-family="inherit" fill="currentColor">VDD</text>
+  <line x1="420" y1="190" x2="420" y2="260" stroke="currentColor" stroke-width="2"/>
+  <polygon points="410,235 430,235 420,220" fill="none" stroke="currentColor" stroke-width="2"/>
+  <line x1="410" y1="220" x2="430" y2="220" stroke="currentColor" stroke-width="2"/>
+  <text x="436" y="270" font-size="13" font-family="inherit" fill="currentColor">massa</text>
+  <text x="436" y="180" font-size="13" font-family="inherit" fill="currentColor">díodos de clamp</text>
+  <line x1="360" y1="190" x2="560" y2="190" stroke="currentColor" stroke-width="2"/>
+  <!-- ADC -->
+  <rect x="560" y="150" width="170" height="80" fill="var(--panel)" stroke="var(--acc)" stroke-width="2"/>
+  <text x="575" y="180" font-size="14" font-family="inherit" fill="currentColor">ADC do micro</text>
+  <text x="575" y="200" font-size="13" font-family="inherit" fill="currentColor">ref. = mesmos 5 V</text>
+  <text x="575" y="218" font-size="13" font-family="inherit" fill="currentColor">(medida ratiométrica)</text>
+  <line x1="40" y1="260" x2="80" y2="260" stroke="currentColor" stroke-width="2"/>
+</svg>

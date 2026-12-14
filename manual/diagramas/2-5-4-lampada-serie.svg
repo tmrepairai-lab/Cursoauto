@@ -1,0 +1,29 @@
+<svg viewBox="0 0 780 220" xmlns="http://www.w3.org/2000/svg">
+  <rect x="10" y="60" width="90" height="80" rx="6" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="22" y="95" font-size="13" font-family="inherit" fill="currentColor">tomada</text>
+  <text x="22" y="113" font-size="12" font-family="inherit" fill="currentColor">diferencial</text>
+  <rect x="140" y="60" width="120" height="80" rx="6" fill="var(--panel)" stroke="var(--acc)" stroke-width="2"/>
+  <text x="150" y="95" font-size="13" font-family="inherit" fill="currentColor">transformador</text>
+  <text x="150" y="113" font-size="13" font-family="inherit" fill="currentColor">de isolamento</text>
+  <rect x="300" y="60" width="90" height="80" rx="6" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="312" y="95" font-size="13" font-family="inherit" fill="currentColor">variac</text>
+  <text x="312" y="113" font-size="12" font-family="inherit" fill="currentColor">(opcional)</text>
+  <!-- lines -->
+  <line x1="100" y1="80" x2="140" y2="80" stroke="currentColor" stroke-width="2"/>
+  <line x1="100" y1="120" x2="140" y2="120" stroke="currentColor" stroke-width="2"/>
+  <line x1="260" y1="80" x2="300" y2="80" stroke="currentColor" stroke-width="2"/>
+  <line x1="260" y1="120" x2="300" y2="120" stroke="currentColor" stroke-width="2"/>
+  <!-- bulb on phase -->
+  <line x1="390" y1="80" x2="460" y2="80" stroke="currentColor" stroke-width="2"/>
+  <circle cx="490" cy="80" r="28" fill="none" stroke="var(--acc)" stroke-width="2.5"/>
+  <path d="M470 80 q10 -14 20 0 q10 14 20 0" fill="none" stroke="var(--acc)" stroke-width="2"/>
+  <line x1="460" y1="80" x2="470" y2="80" stroke="currentColor" stroke-width="2"/>
+  <line x1="510" y1="80" x2="600" y2="80" stroke="currentColor" stroke-width="2"/>
+  <text x="440" y="40" font-size="13" font-family="inherit" fill="currentColor">lâmpada 40–100 W</text>
+  <line x1="390" y1="120" x2="600" y2="120" stroke="currentColor" stroke-width="2"/>
+  <rect x="600" y="60" width="150" height="80" rx="6" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="612" y="95" font-size="13" font-family="inherit" fill="currentColor">fonte em teste</text>
+  <text x="612" y="113" font-size="12" font-family="inherit" fill="currentColor">sem carga ou leve</text>
+  <text x="10" y="180" font-size="13" font-family="inherit" fill="currentColor">Clarão breve e apaga: bom.  Brilho total permanente: curto, desligar.  Pisca: fonte a pulsar.</text>
+  <text x="10" y="202" font-size="13" font-family="inherit" fill="var(--acc)">O variac não isola: vem sempre depois do transformador de isolamento.</text>
+</svg>

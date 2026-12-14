@@ -1,0 +1,20 @@
+<svg viewBox="0 0 640 190" xmlns="http://www.w3.org/2000/svg">
+<rect x="20" y="84" width="190" height="36" rx="10" fill="var(--panel)" stroke="currentColor"/>
+<rect x="200" y="96" width="230" height="12" fill="currentColor" fill-opacity="0.5"/>
+<rect x="160" y="74" width="64" height="56" rx="3" fill="var(--acc)" fill-opacity="0.35" stroke="var(--acc)"/>
+<path d="M262,78 L272,82 L272,122 L262,126 Z" fill="var(--acc)" fill-opacity="0.35" stroke="var(--acc)"/>
+<rect x="272" y="82" width="104" height="40" rx="2" fill="var(--acc)" fill-opacity="0.35" stroke="var(--acc)"/>
+<rect x="430" y="76" width="190" height="52" rx="3" fill="none" stroke="currentColor"/>
+<line x1="80" y1="46" x2="80" y2="82" stroke="currentColor"/>
+<text x="80" y="38" font-size="13" font-family="inherit" fill="currentColor" text-anchor="middle">isolamento</text>
+<line x1="192" y1="30" x2="192" y2="72" stroke="currentColor"/>
+<text x="192" y="22" font-size="13" font-family="inherit" fill="currentColor" text-anchor="middle">cravação do isolamento</text>
+<line x1="324" y1="46" x2="324" y2="80" stroke="currentColor"/>
+<text x="350" y="38" font-size="13" font-family="inherit" fill="currentColor" text-anchor="middle">cravação do condutor</text>
+<line x1="525" y1="46" x2="525" y2="74" stroke="currentColor"/>
+<text x="525" y="38" font-size="13" font-family="inherit" fill="currentColor" text-anchor="middle">zona de contacto</text>
+<line x1="258" y1="156" x2="266" y2="128" stroke="currentColor"/>
+<text x="246" y="172" font-size="13" font-family="inherit" fill="currentColor" text-anchor="middle">boca de sino</text>
+<line x1="404" y1="156" x2="400" y2="110" stroke="currentColor"/>
+<text x="420" y="172" font-size="13" font-family="inherit" fill="currentColor" text-anchor="middle">filamentos visíveis</text>
+</svg>

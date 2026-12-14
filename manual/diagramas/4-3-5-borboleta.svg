@@ -1,0 +1,28 @@
+<svg viewBox="0 0 760 330" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="26" font-size="15" font-family="inherit" fill="currentColor">Borboleta eletrónica: sensores de posição com inclinações opostas (valores típicos)</text>
+  <g stroke="currentColor" stroke-width="1">
+    <line x1="100" y1="50" x2="100" y2="260"/>
+    <line x1="100" y1="260" x2="620" y2="260"/>
+  </g>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="60" y="264">0 V</text>
+    <text x="52" y="244">0,5 V</text>
+    <text x="52" y="164">2,5 V</text>
+    <text x="52" y="84">4,5 V</text>
+    <text x="90" y="280">fechada</text>
+    <text x="560" y="280">aberta</text>
+  </g>
+  <g stroke="currentColor" stroke-dasharray="3 5">
+    <line x1="100" y1="160" x2="620" y2="160"/>
+    <line x1="140" y1="60" x2="140" y2="260"/>
+  </g>
+  <line x1="100" y1="240" x2="600" y2="80" stroke="var(--acc)" stroke-width="3"/>
+  <line x1="100" y1="80" x2="600" y2="240" stroke="currentColor" stroke-width="3"/>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="606" y="84">canal 1</text>
+    <text x="606" y="244">canal 2</text>
+    <text x="146" y="56">posição de emergência (molas)</text>
+    <text x="20" y="305">Em qualquer posição: canal 1 + canal 2 ≈ 5 V. Uma soma que se afasta indica sensor, referência ou massa.</text>
+    <text x="20" y="325">Pedal VAG: em vez de inclinações opostas, o canal 2 vale cerca de metade do canal 1.</text>
+  </g>
+</svg>

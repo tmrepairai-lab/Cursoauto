@@ -1,0 +1,67 @@
+<svg viewBox="0 0 800 520" xmlns="http://www.w3.org/2000/svg">
+  <text x="400" y="24" text-anchor="middle" font-size="15" font-family="inherit" fill="currentColor">Etapa de injeção para injetores de solenoide (um banco de dois cilindros)</text>
+  <!-- Boost converter -->
+  <rect x="20" y="50" width="220" height="110" rx="6" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="130" y="72" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">Conversor boost</text>
+  <text x="130" y="94" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">indutor · MOSFET · díodo</text>
+  <text x="130" y="114" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">KL87 → dezenas de volts</text>
+  <text x="130" y="140" text-anchor="middle" font-size="12" font-family="inherit" fill="currentColor">(valor depende da família)</text>
+  <line x1="240" y1="100" x2="300" y2="100" stroke="var(--acc)" stroke-width="3"/>
+  <!-- Cboost -->
+  <line x1="300" y1="100" x2="300" y2="175" stroke="var(--acc)" stroke-width="2"/>
+  <line x1="284" y1="175" x2="316" y2="175" stroke="currentColor" stroke-width="3"/>
+  <line x1="284" y1="183" x2="316" y2="183" stroke="currentColor" stroke-width="3"/>
+  <line x1="300" y1="183" x2="300" y2="200" stroke="currentColor" stroke-width="2"/>
+  <text x="250" y="222" font-size="13" font-family="inherit" fill="currentColor">C boost</text>
+  <!-- high-side boost switch -->
+  <line x1="300" y1="100" x2="380" y2="100" stroke="var(--acc)" stroke-width="3"/>
+  <rect x="380" y="85" width="60" height="30" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="410" y="105" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">HS-B</text>
+  <line x1="440" y1="100" x2="500" y2="100" stroke="currentColor" stroke-width="2"/>
+  <!-- battery switch -->
+  <text x="300" y="268" text-anchor="end" font-size="13" font-family="inherit" fill="currentColor">KL87</text>
+  <line x1="306" y1="264" x2="380" y2="264" stroke="currentColor" stroke-width="2"/>
+  <rect x="380" y="249" width="60" height="30" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="410" y="269" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">HS-V</text>
+  <line x1="440" y1="264" x2="500" y2="264" stroke="currentColor" stroke-width="2"/>
+  <line x1="500" y1="100" x2="500" y2="264" stroke="currentColor" stroke-width="2"/>
+  <circle cx="500" cy="180" r="3" fill="currentColor"/>
+  <text x="492" y="198" text-anchor="end" font-size="12" font-family="inherit" fill="currentColor">nó comum do banco</text>
+  <!-- injectors -->
+  <line x1="500" y1="180" x2="600" y2="180" stroke="currentColor" stroke-width="2"/>
+  <line x1="600" y1="180" x2="600" y2="200" stroke="currentColor" stroke-width="2"/>
+  <line x1="700" y1="180" x2="700" y2="200" stroke="currentColor" stroke-width="2"/>
+  <line x1="600" y1="180" x2="700" y2="180" stroke="currentColor" stroke-width="2"/>
+  <rect x="580" y="200" width="40" height="50" fill="none" stroke="currentColor" stroke-width="2"/>
+  <rect x="680" y="200" width="40" height="50" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="600" y="230" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">Inj1</text>
+  <text x="700" y="230" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">Inj2</text>
+  <text x="650" y="168" text-anchor="middle" font-size="12" font-family="inherit" fill="currentColor">cablagem do carro</text>
+  <!-- low side -->
+  <line x1="600" y1="250" x2="600" y2="300" stroke="currentColor" stroke-width="2"/>
+  <line x1="700" y1="250" x2="700" y2="300" stroke="currentColor" stroke-width="2"/>
+  <rect x="575" y="300" width="50" height="30" fill="none" stroke="currentColor" stroke-width="2"/>
+  <rect x="675" y="300" width="50" height="30" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="600" y="320" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">LS1</text>
+  <text x="700" y="320" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">LS2</text>
+  <line x1="600" y1="330" x2="600" y2="350" stroke="currentColor" stroke-width="2"/>
+  <line x1="700" y1="330" x2="700" y2="350" stroke="currentColor" stroke-width="2"/>
+  <line x1="600" y1="350" x2="700" y2="350" stroke="currentColor" stroke-width="2"/>
+  <rect x="640" y="350" width="20" height="36" fill="none" stroke="var(--acc)" stroke-width="2"/>
+  <text x="670" y="374" font-size="12" font-family="inherit" fill="currentColor">shunt → medição de corrente</text>
+  <line x1="650" y1="386" x2="650" y2="400" stroke="currentColor" stroke-width="2"/>
+  <line x1="635" y1="400" x2="665" y2="400" stroke="currentColor" stroke-width="2"/>
+  <!-- recirculação -->
+  <path d="M600 280 L540 280 L540 130 L470 130" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text x="330" y="150" font-size="12" font-family="inherit" fill="currentColor">recirculação</text><text x="330" y="166" font-size="12" font-family="inherit" fill="currentColor">→ C boost</text>
+  <!-- forma de onda -->
+  <text x="40" y="330" font-size="13" font-family="inherit" fill="currentColor">Corrente num injetor</text>
+  <line x1="40" y1="470" x2="420" y2="470" stroke="currentColor" stroke-width="1"/>
+  <line x1="40" y1="470" x2="40" y2="345" stroke="currentColor" stroke-width="1"/>
+  <path d="M60 470 L85 360 L110 395 L120 405 L130 395 L140 405 L150 395 L160 405 L170 418 L180 425 L190 418 L200 425 L210 418 L220 425 L230 418 L240 425 L250 418 L260 425 L270 470" fill="none" stroke="var(--acc)" stroke-width="2"/>
+  <text x="70" y="352" font-size="12" font-family="inherit" fill="currentColor">pico (boost)</text>
+  <text x="155" y="390" font-size="12" font-family="inherit" fill="currentColor">abertura</text>
+  <text x="205" y="410" font-size="12" font-family="inherit" fill="currentColor">manutenção (KL87)</text>
+  <text x="280" y="462" font-size="12" font-family="inherit" fill="currentColor">corte rápido</text>
+  <text x="400" y="505" text-anchor="middle" font-size="13" font-family="inherit" fill="var(--acc)">Curto no injetor ou na cablagem: o primeiro a sofrer é o high-side do banco e a sua proteção</text>
+</svg>

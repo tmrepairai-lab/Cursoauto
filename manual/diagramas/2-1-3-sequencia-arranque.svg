@@ -1,0 +1,22 @@
+<svg viewBox="0 0 760 330" xmlns="http://www.w3.org/2000/svg">
+  <!-- labels -->
+  <text x="10" y="55" font-size="13" font-family="inherit" fill="currentColor">Entrada 12 V</text>
+  <text x="10" y="125" font-size="13" font-family="inherit" fill="currentColor">5 V principal</text>
+  <text x="10" y="195" font-size="13" font-family="inherit" fill="currentColor">3,3 V / núcleo</text>
+  <text x="10" y="255" font-size="13" font-family="inherit" fill="currentColor">Reset (ativo baixo)</text>
+  <!-- input -->
+  <path d="M140 70 L180 70 L190 40 L740 40" fill="none" stroke="currentColor" stroke-width="2"/>
+  <!-- 5V soft start -->
+  <path d="M140 140 L230 140 L300 110 L740 110" fill="none" stroke="currentColor" stroke-width="2"/>
+  <!-- 3.3V -->
+  <path d="M140 210 L330 210 L380 180 L740 180" fill="none" stroke="currentColor" stroke-width="2"/>
+  <!-- reset -->
+  <path d="M140 270 L560 270 L560 240 L740 240" fill="none" stroke="var(--acc)" stroke-width="2.5"/>
+  <!-- markers -->
+  <line x1="380" y1="30" x2="380" y2="290" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="560" y1="30" x2="560" y2="290" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="380" y1="300" x2="560" y2="300" stroke="var(--acc)" stroke-width="1.5"/>
+  <text x="400" y="320" font-size="13" font-family="inherit" fill="var(--acc)">atraso do supervisor</text>
+  <text x="235" y="100" font-size="13" font-family="inherit" fill="currentColor">soft-start</text>
+  <text x="590" y="230" font-size="13" font-family="inherit" fill="currentColor">micro a correr</text>
+</svg>

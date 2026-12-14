@@ -1,0 +1,18 @@
+<svg viewBox="0 0 720 280" xmlns="http://www.w3.org/2000/svg">
+  <line x1="70" y1="240" x2="690" y2="240" stroke="currentColor" stroke-width="2"/>
+  <line x1="70" y1="240" x2="70" y2="20" stroke="currentColor" stroke-width="2"/>
+  <text x="600" y="265" font-size="13" font-family="inherit" fill="currentColor">tempo</text>
+  <text x="10" y="30" font-size="13" font-family="inherit" fill="currentColor">tensão</text>
+  <!-- grid labels -->
+  <text x="30" y="205" font-size="12" font-family="inherit" fill="currentColor">14 V</text>
+  <text x="30" y="120" font-size="12" font-family="inherit" fill="currentColor">~35 V</text>
+  <text x="30" y="45" font-size="12" font-family="inherit" fill="currentColor">~90 V</text>
+  <line x1="70" y1="115" x2="690" y2="115" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4"/>
+  <!-- unsuppressed -->
+  <path d="M70 200 L150 200 L160 40 C 230 60, 320 140, 450 190 L520 200 L690 200" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="250" y="65" font-size="13" font-family="inherit" fill="currentColor">não suprimido (até centenas de ms)</text>
+  <!-- suppressed -->
+  <path d="M70 200 L150 200 L160 115 L330 115 C 380 140, 420 180, 470 198 L690 200" fill="none" stroke="var(--acc)" stroke-width="2.5"/>
+  <text x="340" y="105" font-size="13" font-family="inherit" fill="var(--acc)">suprimido pelo alternador / TVS</text>
+  <text x="140" y="230" font-size="12" font-family="inherit" fill="currentColor">bateria desliga</text>
+</svg>

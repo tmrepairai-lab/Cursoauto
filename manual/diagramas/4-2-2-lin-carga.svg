@@ -1,0 +1,31 @@
+<svg viewBox="0 0 760 300" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="26" font-size="15" font-family="inherit" fill="currentColor">Gestão de carga no PQ35 com alternador LIN e sensor de bateria (versões com Start-Stop)</text>
+  <g fill="var(--panel)" stroke="currentColor" stroke-width="1.5">
+    <rect x="40" y="60" width="170" height="70" rx="6"/>
+    <rect x="300" y="60" width="170" height="70" rx="6"/>
+    <rect x="560" y="60" width="170" height="70" rx="6"/>
+    <rect x="300" y="200" width="170" height="60" rx="6"/>
+    <rect x="560" y="200" width="170" height="60" rx="6"/>
+  </g>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="55" y="90">Alternador com</text><text x="55" y="110">regulador LIN</text>
+    <text x="315" y="90">ECU de motor J623</text><text x="315" y="110">pede a tensão alvo</text>
+    <text x="575" y="90">Gateway J533</text><text x="575" y="110">gestor de energia</text>
+    <text x="315" y="235">Bateria 12 V</text>
+    <text x="575" y="225">Sensor J367 no</text><text x="575" y="245">polo negativo</text>
+  </g>
+  <g stroke="currentColor" stroke-width="1.5" fill="none">
+    <line x1="210" y1="95" x2="300" y2="95"/>
+    <line x1="470" y1="95" x2="560" y2="95" stroke-dasharray="6 4"/>
+    <line x1="645" y1="130" x2="645" y2="200"/>
+    <line x1="470" y1="230" x2="560" y2="230"/>
+  </g>
+  <polyline points="125,130 125,230 300,230" fill="none" stroke="var(--acc)" stroke-width="4"/>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="240" y="86">LIN</text>
+    <text x="478" y="86">CAN</text>
+    <text x="652" y="170">LIN</text>
+    <text x="490" y="222">polo −</text>
+    <text x="40" y="285">Cabo B+ (traço grosso) através do fusível de fita de 150–200 A</text>
+  </g>
+</svg>

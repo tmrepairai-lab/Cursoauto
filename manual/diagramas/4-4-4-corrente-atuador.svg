@@ -1,0 +1,23 @@
+<svg viewBox="0 0 760 320" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="26" font-size="15" font-family="inherit" fill="currentColor">Corrente no motor de um atuador (pinça num fio, forma típica)</text>
+  <g stroke="currentColor" stroke-width="1" stroke-dasharray="3 5">
+    <line x1="70" y1="260" x2="740" y2="260"/>
+    <line x1="70" y1="140" x2="740" y2="140"/>
+    <line x1="540" y1="60" x2="540" y2="280"/>
+  </g>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="20" y="144">4 A</text>
+    <text x="20" y="264">0 A</text>
+  </g>
+  <polyline fill="none" stroke="var(--acc)" stroke-width="3" points="80,242 160,242 165,140 180,170 195,205 205,214 215,209 225,219 235,209 245,219 255,209 265,219 275,209 285,219 295,209 305,219 315,209 325,219 335,209 345,219 355,209 365,219 375,209 385,219 395,209 400,215 410,230 530,230"/>
+  <polyline fill="none" stroke="currentColor" stroke-width="3" points="550,230 555,110 570,200 585,120 600,200 615,115 630,200 645,118 660,200 675,112 690,205 730,205"/>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="80" y="230">repouso</text>
+    <text x="150" y="128">pico de arranque</text>
+    <text x="215" y="192">movimento: ondulação do coletor</text>
+    <text x="400" y="252">manutenção</text>
+    <text x="550" y="80">atuador preso:</text>
+    <text x="550" y="96">picos sem movimento</text>
+    <text x="20" y="300">Bom (à esquerda): pico curto, movimento com ondulação regular, corrente de manutenção estável.</text>
+  </g>
+</svg>

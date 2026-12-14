@@ -1,0 +1,31 @@
+<svg viewBox="0 0 780 300" xmlns="http://www.w3.org/2000/svg">
+  <rect x="10" y="90" width="110" height="70" rx="6" fill="var(--panel)" stroke="currentColor"/>
+  <text x="65" y="120" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">12 V</text>
+  <text x="65" y="140" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">(bateria)</text>
+  <line x1="120" y1="125" x2="150" y2="125" stroke="currentColor" stroke-width="2"/>
+  <rect x="150" y="90" width="120" height="70" rx="6" fill="none" stroke="currentColor"/>
+  <text x="210" y="120" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">Filtro EMC e</text>
+  <text x="210" y="140" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">proteções</text>
+  <line x1="270" y1="125" x2="300" y2="125" stroke="currentColor" stroke-width="2"/>
+  <rect x="300" y="90" width="130" height="70" rx="6" fill="none" stroke="var(--acc)" stroke-width="2"/>
+  <text x="365" y="120" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">Conversor DC-DC</text>
+  <text x="365" y="140" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">centenas de V</text>
+  <line x1="430" y1="125" x2="455" y2="125" stroke="currentColor" stroke-width="2"/>
+  <rect x="455" y="90" width="120" height="70" rx="6" fill="none" stroke="currentColor"/>
+  <text x="515" y="120" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">Ponte H</text>
+  <text x="515" y="140" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">AC ~85 V / 42 V</text>
+  <line x1="575" y1="125" x2="600" y2="125" stroke="currentColor" stroke-width="2"/>
+  <rect x="600" y="90" width="90" height="70" rx="6" fill="none" stroke="var(--acc)" stroke-width="2"/>
+  <text x="645" y="120" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">Ignitor</text>
+  <text x="645" y="140" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">~23 kV</text>
+  <line x1="690" y1="125" x2="720" y2="125" stroke="currentColor" stroke-width="2"/>
+  <ellipse cx="745" cy="125" rx="22" ry="34" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="745" y="185" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">lâmpada</text>
+  <rect x="250" y="210" width="370" height="50" rx="6" fill="var(--panel)" stroke="currentColor"/>
+  <text x="435" y="240" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">Controlo: ignição, aquecimento, 35 W, falhas</text>
+  <line x1="365" y1="160" x2="365" y2="210" stroke="currentColor" stroke-dasharray="5 4"/>
+  <line x1="515" y1="160" x2="515" y2="210" stroke="currentColor" stroke-dasharray="5 4"/>
+  <text x="365" y="60" text-anchor="middle" font-size="13" font-family="inherit" fill="var(--acc)">energia armazenada</text>
+  <text x="645" y="60" text-anchor="middle" font-size="13" font-family="inherit" fill="var(--acc)">alta tensão</text>
+  <text x="10" y="290" font-size="13" font-family="inherit" fill="currentColor">Nas lâmpadas D1/D3 o ignitor está na base da lâmpada; nas D2/D4 no balastro ou num módulo à parte.</text>
+</svg>

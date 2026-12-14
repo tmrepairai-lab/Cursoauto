@@ -1,0 +1,24 @@
+<svg viewBox="0 0 760 370" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="26" font-size="15" font-family="inherit" fill="currentColor">Injetores a gasolina: indireto (tensão, cima) e injeção direta (corrente, baixo)</text>
+  <g stroke="currentColor" stroke-width="1" stroke-dasharray="3 5">
+    <line x1="70" y1="110" x2="740" y2="110"/>
+    <line x1="70" y1="150" x2="740" y2="150"/>
+    <line x1="70" y1="330" x2="740" y2="330"/>
+  </g>
+  <polyline fill="none" stroke="var(--acc)" stroke-width="3" points="80,110 150,110 150,148 330,148 330,50 338,96 350,108 362,100 374,108 390,110 720,110"/>
+  <polyline fill="none" stroke="currentColor" stroke-width="3" points="80,330 150,330 160,230 175,300 185,297 195,307 205,297 215,307 225,297 235,307 245,297 255,307 265,297 275,307 285,297 295,307 305,297 315,307 325,297 330,302 338,330 420,330 430,230 445,300 455,297 465,307 475,300 483,330 720,330"/>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="20" y="114">14 V</text>
+    <text x="20" y="154">0 V</text>
+    <text x="20" y="334">0 A</text>
+    <text x="560" y="80">indireto: tensão</text>
+    <text x="560" y="270">direta: corrente</text>
+    <text x="160" y="170">tempo de injeção 2,5–4 ms (ralenti)</text>
+    <text x="342" y="58">grampo 40–70 V</text>
+    <text x="382" y="92">bossa da agulha: fechou</text>
+    <text x="170" y="222">pico 10–12 A (reforço ~65 V)</text>
+    <text x="200" y="288">manutenção 2,5–4 A</text>
+    <text x="420" y="222">segunda injeção</text>
+    <text x="20" y="360">Bossa ausente ou deslocada em relação aos outros cilindros: agulha presa ou lenta.</text>
+  </g>
+</svg>

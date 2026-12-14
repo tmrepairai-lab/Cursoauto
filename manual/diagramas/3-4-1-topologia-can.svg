@@ -1,0 +1,31 @@
+<svg viewBox="0 0 760 280" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="26" font-size="15" font-family="inherit" fill="currentColor">CAN de alta velocidade: um par entrançado, uma terminação de 120 Ω em cada ponta</text>
+  <line x1="110" y1="90" x2="650" y2="90" stroke="currentColor" stroke-width="2.5"/>
+  <line x1="110" y1="130" x2="650" y2="130" stroke="currentColor" stroke-width="2.5"/>
+  <text x="660" y="94" font-size="13" font-family="inherit" fill="currentColor">CAN-H</text>
+  <text x="660" y="134" font-size="13" font-family="inherit" fill="currentColor">CAN-L</text>
+  <!-- terminations -->
+  <rect x="80" y="95" width="22" height="30" fill="none" stroke="var(--acc)" stroke-width="2"/>
+  <line x1="91" y1="90" x2="110" y2="90" stroke="currentColor" stroke-width="2"/>
+  <line x1="91" y1="90" x2="91" y2="95" stroke="currentColor" stroke-width="2"/>
+  <line x1="91" y1="125" x2="91" y2="130" stroke="currentColor" stroke-width="2"/>
+  <line x1="91" y1="130" x2="110" y2="130" stroke="currentColor" stroke-width="2"/>
+  <text x="30" y="115" font-size="13" font-family="inherit" fill="currentColor">120 Ω</text>
+  <rect x="610" y="95" width="22" height="30" fill="none" stroke="var(--acc)" stroke-width="2"/>
+  <line x1="621" y1="90" x2="621" y2="95" stroke="currentColor" stroke-width="2"/>
+  <line x1="621" y1="125" x2="621" y2="130" stroke="currentColor" stroke-width="2"/>
+  <text x="585" y="160" font-size="13" font-family="inherit" fill="currentColor">120 Ω</text>
+  <!-- nodes -->
+  <g stroke="currentColor" stroke-width="2" fill="var(--panel)">
+    <rect x="160" y="190" width="110" height="50"/><rect x="320" y="190" width="110" height="50"/><rect x="480" y="190" width="110" height="50"/>
+  </g>
+  <g stroke="currentColor" stroke-width="2">
+    <line x1="200" y1="90" x2="200" y2="190"/><line x1="230" y1="130" x2="230" y2="190"/>
+    <line x1="360" y1="90" x2="360" y2="190"/><line x1="390" y1="130" x2="390" y2="190"/>
+    <line x1="520" y1="90" x2="520" y2="190"/><line x1="550" y1="130" x2="550" y2="190"/>
+  </g>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="178" y="220">ECU motor</text><text x="350" y="220">ABS/ESP</text><text x="490" y="220">gateway</text>
+    <text x="40" y="268">Medido entre CAN-H e CAN-L, sem alimentação: 2 × 120 Ω em paralelo = cerca de 60 Ω.</text>
+  </g>
+</svg>

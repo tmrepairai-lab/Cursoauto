@@ -1,0 +1,52 @@
+<svg viewBox="0 0 780 440" xmlns="http://www.w3.org/2000/svg">
+  <text x="390" y="24" text-anchor="middle" font-size="15" font-family="inherit" fill="currentColor">Arquitetura de alta tensão (conceito; só teoria)</text>
+  <!-- Battery -->
+  <rect x="20" y="60" width="250" height="240" rx="8" fill="none" stroke="var(--acc)" stroke-width="2.5"/>
+  <text x="145" y="84" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">Bateria de tração</text>
+  <rect x="40" y="100" width="90" height="110" rx="4" fill="var(--panel)" stroke="currentColor" stroke-width="1.5"/>
+  <text x="85" y="140" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">módulos</text>
+  <text x="85" y="158" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">de células</text>
+  <text x="85" y="185" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">+ seccionador</text>
+  <rect x="150" y="100" width="100" height="40" rx="4" fill="var(--panel)" stroke="currentColor" stroke-width="1.5"/>
+  <text x="200" y="125" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">contactor +</text>
+  <rect x="150" y="150" width="100" height="40" rx="4" fill="var(--panel)" stroke="currentColor" stroke-width="1.5"/>
+  <text x="200" y="175" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">pré-carga</text>
+  <rect x="150" y="200" width="100" height="40" rx="4" fill="var(--panel)" stroke="currentColor" stroke-width="1.5"/>
+  <text x="200" y="225" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">contactor −</text>
+  <text x="145" y="265" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">BMS · fusíveis</text>
+  <text x="145" y="285" text-anchor="middle" font-size="13" font-family="inherit" fill="var(--acc)">sempre com tensão por dentro</text>
+  <!-- HV bus -->
+  <line x1="270" y1="120" x2="420" y2="120" stroke="var(--acc)" stroke-width="3"/>
+  <line x1="270" y1="220" x2="420" y2="220" stroke="var(--acc)" stroke-width="3"/>
+  <text x="345" y="110" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">HV +</text>
+  <text x="345" y="240" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">HV −</text>
+  <!-- Inverter -->
+  <rect x="420" y="90" width="160" height="160" rx="6" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="500" y="118" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">Inversor</text>
+  <text x="500" y="142" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">condensadores DC</text>
+  <text x="500" y="160" text-anchor="middle" font-size="13" font-family="inherit" fill="var(--acc)">(energia residual)</text>
+  <text x="500" y="184" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">ponte IGBT / SiC</text>
+  <text x="500" y="206" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">descarga ativa</text>
+  <rect x="630" y="125" width="130" height="90" rx="45" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="695" y="166" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">Motor</text>
+  <text x="695" y="186" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">gera ao rodar</text>
+  <line x1="580" y1="170" x2="630" y2="170" stroke="currentColor" stroke-width="2"/>
+  <text x="605" y="160" text-anchor="middle" font-size="12" font-family="inherit" fill="currentColor">3~</text>
+  <!-- Other loads -->
+  <rect x="300" y="310" width="140" height="60" rx="6" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="370" y="336" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">DC/DC → 12 V</text>
+  <text x="370" y="356" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">(isolado)</text>
+  <rect x="460" y="310" width="140" height="60" rx="6" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="530" y="336" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">Carregador (OBC)</text>
+  <text x="530" y="356" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">compressor A/C, PTC</text>
+  <line x1="370" y1="220" x2="370" y2="310" stroke="var(--acc)" stroke-width="2"/>
+  <line x1="390" y1="120" x2="390" y2="310" stroke="var(--acc)" stroke-width="2"/>
+  <line x1="390" y1="290" x2="530" y2="290" stroke="var(--acc)" stroke-width="2"/>
+  <line x1="530" y1="290" x2="530" y2="310" stroke="var(--acc)" stroke-width="2"/>
+  <!-- IMD & HVIL -->
+  <rect x="20" y="320" width="250" height="50" rx="6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="145" y="342" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">Monitor de isolamento (IMD)</text>
+  <text x="145" y="360" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">HV isolada do chassis</text>
+  <text x="390" y="410" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">HVIL: laço de baixa tensão por todos os conectores e tampas → abre os contactores</text>
+  <text x="390" y="430" text-anchor="middle" font-size="13" font-family="inherit" fill="var(--acc)">Não se toca em nada disto sem formação certificada (6.8.2)</text>
+</svg>

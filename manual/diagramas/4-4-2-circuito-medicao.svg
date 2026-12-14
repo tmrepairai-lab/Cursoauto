@@ -1,0 +1,44 @@
+<svg viewBox="0 0 760 380" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="26" font-size="15" font-family="inherit" fill="currentColor">Válvula proporcional em low-side: onde medir</text>
+  <g fill="none" stroke="currentColor" stroke-width="2">
+    <rect x="30" y="60" width="150" height="40" fill="var(--panel)"/>
+    <line x1="180" y1="80" x2="250" y2="80"/>
+    <rect x="250" y="72" width="40" height="16"/>
+    <line x1="290" y1="80" x2="700" y2="80"/>
+    <line x1="420" y1="80" x2="420" y2="110"/>
+    <rect x="405" y="110" width="30" height="60" fill="var(--panel)"/>
+    <line x1="420" y1="170" x2="420" y2="250"/>
+    <line x1="660" y1="80" x2="660" y2="250"/>
+    <rect x="340" y="250" width="380" height="110" stroke-dasharray="6 4"/>
+    <line x1="420" y1="250" x2="420" y2="285"/>
+    <rect x="405" y="285" width="30" height="30" fill="var(--panel)"/>
+    <line x1="420" y1="315" x2="420" y2="335"/>
+    <line x1="400" y1="335" x2="440" y2="335"/>
+    <line x1="408" y1="341" x2="432" y2="341"/>
+    <line x1="420" y1="270" x2="530" y2="270"/>
+    <line x1="570" y1="270" x2="660" y2="270"/>
+    <line x1="660" y1="250" x2="660" y2="270"/>
+  </g>
+  <polygon points="530,262 530,278 556,270" fill="currentColor"/>
+  <line x1="558" y1="261" x2="558" y2="279" stroke="currentColor" stroke-width="2"/>
+  <g fill="var(--acc)">
+    <circle cx="330" cy="80" r="7"/>
+    <circle cx="420" cy="215" r="7"/>
+  </g>
+  <ellipse cx="380" cy="80" rx="10" ry="16" fill="none" stroke="var(--acc)" stroke-width="3"/>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="42" y="85">Relé principal +12 V</text>
+    <text x="255" y="64">fusível</text>
+    <text x="300" y="110">A</text>
+    <text x="360" y="54">pinça</text>
+    <text x="445" y="145">bobina da válvula</text>
+    <text x="435" y="215">B: comando (back-probing)</text>
+    <text x="450" y="335">MOSFET + shunt</text>
+    <text x="500" y="295">recirculação</text>
+    <text x="620" y="345">ECU</text>
+    <text x="30" y="140">A: alimentação, queda &lt; 0,5 V</text>
+    <text x="30" y="160">em relação ao + da bateria</text>
+    <text x="30" y="200">B: ~0 V ligado, alimentação</text>
+    <text x="30" y="220">desligado</text>
+  </g>
+</svg>

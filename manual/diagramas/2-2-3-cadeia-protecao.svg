@@ -1,0 +1,40 @@
+<svg viewBox="0 0 780 230" xmlns="http://www.w3.org/2000/svg">
+  <text x="10" y="70" font-size="13" font-family="inherit" fill="currentColor">Conector</text>
+  <text x="10" y="86" font-size="13" font-family="inherit" fill="currentColor">+12 V (T30)</text>
+  <line x1="90" y1="100" x2="760" y2="100" stroke="currentColor" stroke-width="2"/>
+  <line x1="90" y1="190" x2="760" y2="190" stroke="currentColor" stroke-width="2"/>
+  <text x="10" y="195" font-size="13" font-family="inherit" fill="currentColor">Massa</text>
+  <!-- fuse -->
+  <rect x="110" y="90" width="50" height="20" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="110" y="80" font-size="13" font-family="inherit" fill="currentColor">fusível</text>
+  <!-- reverse -->
+  <rect x="190" y="85" width="80" height="30" fill="var(--panel)" stroke="var(--acc)" stroke-width="2"/>
+  <text x="196" y="105" font-size="13" font-family="inherit" fill="currentColor">inversão</text>
+  <text x="180" y="70" font-size="12" font-family="inherit" fill="currentColor">díodo ou MOSFET</text>
+  <!-- TVS -->
+  <line x1="320" y1="100" x2="320" y2="130" stroke="currentColor" stroke-width="2"/>
+  <polygon points="308,160 332,160 320,140" fill="none" stroke="var(--acc)" stroke-width="2"/>
+  <polygon points="308,130 332,130 320,150" fill="none" stroke="var(--acc)" stroke-width="2"/>
+  <line x1="320" y1="160" x2="320" y2="190" stroke="currentColor" stroke-width="2"/>
+  <text x="338" y="150" font-size="13" font-family="inherit" fill="currentColor">TVS</text>
+  <!-- inductor -->
+  <rect x="380" y="90" width="60" height="20" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="385" y="80" font-size="13" font-family="inherit" fill="currentColor">filtro L</text>
+  <!-- caps -->
+  <line x1="480" y1="100" x2="480" y2="138" stroke="currentColor" stroke-width="2"/>
+  <line x1="466" y1="138" x2="494" y2="138" stroke="currentColor" stroke-width="2"/>
+  <line x1="466" y1="146" x2="494" y2="146" stroke="currentColor" stroke-width="2"/>
+  <line x1="480" y1="146" x2="480" y2="190" stroke="currentColor" stroke-width="2"/>
+  <text x="455" y="215" font-size="12" font-family="inherit" fill="currentColor">electrolítico</text>
+  <line x1="550" y1="100" x2="550" y2="138" stroke="currentColor" stroke-width="2"/>
+  <line x1="536" y1="138" x2="564" y2="138" stroke="currentColor" stroke-width="2"/>
+  <line x1="536" y1="146" x2="564" y2="146" stroke="currentColor" stroke-width="2"/>
+  <line x1="550" y1="146" x2="550" y2="190" stroke="currentColor" stroke-width="2"/>
+  <text x="530" y="215" font-size="12" font-family="inherit" fill="currentColor">cerâmico</text>
+  <!-- regulator -->
+  <rect x="620" y="80" width="120" height="50" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="632" y="102" font-size="13" font-family="inherit" fill="currentColor">regulador /</text>
+  <text x="632" y="120" font-size="13" font-family="inherit" fill="currentColor">conversor</text>
+  <text x="300" y="30" font-size="13" font-family="inherit" fill="var(--acc)">Em curto à massa, por ordem de probabilidade:</text>
+  <text x="300" y="48" font-size="13" font-family="inherit" fill="var(--acc)">TVS, cerâmico rachado, MOSFET/díodo, carga a jusante</text>
+</svg>

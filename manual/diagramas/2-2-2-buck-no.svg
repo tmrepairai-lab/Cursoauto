@@ -1,0 +1,43 @@
+<svg viewBox="0 0 760 330" xmlns="http://www.w3.org/2000/svg">
+  <!-- schematic -->
+  <text x="20" y="45" font-size="13" font-family="inherit" fill="currentColor">Vin 12 V</text>
+  <line x1="80" y1="40" x2="140" y2="40" stroke="currentColor" stroke-width="2"/>
+  <rect x="140" y="25" width="60" height="30" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="150" y="45" font-size="13" font-family="inherit" fill="currentColor">Q alto</text>
+  <line x1="200" y1="40" x2="240" y2="40" stroke="currentColor" stroke-width="2"/>
+  <line x1="240" y1="40" x2="240" y2="110" stroke="currentColor" stroke-width="2"/>
+  <circle cx="240" cy="110" r="5" fill="var(--acc)"/>
+  <text x="180" y="105" font-size="13" font-family="inherit" fill="var(--acc)">SW</text>
+  <rect x="210" y="130" width="60" height="30" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="217" y="150" font-size="13" font-family="inherit" fill="currentColor">Q baixo</text>
+  <line x1="240" y1="110" x2="240" y2="130" stroke="currentColor" stroke-width="2"/>
+  <line x1="240" y1="160" x2="240" y2="190" stroke="currentColor" stroke-width="2"/>
+  <line x1="220" y1="190" x2="260" y2="190" stroke="currentColor" stroke-width="2"/>
+  <!-- inductor -->
+  <line x1="240" y1="110" x2="280" y2="110" stroke="currentColor" stroke-width="2"/>
+  <path d="M280 110 q10 -16 20 0 q10 -16 20 0 q10 -16 20 0 q10 -16 20 0" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="300" y="85" font-size="13" font-family="inherit" fill="currentColor">L</text>
+  <line x1="360" y1="110" x2="420" y2="110" stroke="currentColor" stroke-width="2"/>
+  <!-- cap -->
+  <line x1="400" y1="110" x2="400" y2="140" stroke="currentColor" stroke-width="2"/>
+  <line x1="385" y1="140" x2="415" y2="140" stroke="currentColor" stroke-width="2"/>
+  <line x1="385" y1="148" x2="415" y2="148" stroke="currentColor" stroke-width="2"/>
+  <line x1="400" y1="148" x2="400" y2="190" stroke="currentColor" stroke-width="2"/>
+  <line x1="380" y1="190" x2="420" y2="190" stroke="currentColor" stroke-width="2"/>
+  <text x="425" y="150" font-size="13" font-family="inherit" fill="currentColor">Cout</text>
+  <text x="425" y="115" font-size="13" font-family="inherit" fill="currentColor">Vout 5 V</text>
+  <!-- waveform -->
+  <text x="500" y="30" font-size="13" font-family="inherit" fill="currentColor">tensão em SW</text>
+  <path d="M500 120 L520 120 L520 50 L560 50 L560 120 L620 120 L620 50 L660 50 L660 120 L720 120 L720 50 L740 50" fill="none" stroke="var(--acc)" stroke-width="2"/>
+  <text x="520" y="45" font-size="12" font-family="inherit" fill="currentColor">Vin</text>
+  <text x="565" y="138" font-size="12" font-family="inherit" fill="currentColor">~0 V</text>
+  <line x1="520" y1="160" x2="560" y2="160" stroke="currentColor" stroke-width="1.5"/>
+  <line x1="520" y1="160" x2="620" y2="160" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="510" y="180" font-size="12" font-family="inherit" fill="currentColor">D·T  (D ≈ Vout/Vin)</text>
+  <!-- inductor current -->
+  <text x="500" y="225" font-size="13" font-family="inherit" fill="currentColor">corrente em L</text>
+  <path d="M500 290 L520 290 L560 250 L620 290 L660 250 L720 290 L740 270" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="20" y="250" font-size="13" font-family="inherit" fill="currentColor">Hiccup: rajadas curtas a cada poucos ms = curto na saída.</text>
+  <text x="20" y="272" font-size="13" font-family="inherit" fill="currentColor">Rajadas com toque entre elas = baixa carga, normal.</text>
+  <text x="20" y="294" font-size="13" font-family="inherit" fill="currentColor">Nó parado = sem enable, UVLO, bootstrap ou controlador.</text>
+</svg>

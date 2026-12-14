@@ -1,0 +1,31 @@
+<svg viewBox="0 0 760 470" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="26" font-size="15" font-family="inherit" fill="currentColor">Ignição: primário (tensão e corrente) e secundário, forma típica</text>
+  <g stroke="currentColor" stroke-width="1" stroke-dasharray="3 5">
+    <line x1="70" y1="130" x2="740" y2="130"/>
+    <line x1="70" y1="240" x2="740" y2="240"/>
+    <line x1="70" y1="400" x2="740" y2="400"/>
+    <line x1="300" y1="40" x2="300" y2="450"/>
+  </g>
+  <polyline fill="none" stroke="var(--acc)" stroke-width="3" points="80,100 160,100 160,128 300,128 300,48 306,90 440,92 448,75 456,112 464,85 472,106 480,92 488,102 496,96 520,100 720,100"/>
+  <polyline fill="none" stroke="currentColor" stroke-width="3" points="80,240 160,240 200,215 250,194 300,182 300,240 720,240"/>
+  <polyline fill="none" stroke="var(--acc)" stroke-width="3" points="80,400 160,400 162,408 300,404 300,280 304,380 440,376 446,360 454,420 462,370 470,412 478,385 486,405 494,395 520,400 720,400"/>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="20" y="104">12 V</text>
+    <text x="20" y="134">0 V</text>
+    <text x="20" y="244">0 A</text>
+    <text x="20" y="404">0 kV</text>
+    <text x="560" y="80">primário: tensão</text>
+    <text x="560" y="210">primário: corrente</text>
+    <text x="560" y="300">secundário</text>
+    <text x="165" y="150">carga (dwell)</text>
+    <text x="312" y="56">pico 300–400 V</text>
+    <text x="165" y="172">rampa até 6–8 A</text>
+    <text x="252" y="44">corte</text>
+    <text x="310" y="288">disparo 8–15 kV</text>
+    <text x="320" y="366">queima 1–2 kV</text>
+    <text x="490" y="350">oscilações</text>
+    <line x1="300" y1="430" x2="440" y2="430" stroke="currentColor"/>
+    <line x1="440" y1="424" x2="440" y2="436" stroke="currentColor"/>
+    <text x="320" y="455">tempo de queima 1–2 ms</text>
+  </g>
+</svg>

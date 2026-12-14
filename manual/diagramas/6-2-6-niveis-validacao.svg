@@ -1,0 +1,16 @@
+<svg viewBox="0 0 760 380" xmlns="http://www.w3.org/2000/svg">
+  <text x="380" y="24" text-anchor="middle" font-size="15" font-family="inherit" fill="currentColor">Níveis de validação de uma ECU reparada</text>
+  <rect x="40" y="290" width="680" height="60" rx="6" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="60" y="316" font-size="14" font-family="inherit" fill="currentColor">0 · Dados</text>
+  <text x="60" y="336" font-size="13" font-family="inherit" fill="currentColor">flash e EEPROM comparadas com a cópia inicial (SHA-256, byte a byte)</text>
+  <rect x="90" y="215" width="580" height="60" rx="6" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="110" y="241" font-size="14" font-family="inherit" fill="currentColor">1 · Bancada estática</text>
+  <text x="110" y="261" font-size="13" font-family="inherit" fill="currentColor">consumos, relé, comunicação, códigos, entradas, saídas</text>
+  <rect x="140" y="140" width="480" height="60" rx="6" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="160" y="166" font-size="14" font-family="inherit" fill="currentColor">2 · Esforço controlado</text>
+  <text x="160" y="186" font-size="13" font-family="inherit" fill="currentColor">9–16 V, frio e calor, vibração, horas de ensaio</text>
+  <rect x="190" y="65" width="380" height="60" rx="6" fill="var(--panel)" stroke="var(--acc)" stroke-width="2"/>
+  <text x="210" y="91" font-size="14" font-family="inherit" fill="currentColor">3 · No carro</text>
+  <text x="210" y="111" font-size="13" font-family="inherit" fill="currentColor">causa externa tratada, imobilizador, estrada</text>
+  <text x="380" y="372" text-anchor="middle" font-size="13" font-family="inherit" fill="var(--acc)">Cada nível só começa quando o anterior passou; o relatório regista todos</text>
+</svg>

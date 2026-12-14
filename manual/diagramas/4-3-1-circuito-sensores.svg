@@ -1,0 +1,36 @@
+<svg viewBox="0 0 760 320" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="26" font-size="15" font-family="inherit" fill="currentColor">NTC com pull-up (em cima) e sensor de pressão de 3 fios (em baixo), ligados à ECU</text>
+  <rect x="30" y="50" width="300" height="260" rx="8" fill="var(--panel)" stroke="currentColor" stroke-width="1.5"/>
+  <g stroke="currentColor" stroke-width="1.5" fill="none">
+    <line x1="95" y1="96" x2="120" y2="96"/>
+    <rect x="115" y="96" width="10" height="30"/>
+    <line x1="120" y1="126" x2="120" y2="140"/>
+    <line x1="120" y1="140" x2="520" y2="140"/>
+    <line x1="200" y1="140" x2="200" y2="150"/>
+    <line x1="170" y1="190" x2="520" y2="190"/>
+    <rect x="520" y="130" width="30" height="70"/>
+    <line x1="95" y1="230" x2="560" y2="230"/>
+    <line x1="240" y1="260" x2="560" y2="260"/>
+    <line x1="170" y1="290" x2="560" y2="290"/>
+    <rect x="560" y="220" width="110" height="80" rx="4"/>
+  </g>
+  <circle cx="200" cy="140" r="3" fill="currentColor"/>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="42" y="72">ECU</text>
+    <text x="42" y="100">5 V</text>
+    <text x="135" y="112">pull-up 1–3 kΩ</text>
+    <text x="188" y="166">ADC</text>
+    <text x="42" y="194">massa sens.</text>
+    <text x="42" y="234">5 V</text>
+    <text x="200" y="264">ADC</text>
+    <text x="42" y="294">massa sens.</text>
+    <text x="560" y="170">NTC</text>
+    <text x="575" y="255">sensor de</text>
+    <text x="575" y="275">pressão</text>
+    <text x="350" y="133">sinal (≈5 V se aberto)</text>
+    <text x="350" y="184">massa</text>
+    <text x="350" y="224">5 V de referência</text>
+    <text x="350" y="254">sinal 0,5–4,5 V</text>
+    <text x="350" y="284">massa</text>
+  </g>
+</svg>

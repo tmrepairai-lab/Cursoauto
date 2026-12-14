@@ -1,0 +1,30 @@
+<svg viewBox="0 0 760 300" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="26" font-size="15" font-family="inherit" fill="currentColor">Pressões de combustível típicas (escala logarítmica, bar)</text>
+  <g stroke="currentColor" stroke-width="1">
+    <line x1="230" y1="250" x2="740" y2="250"/>
+    <line x1="230" y1="245" x2="230" y2="255"/><line x1="357" y1="245" x2="357" y2="255"/>
+    <line x1="485" y1="245" x2="485" y2="255"/><line x1="612" y1="245" x2="612" y2="255"/><line x1="740" y1="245" x2="740" y2="255"/>
+  </g>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="225" y="272">1</text><text x="350" y="272">10</text><text x="474" y="272">100</text><text x="597" y="272">1000</text><text x="720" y="272">10000</text>
+    <text x="20" y="64">Injeção indireta</text>
+    <text x="20" y="104">Alimentação diesel</text>
+    <text x="20" y="144">Injeção direta gasolina</text>
+    <text x="20" y="184">Common-rail EA189</text>
+    <text x="20" y="224">Common-rail atual</text>
+  </g>
+  <g fill="var(--acc)">
+    <rect x="290" y="52" width="40" height="16"/>
+    <rect x="230" y="92" width="99" height="16"/>
+    <rect x="446" y="132" width="114" height="16"/>
+    <rect x="536" y="172" width="109" height="16"/>
+    <rect x="536" y="212" width="127" height="16"/>
+  </g>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="340" y="65">3–6 bar</text>
+    <text x="340" y="105">baixa pressão, 1–6 bar</text>
+    <text x="568" y="145">50–350 bar</text>
+    <text x="655" y="185">250 a ~1800</text>
+    <text x="672" y="225">até 2500</text>
+  </g>
+</svg>

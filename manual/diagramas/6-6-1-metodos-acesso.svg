@@ -1,0 +1,47 @@
+<svg viewBox="0 0 760 470" xmlns="http://www.w3.org/2000/svg">
+  <text x="380" y="24" text-anchor="middle" font-size="15" font-family="inherit" fill="currentColor">Portas de acesso à memória de um módulo</text>
+  <!-- Ferramenta -->
+  <rect x="20" y="70" width="120" height="70" rx="6" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="80" y="100" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">Ferramenta</text>
+  <text x="80" y="120" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">(portátil)</text>
+  <!-- Legend -->
+  <text x="20" y="250" font-size="13" font-family="inherit" fill="currentColor">1 OBD (no carro)</text>
+  <text x="20" y="274" font-size="13" font-family="inherit" fill="currentColor">2 Bench (pelo conector)</text>
+  <text x="20" y="298" font-size="13" font-family="inherit" fill="var(--acc)">3 Boot (pinos de arranque)</text>
+  <text x="20" y="322" font-size="13" font-family="inherit" fill="var(--acc)">4 BDM / JTAG (depuração)</text>
+  <text x="20" y="346" font-size="13" font-family="inherit" fill="currentColor">5 Leitura direta do chip</text>
+  <!-- Módulo -->
+  <rect x="300" y="50" width="440" height="390" rx="8" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="520" y="72" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">Módulo (ECU)</text>
+  <rect x="360" y="90" width="230" height="70" rx="6" fill="var(--panel)" stroke="currentColor" stroke-width="1.5"/>
+  <text x="475" y="118" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">Software: bootloader</text>
+  <text x="475" y="138" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">serviços de diagnóstico</text>
+  <rect x="360" y="210" width="230" height="110" rx="6" fill="var(--panel)" stroke="var(--acc)" stroke-width="2"/>
+  <text x="475" y="236" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">Microcontrolador</text>
+  <text x="475" y="258" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">flash de programa</text>
+  <text x="475" y="278" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">flash de dados</text>
+  <text x="475" y="298" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">ROM de arranque (BSL)</text>
+  <rect x="360" y="360" width="230" height="60" rx="6" fill="var(--panel)" stroke="currentColor" stroke-width="1.5"/>
+  <text x="475" y="386" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">EEPROM externa</text>
+  <text x="475" y="405" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">(gerações antigas)</text>
+  <line x1="475" y1="160" x2="475" y2="210" stroke="currentColor" stroke-width="1.5"/>
+  <line x1="475" y1="320" x2="475" y2="360" stroke="currentColor" stroke-width="1.5"/>
+  <!-- Paths from tool (x=140) to targets, with numbers at x=330 -->
+  <line x1="140" y1="85" x2="360" y2="110" stroke="currentColor" stroke-width="2"/>
+  <line x1="140" y1="100" x2="360" y2="145" stroke="currentColor" stroke-width="2" stroke-dasharray="6 4"/>
+  <line x1="140" y1="115" x2="360" y2="245" stroke="var(--acc)" stroke-width="2"/>
+  <line x1="140" y1="125" x2="360" y2="295" stroke="var(--acc)" stroke-width="2" stroke-dasharray="6 4"/>
+  <line x1="140" y1="135" x2="360" y2="390" stroke="currentColor" stroke-width="2"/>
+  <text x="345" y="100" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">1</text>
+  <text x="345" y="132" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">2</text>
+  <text x="345" y="226" text-anchor="middle" font-size="13" font-family="inherit" fill="var(--acc)">3</text>
+  <text x="345" y="275" text-anchor="middle" font-size="13" font-family="inherit" fill="var(--acc)">4</text>
+  <text x="345" y="364" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">5</text>
+  <!-- right notes -->
+  <text x="665" y="118" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">exige software</text>
+  <text x="665" y="136" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">a correr</text>
+  <text x="665" y="258" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">não depende</text>
+  <text x="665" y="276" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">do software</text>
+  <text x="665" y="394" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">só o chip</text>
+  <text x="380" y="462" text-anchor="middle" font-size="13" font-family="inherit" fill="var(--acc)">De 1 para 5: mais invasivo e menos dependente do software</text>
+</svg>

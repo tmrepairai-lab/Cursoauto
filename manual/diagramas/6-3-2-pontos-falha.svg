@@ -1,0 +1,28 @@
+<svg viewBox="0 0 760 360" xmlns="http://www.w3.org/2000/svg">
+  <rect x="40" y="250" width="680" height="30" fill="var(--panel)" stroke="currentColor"/>
+  <text x="380" y="270" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">Base metálica (dissipador)</text>
+  <rect x="80" y="220" width="420" height="30" fill="none" stroke="currentColor"/>
+  <text x="290" y="240" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">Substrato cerâmico (alumina) com pistas de filme espesso</text>
+  <rect x="150" y="196" width="90" height="24" fill="var(--panel)" stroke="currentColor"/>
+  <text x="195" y="213" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">Chip</text>
+  <path d="M175 196 C 190 140, 260 140, 300 220" fill="none" stroke="var(--acc)" stroke-width="3"/>
+  <path d="M215 196 C 300 100, 520 100, 590 170" fill="none" stroke="var(--acc)" stroke-width="3"/>
+  <rect x="570" y="170" width="40" height="80" fill="none" stroke="currentColor"/>
+  <text x="560" y="300" text-anchor="end" font-size="13" font-family="inherit" fill="currentColor">Terminal do quadro</text>
+  <rect x="640" y="90" width="60" height="160" fill="none" stroke="currentColor" stroke-dasharray="5 4"/>
+  <text x="670" y="80" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">Bobina</text>
+  <line x1="610" y1="200" x2="640" y2="200" stroke="currentColor" stroke-width="2"/>
+  <circle cx="178" cy="190" r="10" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="60" y="160" font-size="13" font-family="inherit" fill="currentColor">1 pé do fio no chip</text>
+  <line x1="120" y1="166" x2="170" y2="184" stroke="currentColor"/>
+  <circle cx="590" cy="172" r="10" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="430" y="70" font-size="13" font-family="inherit" fill="currentColor">2 ligação ao terminal</text>
+  <line x1="500" y1="76" x2="585" y2="162" stroke="currentColor"/>
+  <circle cx="625" cy="200" r="10" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="560" y="330" font-size="13" font-family="inherit" fill="currentColor">3 junta da bobina</text>
+  <line x1="620" y1="318" x2="625" y2="212" stroke="currentColor"/>
+  <line x1="100" y1="220" x2="110" y2="250" stroke="var(--acc)" stroke-width="2"/>
+  <text x="40" y="330" font-size="13" font-family="inherit" fill="currentColor">4 fissura do substrato</text>
+  <line x1="100" y1="316" x2="106" y2="284" stroke="currentColor"/>
+  <text x="40" y="30" font-size="14" font-family="inherit" fill="currentColor">Pontos típicos de falha por fadiga térmica e vibração</text>
+</svg>

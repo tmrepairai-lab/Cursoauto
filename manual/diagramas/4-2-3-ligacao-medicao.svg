@@ -1,0 +1,30 @@
+<svg viewBox="0 0 760 300" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="26" font-size="15" font-family="inherit" fill="currentColor">Intercalar o amperímetro no negativo sem nunca interromper a alimentação do carro</text>
+  <g fill="var(--panel)" stroke="currentColor" stroke-width="1.5">
+    <rect x="40" y="90" width="140" height="90" rx="6"/>
+    <rect x="560" y="90" width="160" height="90" rx="6"/>
+    <circle cx="370" cy="230" r="34"/>
+  </g>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="70" y="130">Bateria</text>
+    <text x="70" y="150">polo −</text>
+    <text x="575" y="130">Terminal − do</text>
+    <text x="575" y="150">carro (após sensor)</text>
+    <text x="362" y="235">A</text>
+  </g>
+  <g stroke="currentColor" stroke-width="2" fill="none">
+    <polyline points="180,160 260,160 260,230 336,230"/>
+    <polyline points="404,230 480,230 480,160 560,160"/>
+  </g>
+  <g stroke="var(--acc)" stroke-width="4" fill="none">
+    <polyline points="180,110 300,110"/>
+    <line x1="300" y1="110" x2="440" y2="80"/>
+    <polyline points="440,110 560,110"/>
+  </g>
+  <circle cx="300" cy="110" r="5" fill="var(--acc)"/>
+  <circle cx="440" cy="110" r="5" fill="var(--acc)"/>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="250" y="68">ponte (interruptor ou cabo com pinças)</text>
+    <text x="20" y="290">Ordem: fechar a ponte, tirar o terminal do polo, ligar o amperímetro, abrir a ponte.</text>
+  </g>
+</svg>

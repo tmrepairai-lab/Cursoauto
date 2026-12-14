@@ -1,0 +1,52 @@
+<svg viewBox="0 0 800 460" xmlns="http://www.w3.org/2000/svg">
+  <text x="400" y="24" text-anchor="middle" font-size="15" font-family="inherit" fill="currentColor">Alimentações de 5 V para sensores e a avaria em cadeia</text>
+  <!-- ECU boundary -->
+  <rect x="20" y="44" width="360" height="380" rx="6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="30" y="64" font-size="13" font-family="inherit" fill="currentColor">dentro da ECU</text>
+  <!-- ref -->
+  <rect x="40" y="80" width="110" height="40" rx="4" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="95" y="105" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">5 V referência</text>
+  <!-- trackers -->
+  <rect x="200" y="80" width="140" height="40" rx="4" fill="var(--panel)" stroke="var(--acc)" stroke-width="2"/>
+  <text x="270" y="105" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">tracker A</text>
+  <rect x="200" y="170" width="140" height="40" rx="4" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="270" y="195" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">tracker B</text>
+  <rect x="200" y="260" width="140" height="40" rx="4" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="270" y="285" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">tracker C</text>
+  <line x1="150" y1="100" x2="200" y2="100" stroke="currentColor" stroke-width="2"/>
+  <line x1="175" y1="100" x2="175" y2="280" stroke="currentColor" stroke-width="2"/>
+  <line x1="175" y1="190" x2="200" y2="190" stroke="currentColor" stroke-width="2"/>
+  <line x1="175" y1="280" x2="200" y2="280" stroke="currentColor" stroke-width="2"/>
+  <!-- ADC input -->
+  <rect x="40" y="330" width="320" height="76" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <text x="200" y="352" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">entrada de sinal: resistência série,</text>
+  <text x="200" y="370" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">pull-up/pull-down de diagnóstico,</text>
+  <text x="200" y="388" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">condensador e clamp → ADC</text>
+  <!-- sensors A -->
+  <line x1="340" y1="100" x2="520" y2="100" stroke="var(--acc)" stroke-width="3"/>
+  <line x1="460" y1="100" x2="460" y2="140" stroke="var(--acc)" stroke-width="3"/>
+  <rect x="520" y="82" width="200" height="36" rx="4" fill="none" stroke="var(--acc)" stroke-width="2"/>
+  <text x="620" y="105" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">pressão do rail (em curto)</text>
+  <line x1="460" y1="140" x2="520" y2="140" stroke="var(--acc)" stroke-width="3"/>
+  <rect x="520" y="124" width="200" height="34" rx="4" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="620" y="146" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">sensor de cames</text>
+  <!-- sensors B -->
+  <line x1="340" y1="190" x2="520" y2="190" stroke="currentColor" stroke-width="2"/>
+  <line x1="460" y1="190" x2="460" y2="230" stroke="currentColor" stroke-width="2"/>
+  <rect x="520" y="174" width="200" height="34" rx="4" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="620" y="196" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">pedal, pista 1</text>
+  <line x1="460" y1="230" x2="520" y2="230" stroke="currentColor" stroke-width="2"/>
+  <rect x="520" y="214" width="200" height="34" rx="4" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="620" y="236" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">pressão de sobrealimentação</text>
+  <!-- sensors C -->
+  <line x1="340" y1="280" x2="520" y2="280" stroke="currentColor" stroke-width="2"/>
+  <rect x="520" y="264" width="200" height="34" rx="4" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="620" y="286" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">pedal, pista 2</text>
+  <text x="430" y="72" font-size="12" font-family="inherit" fill="var(--acc)">5 V cai para ~0 V</text>
+  <!-- consequences -->
+  <text x="400" y="340" font-size="13" font-family="inherit" fill="currentColor">Consequência no carro (exemplo):</text>
+  <text x="400" y="360" font-size="13" font-family="inherit" fill="currentColor">· DTC de tensão de referência A</text>
+  <text x="400" y="380" font-size="13" font-family="inherit" fill="currentColor">· sem sinal de cames → não arranca</text>
+  <text x="400" y="400" font-size="13" font-family="inherit" fill="currentColor">· leitura de rail absurda</text>
+  <text x="400" y="445" text-anchor="middle" font-size="13" font-family="inherit" fill="var(--acc)">A distribuição real dos sensores por tracker varia: confirma no esquema</text>
+</svg>

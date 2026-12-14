@@ -1,0 +1,33 @@
+<svg viewBox="0 0 780 320" xmlns="http://www.w3.org/2000/svg">
+  <!-- LEFT: wrong -->
+  <text x="20" y="26" font-size="14" font-family="inherit" fill="var(--acc)">ERRADO: massa da ponta no primário</text>
+  <rect x="20" y="50" width="140" height="70" rx="6" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="32" y="80" font-size="13" font-family="inherit" fill="currentColor">rede direta</text>
+  <text x="32" y="98" font-size="12" font-family="inherit" fill="currentColor">fase / neutro</text>
+  <rect x="200" y="50" width="160" height="70" rx="6" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="212" y="80" font-size="13" font-family="inherit" fill="currentColor">primário da fonte</text>
+  <text x="212" y="98" font-size="12" font-family="inherit" fill="currentColor">«massa» ≠ terra</text>
+  <line x1="160" y1="85" x2="200" y2="85" stroke="currentColor" stroke-width="2"/>
+  <rect x="200" y="190" width="160" height="60" rx="6" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="212" y="225" font-size="13" font-family="inherit" fill="currentColor">osciloscópio</text>
+  <line x1="250" y1="120" x2="250" y2="190" stroke="var(--acc)" stroke-width="3"/>
+  <text x="258" y="160" font-size="12" font-family="inherit" fill="var(--acc)">massa da ponta</text>
+  <line x1="200" y1="240" x2="90" y2="240" stroke="var(--acc)" stroke-width="3"/>
+  <line x1="90" y1="240" x2="90" y2="120" stroke="var(--acc)" stroke-width="3"/>
+  <text x="20" y="275" font-size="12" font-family="inherit" fill="currentColor">terra do cabo → quadro → neutro</text>
+  <text x="20" y="300" font-size="13" font-family="inherit" fill="var(--acc)">= curto-circuito da rede pela ponta</text>
+  <!-- RIGHT: correct -->
+  <text x="430" y="26" font-size="14" font-family="inherit" fill="currentColor">CERTO</text>
+  <rect x="430" y="50" width="160" height="70" rx="6" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="442" y="80" font-size="13" font-family="inherit" fill="currentColor">primário da fonte</text>
+  <rect x="430" y="190" width="160" height="60" rx="6" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="442" y="225" font-size="13" font-family="inherit" fill="currentColor">osciloscópio</text>
+  <rect x="620" y="130" width="140" height="50" rx="6" fill="var(--panel)" stroke="var(--acc)" stroke-width="2"/>
+  <text x="630" y="152" font-size="12" font-family="inherit" fill="currentColor">ponta diferencial</text>
+  <text x="630" y="168" font-size="12" font-family="inherit" fill="currentColor">de alta tensão</text>
+  <line x1="560" y1="120" x2="660" y2="130" stroke="currentColor" stroke-width="2"/>
+  <line x1="580" y1="120" x2="700" y2="130" stroke="currentColor" stroke-width="2"/>
+  <line x1="690" y1="180" x2="590" y2="215" stroke="currentColor" stroke-width="2"/>
+  <text x="430" y="285" font-size="12" font-family="inherit" fill="currentColor">ou osciloscópio com entradas isoladas classificadas,</text>
+  <text x="430" y="302" font-size="12" font-family="inherit" fill="currentColor">ou medir só no secundário</text>
+</svg>

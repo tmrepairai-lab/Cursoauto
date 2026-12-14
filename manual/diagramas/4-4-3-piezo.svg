@@ -1,0 +1,22 @@
+<svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="26" font-size="15" font-family="inherit" fill="currentColor">Injetor piezoelétrico: tensão na pilha (cima) e corrente (baixo)</text>
+  <g stroke="currentColor" stroke-width="1" stroke-dasharray="3 5">
+    <line x1="70" y1="70" x2="740" y2="70"/>
+    <line x1="70" y1="130" x2="740" y2="130"/>
+    <line x1="70" y1="250" x2="740" y2="250"/>
+  </g>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="10" y="74">~150 V</text>
+    <text x="20" y="134">0 V</text>
+    <text x="20" y="254">0 A</text>
+  </g>
+  <polyline fill="none" stroke="var(--acc)" stroke-width="3" points="80,130 100,130 115,70 130,70 145,130 260,130 275,70 480,70 495,130 740,130"/>
+  <polyline fill="none" stroke="currentColor" stroke-width="3" points="80,250 100,250 107,200 115,250 130,250 137,300 145,250 260,250 267,200 275,250 480,250 487,300 495,250 740,250"/>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="290" y="60">patamar 100–200 V: pilha alongada, sem consumo</text>
+    <text x="80" y="165">pré-injeção</text>
+    <text x="285" y="210">carga: +10 a 20 A, 100–200 µs</text>
+    <text x="505" y="300">descarga: impulso negativo</text>
+    <text x="20" y="332">A duração da injeção é o intervalo entre o impulso de carga e o de descarga.</text>
+  </g>
+</svg>

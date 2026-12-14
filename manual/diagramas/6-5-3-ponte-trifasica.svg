@@ -1,0 +1,44 @@
+<svg viewBox="0 0 760 390" xmlns="http://www.w3.org/2000/svg">
+  <line x1="60" y1="40" x2="520" y2="40" stroke="currentColor" stroke-width="2"/>
+  <text x="60" y="30" font-size="13" font-family="inherit" fill="currentColor">+12 V (via proteção de polaridade)</text>
+  <line x1="140" y1="290" x2="460" y2="290" stroke="currentColor" stroke-width="2"/><line x1="460" y1="290" x2="460" y2="305" stroke="currentColor" stroke-width="2"/><line x1="460" y1="335" x2="460" y2="345" stroke="currentColor" stroke-width="2"/><line x1="60" y1="345" x2="520" y2="345" stroke="currentColor" stroke-width="2"/>
+  <text x="60" y="370" font-size="13" font-family="inherit" fill="currentColor">massa</text>
+  <rect x="445" y="305" width="30" height="30" fill="var(--panel)" stroke="var(--acc)" stroke-width="2"/>
+  <text x="485" y="325" text-anchor="start" font-size="13" font-family="inherit" fill="currentColor">shunt (mΩ)</text>
+  <line x1="140" y1="40" x2="140" y2="80" stroke="currentColor" stroke-width="2"/>
+  <rect x="115" y="80" width="50" height="50" fill="none" stroke="var(--acc)" stroke-width="2"/>
+  <text x="140" y="110" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">Q1</text>
+  <line x1="140" y1="130" x2="140" y2="210" stroke="currentColor" stroke-width="2"/>
+  <rect x="115" y="210" width="50" height="50" fill="none" stroke="var(--acc)" stroke-width="2"/>
+  <text x="140" y="240" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">Q2</text>
+  <line x1="140" y1="260" x2="140" y2="290" stroke="currentColor" stroke-width="2"/>
+  <line x1="260" y1="40" x2="260" y2="80" stroke="currentColor" stroke-width="2"/>
+  <rect x="235" y="80" width="50" height="50" fill="none" stroke="var(--acc)" stroke-width="2"/>
+  <text x="260" y="110" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">Q3</text>
+  <line x1="260" y1="130" x2="260" y2="210" stroke="currentColor" stroke-width="2"/>
+  <rect x="235" y="210" width="50" height="50" fill="none" stroke="var(--acc)" stroke-width="2"/>
+  <text x="260" y="240" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">Q4</text>
+  <line x1="260" y1="260" x2="260" y2="290" stroke="currentColor" stroke-width="2"/>
+  <line x1="380" y1="40" x2="380" y2="80" stroke="currentColor" stroke-width="2"/>
+  <rect x="355" y="80" width="50" height="50" fill="none" stroke="var(--acc)" stroke-width="2"/>
+  <text x="380" y="110" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">Q5</text>
+  <line x1="380" y1="130" x2="380" y2="210" stroke="currentColor" stroke-width="2"/>
+  <rect x="355" y="210" width="50" height="50" fill="none" stroke="var(--acc)" stroke-width="2"/>
+  <text x="380" y="240" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">Q6</text>
+  <line x1="380" y1="260" x2="380" y2="290" stroke="currentColor" stroke-width="2"/>
+  <line x1="140" y1="150" x2="566" y2="150" stroke="currentColor"/>
+  <line x1="260" y1="170" x2="566" y2="170" stroke="currentColor"/>
+  <line x1="380" y1="190" x2="566" y2="190" stroke="currentColor"/>
+  <text x="146" y="145" font-size="13" font-family="inherit" fill="currentColor">U</text>
+  <text x="266" y="165" font-size="13" font-family="inherit" fill="currentColor">V</text>
+  <text x="386" y="185" font-size="13" font-family="inherit" fill="currentColor">W</text>
+  <circle cx="620" cy="170" r="55" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="620" y="166" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">Motor</text>
+  <text x="620" y="186" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">BLDC</text>
+  <rect x="560" y="260" width="180" height="50" rx="6" fill="var(--panel)" stroke="currentColor"/>
+  <text x="650" y="282" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">Hall / ângulo, ou</text>
+  <text x="650" y="300" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">força contraeletromotriz</text>
+  <line x1="620" y1="225" x2="620" y2="260" stroke="currentColor" stroke-dasharray="5 4"/>
+  <text x="560" y="60" font-size="13" font-family="inherit" fill="currentColor">Driver de gate + micro</text>
+  <text x="560" y="78" font-size="13" font-family="inherit" fill="currentColor">comandam Q1–Q6 por PWM</text>
+</svg>

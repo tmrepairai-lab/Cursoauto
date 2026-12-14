@@ -1,0 +1,27 @@
+<svg viewBox="0 0 760 290" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="22" font-size="15" font-family="inherit" fill="currentColor">Tensão no terminal de comando (driver low-side) ao desligar a bobina de um relé (fora de escala)</text>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="40" y="50">sem supressão</text>
+    <text x="290" y="50">resistência 470–680 Ω</text>
+    <text x="540" y="50">díodo</text>
+  </g>
+  <g stroke="currentColor" stroke-width="1" stroke-dasharray="3 5">
+    <line x1="40" y1="150" x2="240" y2="150"/><line x1="290" y1="150" x2="490" y2="150"/><line x1="540" y1="150" x2="740" y2="150"/>
+    <line x1="40" y1="200" x2="240" y2="200"/><line x1="290" y1="200" x2="490" y2="200"/><line x1="540" y1="200" x2="740" y2="200"/>
+  </g>
+  <polyline fill="none" stroke="var(--acc)" stroke-width="2.5" points="40,150 60,150 60,200 120,200 120,60 126,150 130,140 135,156 140,150 240,150"/>
+  <polyline fill="none" stroke="var(--acc)" stroke-width="2.5" points="290,150 310,150 310,200 370,200 370,105 375,125 382,140 395,150 490,150"/>
+  <polyline fill="none" stroke="var(--acc)" stroke-width="2.5" points="540,150 560,150 560,200 620,200 620,146 660,146 668,150 740,150"/>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="130" y="75">pico de 100–300 V</text>
+    <text x="380" y="105">dezenas de V</text>
+    <text x="580" y="135">~0,7 V acima de 12 V</text>
+    <text x="40" y="145">12 V</text>
+    <text x="40" y="218">≈ 0 V</text>
+    <text x="84" y="218">driver ligado</text>
+    <text x="40" y="250">Destrói drivers sem grampo.</text>
+    <text x="290" y="250">Sem polaridade, abre depressa.</text>
+    <text x="540" y="250">Tem polaridade; abertura</text>
+    <text x="540" y="268">dos contactos mais lenta.</text>
+  </g>
+</svg>

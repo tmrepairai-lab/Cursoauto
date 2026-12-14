@@ -1,0 +1,28 @@
+<svg viewBox="0 0 740 260" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="28" font-size="14" font-family="inherit" fill="currentColor">Vista de cima</text>
+  <!-- trace left -->
+  <rect x="40" y="70" width="230" height="14" fill="var(--panel)" stroke="currentColor" stroke-width="1.5"/>
+  <!-- trace right -->
+  <rect x="450" y="70" width="250" height="14" fill="var(--panel)" stroke="currentColor" stroke-width="1.5"/>
+  <!-- damaged zone -->
+  <path d="M275 66 L300 90 L330 64 L360 92 L390 66 L420 90 L445 68" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="300" y="120" font-size="13" font-family="inherit" fill="currentColor">zona corroída</text>
+  <!-- exposed copper -->
+  <rect x="230" y="70" width="40" height="14" fill="var(--acc)"/>
+  <rect x="450" y="70" width="40" height="14" fill="var(--acc)"/>
+  <text x="180" y="60" font-size="12" font-family="inherit" fill="currentColor">cobre raspado e estanhado</text>
+  <!-- wire -->
+  <path d="M250 74 L470 74" fill="none" stroke="var(--acc)" stroke-width="2.5"/>
+  <text x="390" y="52" font-size="12" font-family="inherit" fill="var(--acc)">fio esmaltado</text>
+  <!-- cross section -->
+  <text x="20" y="160" font-size="14" font-family="inherit" fill="currentColor">Corte</text>
+  <rect x="40" y="215" width="660" height="20" fill="var(--panel)" stroke="currentColor" stroke-width="1.5"/>
+  <text x="300" y="250" font-size="12" font-family="inherit" fill="currentColor">laminado</text>
+  <rect x="40" y="207" width="230" height="8" fill="currentColor"/>
+  <rect x="450" y="207" width="250" height="8" fill="currentColor"/>
+  <circle cx="360" cy="203" r="3" fill="var(--acc)"/>
+  <line x1="250" y1="203" x2="470" y2="203" stroke="var(--acc)" stroke-width="2.5"/>
+  <path d="M230 207 Q 360 170 490 207" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text x="510" y="185" font-size="12" font-family="inherit" fill="currentColor">máscara UV por cima</text>
+  <text x="510" y="200" font-size="12" font-family="inherit" fill="currentColor">fixa e isola o fio</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg">
+  <!-- Edge -->
+  <text x="20" y="30" font-size="14" font-family="inherit" fill="currentColor">Flanco</text>
+  <path d="M30 120 L90 120 L110 60 L170 60 L190 120 L250 120 L270 60 L330 60" fill="none" stroke="currentColor" stroke-width="2"/>
+  <line x1="30" y1="90" x2="340" y2="90" stroke="var(--acc)" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <circle cx="100" cy="90" r="5" fill="var(--acc)"/>
+  <text x="200" y="85" font-size="13" font-family="inherit" fill="var(--acc)">nível</text>
+  <!-- Pulse width -->
+  <text x="400" y="30" font-size="14" font-family="inherit" fill="currentColor">Largura de impulso (glitch)</text>
+  <path d="M410 120 L450 120 L450 60 L520 60 L520 120 L570 120 L570 60 L576 60 L576 120 L620 120 L620 60 L690 60 L690 120 L730 120" fill="none" stroke="currentColor" stroke-width="2"/>
+  <circle cx="576" cy="90" r="5" fill="var(--acc)"/>
+  <text x="545" y="145" font-size="13" font-family="inherit" fill="var(--acc)">&lt; 50 µs dispara</text>
+  <!-- Runt -->
+  <text x="20" y="195" font-size="14" font-family="inherit" fill="currentColor">Runt</text>
+  <path d="M30 300 L80 300 L90 230 L150 230 L160 300 L200 300 L210 265 L230 265 L240 300 L280 300 L290 230 L340 230" fill="none" stroke="currentColor" stroke-width="2"/>
+  <line x1="30" y1="280" x2="340" y2="280" stroke="var(--acc)" stroke-width="1" stroke-dasharray="5 4"/>
+  <line x1="30" y1="245" x2="340" y2="245" stroke="var(--acc)" stroke-width="1" stroke-dasharray="5 4"/>
+  <circle cx="220" cy="265" r="5" fill="var(--acc)"/>
+  <text x="180" y="325" font-size="13" font-family="inherit" fill="var(--acc)">passa um limiar, não o outro</text>
+  <!-- Timeout -->
+  <text x="400" y="195" font-size="14" font-family="inherit" fill="currentColor">Timeout (o sinal parou)</text>
+  <path d="M410 300 L425 300 L425 240 L440 240 L440 300 L455 300 L455 240 L470 240 L470 300 L485 300 L485 240 L500 240 L500 300 L730 300" fill="none" stroke="currentColor" stroke-width="2"/>
+  <line x1="500" y1="315" x2="620" y2="315" stroke="var(--acc)" stroke-width="1.5"/>
+  <line x1="500" y1="308" x2="500" y2="322" stroke="var(--acc)" stroke-width="1.5"/>
+  <line x1="620" y1="308" x2="620" y2="322" stroke="var(--acc)" stroke-width="1.5"/>
+  <circle cx="620" cy="300" r="5" fill="var(--acc)"/>
+  <text x="520" y="335" font-size="13" font-family="inherit" fill="var(--acc)">sem flanco durante T</text>
+</svg>

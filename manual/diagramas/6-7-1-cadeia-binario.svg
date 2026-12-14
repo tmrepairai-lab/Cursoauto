@@ -1,0 +1,33 @@
+<svg viewBox="0 0 780 330" xmlns="http://www.w3.org/2000/svg">
+  <text x="390" y="24" text-anchor="middle" font-size="15" font-family="inherit" fill="currentColor">Estrutura de binário de um diesel (conceito)</text>
+  <rect x="20" y="60" width="140" height="70" rx="6" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="90" y="88" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">Pedal + rpm</text>
+  <text x="90" y="108" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">→ binário pedido</text>
+  <rect x="20" y="160" width="140" height="80" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <text x="90" y="184" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">outros pedidos:</text>
+  <text x="90" y="204" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">ESP, caixa,</text>
+  <text x="90" y="222" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">cruzeiro, ralenti</text>
+  <rect x="210" y="60" width="200" height="180" rx="6" fill="var(--panel)" stroke="var(--acc)" stroke-width="2"/>
+  <text x="310" y="86" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">Limitadores (ganha o menor)</text>
+  <text x="310" y="112" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">por rotação / mudança</text>
+  <text x="310" y="134" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">altitude e temperatura</text>
+  <text x="310" y="156" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">fumo (massa de ar)</text>
+  <text x="310" y="178" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">proteção de componentes</text>
+  <text x="310" y="200" text-anchor="middle" font-size="13" font-family="inherit" fill="var(--acc)">emergência por avaria</text>
+  <rect x="460" y="90" width="140" height="80" rx="6" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="530" y="118" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">Binário →</text>
+  <text x="530" y="138" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">quantidade</text>
+  <text x="530" y="158" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">+ correções</text>
+  <rect x="640" y="60" width="125" height="180" rx="6" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="702" y="86" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">Execução</text>
+  <text x="702" y="112" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">duração</text>
+  <text x="702" y="134" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">avanço, pré/pós</text>
+  <text x="702" y="156" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">rail alvo</text>
+  <text x="702" y="178" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">turbo alvo</text>
+  <text x="702" y="200" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">ar alvo (EGR)</text>
+  <line x1="160" y1="95" x2="210" y2="110" stroke="currentColor" stroke-width="2"/><polygon points="210,110 200,103 198,113" fill="currentColor"/>
+  <line x1="160" y1="200" x2="210" y2="185" stroke="currentColor" stroke-width="2"/><polygon points="210,185 199,183 202,193" fill="currentColor"/>
+  <line x1="410" y1="130" x2="460" y2="130" stroke="currentColor" stroke-width="2"/><polygon points="460,130 451,125 451,135" fill="currentColor"/>
+  <line x1="600" y1="130" x2="640" y2="130" stroke="currentColor" stroke-width="2"/><polygon points="640,130 631,125 631,135" fill="currentColor"/>
+  <text x="390" y="290" text-anchor="middle" font-size="13" font-family="inherit" fill="var(--acc)">No diagnóstico: comparar real com especificado em cada elo (quantidade, ar, turbo, rail)</text>
+</svg>

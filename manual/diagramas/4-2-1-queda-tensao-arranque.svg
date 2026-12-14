@@ -1,0 +1,34 @@
+<svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="24" font-size="15" font-family="inherit" fill="currentColor">Queda de tensão no circuito de arranque: medir com o motor de arranque a rodar</text>
+  <rect x="40" y="130" width="130" height="80" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="70" y="175" font-size="14" font-family="inherit" fill="currentColor">Bateria</text>
+  <rect x="60" y="116" width="18" height="14" fill="currentColor"/>
+  <rect x="132" y="116" width="18" height="14" fill="currentColor"/>
+  <text x="63" y="110" font-size="13" font-family="inherit" fill="currentColor">+</text>
+  <text x="137" y="110" font-size="13" font-family="inherit" fill="currentColor">−</text>
+  <rect x="520" y="120" width="200" height="100" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="560" y="165" font-size="14" font-family="inherit" fill="currentColor">Motor de arranque</text>
+  <text x="560" y="185" font-size="13" font-family="inherit" fill="currentColor">(no bloco / caixa)</text>
+  <circle cx="540" cy="140" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="552" y="144" font-size="13" font-family="inherit" fill="currentColor">borne 30</text>
+  <g stroke="currentColor" stroke-width="4" fill="none">
+    <polyline points="69,116 69,80 540,80 540,133"/>
+    <polyline points="141,210 141,280 620,280 620,220"/>
+  </g>
+  <rect x="280" y="72" width="40" height="16" fill="var(--panel)" stroke="currentColor"/>
+  <text x="270" y="66" font-size="13" font-family="inherit" fill="currentColor">porta-fusíveis SA</text>
+  <text x="300" y="298" font-size="13" font-family="inherit" fill="currentColor">massa: bateria → carroçaria → trança → bloco</text>
+  <g stroke="var(--acc)" stroke-width="2" fill="none" stroke-dasharray="6 4">
+    <polyline points="69,122 200,122 200,105 470,105 470,140 533,140"/>
+    <polyline points="147,200 230,200 230,255 600,255 600,222"/>
+  </g>
+  <circle cx="340" cy="105" r="16" fill="var(--panel)" stroke="var(--acc)" stroke-width="2"/>
+  <text x="333" y="110" font-size="14" font-family="inherit" fill="var(--acc)">V</text>
+  <circle cx="400" cy="255" r="16" fill="var(--panel)" stroke="var(--acc)" stroke-width="2"/>
+  <text x="393" y="260" font-size="14" font-family="inherit" fill="var(--acc)">V</text>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="180" y="160">lado positivo: polo + → borne 30, até ~0,5 V</text>
+    <text x="240" y="240">lado negativo: bloco → polo −, até ~0,3 V</text>
+    <text x="20" y="328">Pontas no chumbo dos polos, não nos terminais: assim a ligação polo–terminal também entra na medição.</text>
+  </g>
+</svg>

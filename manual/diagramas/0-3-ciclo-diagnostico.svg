@@ -1,0 +1,19 @@
+<svg viewBox="0 0 660 150" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="seta-0-3" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="currentColor"/></marker></defs>
+<rect x="10" y="20" width="110" height="44" rx="4" fill="var(--panel)" stroke="currentColor"/>
+<text x="65" y="47" font-size="14" font-family="inherit" fill="currentColor" text-anchor="middle">Sintoma</text>
+<rect x="140" y="20" width="110" height="44" rx="4" fill="var(--panel)" stroke="currentColor"/>
+<text x="195" y="47" font-size="14" font-family="inherit" fill="currentColor" text-anchor="middle">Hipóteses</text>
+<rect x="270" y="20" width="120" height="44" rx="4" fill="var(--panel)" stroke="var(--acc)" stroke-width="2"/>
+<text x="330" y="47" font-size="14" font-family="inherit" fill="var(--acc)" text-anchor="middle">Valor esperado</text>
+<rect x="410" y="20" width="110" height="44" rx="4" fill="var(--panel)" stroke="currentColor"/>
+<text x="465" y="47" font-size="14" font-family="inherit" fill="currentColor" text-anchor="middle">Medição</text>
+<rect x="540" y="20" width="110" height="44" rx="4" fill="var(--panel)" stroke="currentColor"/>
+<text x="595" y="47" font-size="14" font-family="inherit" fill="currentColor" text-anchor="middle">Conclusão</text>
+<line x1="120" y1="42" x2="138" y2="42" stroke="currentColor" marker-end="url(#seta-0-3)"/>
+<line x1="250" y1="42" x2="268" y2="42" stroke="currentColor" marker-end="url(#seta-0-3)"/>
+<line x1="390" y1="42" x2="408" y2="42" stroke="currentColor" marker-end="url(#seta-0-3)"/>
+<line x1="520" y1="42" x2="538" y2="42" stroke="currentColor" marker-end="url(#seta-0-3)"/>
+<polyline points="595,64 595,108 195,108 195,66" fill="none" stroke="currentColor" stroke-dasharray="5 3" marker-end="url(#seta-0-3)"/>
+<text x="395" y="132" font-size="13" font-family="inherit" fill="currentColor" text-anchor="middle">hipótese refutada: volta à lista e passa à seguinte</text>
+</svg>

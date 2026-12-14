@@ -1,0 +1,33 @@
+<svg viewBox="0 0 780 300" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="26" font-size="15" font-family="inherit" fill="currentColor">Ciclo de vida típico de um código de emissões (regras OBD/EOBD)</text>
+  <g fill="var(--panel)" stroke="currentColor" stroke-width="1.5">
+    <rect x="20" y="60" width="130" height="56" rx="6"/>
+    <rect x="190" y="60" width="130" height="56" rx="6"/>
+    <rect x="360" y="60" width="150" height="56" rx="6"/>
+    <rect x="550" y="60" width="200" height="56" rx="6"/>
+    <rect x="360" y="200" width="150" height="56" rx="6"/>
+    <rect x="550" y="200" width="200" height="56" rx="6"/>
+  </g>
+  <rect x="360" y="60" width="150" height="56" rx="6" fill="none" stroke="var(--acc)" stroke-width="3"/>
+  <g font-size="14" font-family="inherit" fill="currentColor" text-anchor="middle">
+    <text x="85" y="84">Teste falha</text><text x="85" y="104">(1.º ciclo)</text>
+    <text x="255" y="84">Pendente</text><text x="255" y="104">sem MIL</text>
+    <text x="435" y="84">Confirmado</text><text x="435" y="104">MIL acesa</text>
+    <text x="650" y="84">Memorizado, MIL apagada</text><text x="650" y="104">contador a descer</text>
+    <text x="435" y="224">Falha grave de</text><text x="435" y="244">combustão: MIL pisca</text>
+    <text x="650" y="224">Apagado da memória</text><text x="650" y="244">(sem nova falha)</text>
+  </g>
+  <g stroke="currentColor" stroke-width="1.5" fill="none">
+    <line x1="150" y1="88" x2="186" y2="88"/><polyline points="180,83 186,88 180,93"/>
+    <line x1="320" y1="88" x2="356" y2="88"/><polyline points="350,83 356,88 350,93"/>
+    <line x1="510" y1="88" x2="546" y2="88"/><polyline points="540,83 546,88 540,93"/>
+    <line x1="650" y1="116" x2="650" y2="196"/><polyline points="645,190 650,196 655,190"/>
+    <line x1="85" y1="116" x2="85" y2="228"/><line x1="85" y1="228" x2="356" y2="228"/><polyline points="350,223 356,228 350,233"/>
+  </g>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="300" y="140">falha de novo no</text><text x="300" y="156">ciclo seguinte</text>
+    <text x="520" y="140">3 ciclos</text><text x="520" y="156">sem falha</text>
+    <text x="660" y="160">~40 ciclos de</text><text x="660" y="176">aquecimento</text>
+    <text x="100" y="216">imediato</text>
+  </g>
+</svg>

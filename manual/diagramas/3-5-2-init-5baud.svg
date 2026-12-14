@@ -1,0 +1,23 @@
+<svg viewBox="0 0 760 260" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="26" font-size="15" font-family="inherit" fill="currentColor">Inicialização a 5 baud na K-Line (ex.: endereço 0x01, centralina de motor VAG)</text>
+  <g stroke="currentColor" stroke-width="2" fill="var(--panel)">
+    <rect x="30" y="60" width="220" height="44"/>
+    <rect x="270" y="60" width="90" height="44"/>
+    <rect x="370" y="60" width="110" height="44"/>
+    <rect x="490" y="60" width="110" height="44"/>
+    <rect x="610" y="60" width="120" height="44"/>
+  </g>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="40" y="80">Tester: endereço a 5 bit/s</text><text x="40" y="97">10 bits × 200 ms = 2 s</text>
+    <text x="280" y="80">ECU: 0x55</text><text x="280" y="97">mede o baud</text>
+    <text x="380" y="80">ECU: KB1</text><text x="380" y="97">key byte 1</text>
+    <text x="500" y="80">ECU: KB2</text><text x="500" y="97">key byte 2</text>
+    <text x="620" y="80">Tester: ~KB2</text><text x="620" y="97">ECU: ~endereço</text>
+  </g>
+  <line x1="30" y1="130" x2="250" y2="130" stroke="var(--acc)" stroke-width="2"/>
+  <text x="70" y="150" font-size="13" font-family="inherit" fill="currentColor">lento, bit a bit</text>
+  <line x1="270" y1="130" x2="730" y2="130" stroke="var(--acc)" stroke-width="2"/>
+  <text x="400" y="150" font-size="13" font-family="inherit" fill="currentColor">à velocidade final (ex. 10 400 ou 9 600 bit/s)</text>
+  <text x="30" y="195" font-size="13" font-family="inherit" fill="currentColor">Inicialização rápida (KWP2000, ISO 14230): 25 ms a 0, 25 ms a 1, depois StartCommunication a 10 400 bit/s.</text>
+  <text x="30" y="218" font-size="13" font-family="inherit" fill="currentColor">Os key bytes dizem ao tester que protocolo e que temporizações a centralina usa.</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg viewBox="0 0 760 360" xmlns="http://www.w3.org/2000/svg">
+  <text x="380" y="24" text-anchor="middle" font-size="15" font-family="inherit" fill="currentColor">Corte esquemático de uma ECU de caixa colada (base de alumínio + tampa)</text>
+  <!-- tampa -->
+  <path d="M150 90 L150 70 L640 70 L640 90" fill="none" stroke="currentColor" stroke-width="3"/>
+  <!-- membrana -->
+  <rect x="520" y="62" width="40" height="8" fill="var(--acc)" stroke="none"/>
+  <line x1="540" y1="62" x2="590" y2="44" stroke="currentColor" stroke-width="1"/>
+  <text x="595" y="44" font-size="13" font-family="inherit" fill="currentColor">membrana de ventilação</text>
+  <!-- cordões de cola -->
+  <rect x="140" y="88" width="16" height="14" fill="var(--acc)" stroke="none"/>
+  <rect x="634" y="88" width="16" height="14" fill="var(--acc)" stroke="none"/>
+  <line x1="148" y1="102" x2="110" y2="140" stroke="currentColor" stroke-width="1"/>
+  <text x="20" y="156" font-size="13" font-family="inherit" fill="currentColor">cordão de silicone</text>
+  <text x="20" y="172" font-size="13" font-family="inherit" fill="currentColor">na ranhura da base</text>
+  <!-- base -->
+  <path d="M130 102 L660 102 L660 250 L130 250 Z" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <path d="M170 250 L170 280 M220 250 L220 280 M270 250 L270 280 M320 250 L320 280 M370 250 L370 280 M420 250 L420 280 M470 250 L470 280 M520 250 L520 280 M570 250 L570 280 M620 250 L620 280" stroke="currentColor" stroke-width="2"/>
+  <text x="395" y="302" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">base de alumínio fundido (dissipador, alhetas)</text>
+  <!-- cavidade -->
+  <rect x="160" y="112" width="470" height="70" fill="none" stroke="none"/>
+  <!-- PCB -->
+  <rect x="165" y="150" width="460" height="10" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="400" y="145" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">PCB multicamada com verniz</text>
+  <!-- componentes -->
+  <rect x="200" y="122" width="50" height="28" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <text x="225" y="116" text-anchor="middle" font-size="12" font-family="inherit" fill="currentColor">MCU</text>
+  <rect x="500" y="130" width="40" height="20" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <text x="520" y="124" text-anchor="middle" font-size="12" font-family="inherit" fill="currentColor">potência</text>
+  <!-- pedestal térmico -->
+  <rect x="495" y="160" width="50" height="10" fill="var(--acc)" stroke="none"/>
+  <rect x="495" y="170" width="50" height="80" fill="none" stroke="currentColor" stroke-dasharray="4 3"/>
+  <line x1="545" y1="166" x2="690" y2="190" stroke="currentColor" stroke-width="1"/>
+  <text x="600" y="210" font-size="13" font-family="inherit" fill="currentColor">pasta/almofada térmica</text>
+  <text x="600" y="226" font-size="13" font-family="inherit" fill="currentColor">sobre pedestal da base</text>
+  <!-- conector -->
+  <rect x="40" y="190" width="90" height="50" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="85" y="220" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">conector</text>
+  <line x1="130" y1="200" x2="200" y2="160" stroke="currentColor" stroke-width="1.5"/>
+  <line x1="130" y1="215" x2="210" y2="160" stroke="currentColor" stroke-width="1.5"/>
+  <text x="40" y="262" font-size="12" font-family="inherit" fill="currentColor">pinos press-fit</text>
+  <text x="40" y="277" font-size="12" font-family="inherit" fill="currentColor">ou soldados</text>
+  <!-- tampa label -->
+  <text x="180" y="62" font-size="13" font-family="inherit" fill="currentColor">tampa estampada (aço ou alumínio)</text>
+  <text x="380" y="340" text-anchor="middle" font-size="13" font-family="inherit" fill="var(--acc)">A cor de destaque: o que se corta, se renova ou se reaplica ao reabrir e fechar</text>
+</svg>

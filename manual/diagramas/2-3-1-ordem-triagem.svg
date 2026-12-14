@@ -1,0 +1,23 @@
+<svg viewBox="0 0 780 200" xmlns="http://www.w3.org/2000/svg">
+  <rect x="10" y="40" width="130" height="70" rx="8" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="22" y="70" font-size="14" font-family="inherit" fill="currentColor">1. Inspeção</text>
+  <text x="22" y="92" font-size="12" font-family="inherit" fill="currentColor">visual, história</text>
+  <rect x="165" y="40" width="130" height="70" rx="8" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="173" y="70" font-size="13" font-family="inherit" fill="currentColor">2. Alimentações</text>
+  <text x="177" y="92" font-size="12" font-family="inherit" fill="currentColor">a frio e a quente</text>
+  <rect x="320" y="40" width="130" height="70" rx="8" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="332" y="70" font-size="14" font-family="inherit" fill="currentColor">3. Clock</text>
+  <text x="332" y="92" font-size="12" font-family="inherit" fill="currentColor">cristal, oscilador</text>
+  <rect x="475" y="40" width="130" height="70" rx="8" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="487" y="70" font-size="14" font-family="inherit" fill="currentColor">4. Reset</text>
+  <text x="487" y="92" font-size="12" font-family="inherit" fill="currentColor">supervisor, watchdog</text>
+  <rect x="630" y="40" width="140" height="70" rx="8" fill="var(--panel)" stroke="var(--acc)" stroke-width="2"/>
+  <text x="642" y="70" font-size="14" font-family="inherit" fill="currentColor">5. Sinais</text>
+  <text x="642" y="92" font-size="12" font-family="inherit" fill="currentColor">comunicação, E/S</text>
+  <line x1="140" y1="75" x2="165" y2="75" stroke="var(--acc)" stroke-width="2"/>
+  <line x1="295" y1="75" x2="320" y2="75" stroke="var(--acc)" stroke-width="2"/>
+  <line x1="450" y1="75" x2="475" y2="75" stroke="var(--acc)" stroke-width="2"/>
+  <line x1="605" y1="75" x2="630" y2="75" stroke="var(--acc)" stroke-width="2"/>
+  <text x="10" y="150" font-size="13" font-family="inherit" fill="currentColor">Cada passo pressupõe o anterior: se um falha, resolve-se esse antes de avançar.</text>
+  <text x="10" y="172" font-size="13" font-family="inherit" fill="currentColor">A avaria está entre o último ponto bom e o primeiro ponto mau.</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg viewBox="0 0 760 350" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="26" font-size="15" font-family="inherit" fill="currentColor">Dois sinais de posição espelhados (exemplo típico; confirma o teu sistema)</text>
+  <g stroke="currentColor" stroke-width="1">
+    <line x1="100" y1="300" x2="680" y2="300"/>
+    <line x1="100" y1="50" x2="100" y2="300"/>
+  </g>
+  <g stroke="currentColor" stroke-width="1" stroke-dasharray="3 5">
+    <line x1="100" y1="60" x2="680" y2="60"/>
+    <line x1="100" y1="84" x2="680" y2="84"/>
+    <line x1="100" y1="276" x2="680" y2="276"/>
+  </g>
+  <line x1="100" y1="276" x2="660" y2="84" stroke="var(--acc)" stroke-width="3"/>
+  <line x1="100" y1="84" x2="660" y2="276" stroke="currentColor" stroke-width="3"/>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="50" y="64">5,0 V</text>
+    <text x="50" y="88">4,5 V</text>
+    <text x="50" y="280">0,5 V</text>
+    <text x="60" y="304">0 V</text>
+    <text x="92" y="320">0 %</text>
+    <text x="640" y="320">100 %</text>
+    <text x="330" y="320">abertura do atuador</text>
+    <text x="610" y="140">sinal 1</text>
+    <text x="610" y="230">sinal 2</text>
+    <text x="250" y="342">Sinais espelhados: sinal 1 + sinal 2 ≈ 5 V em todo o curso.</text>
+  </g>
+</svg>

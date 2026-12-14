@@ -1,0 +1,28 @@
+<svg viewBox="0 0 760 320" xmlns="http://www.w3.org/2000/svg">
+  <rect x="30" y="120" width="150" height="70" rx="10" fill="var(--panel)" stroke="currentColor"/>
+  <text x="105" y="150" text-anchor="middle" font-size="15" font-family="inherit" fill="currentColor">Repouso</text>
+  <text x="105" y="172" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">µA, transceptor em sleep</text>
+  <rect x="300" y="30" width="170" height="70" rx="10" fill="var(--panel)" stroke="var(--acc)" stroke-width="2.5"/>
+  <text x="385" y="60" text-anchor="middle" font-size="15" font-family="inherit" fill="currentColor">Acordado</text>
+  <text x="385" y="82" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">envia e recebe tudo</text>
+  <rect x="300" y="210" width="170" height="70" rx="10" fill="var(--panel)" stroke="currentColor"/>
+  <text x="385" y="240" text-anchor="middle" font-size="15" font-family="inherit" fill="currentColor">Preparar repouso</text>
+  <text x="385" y="262" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">temporizador a correr</text>
+  <rect x="580" y="120" width="160" height="70" rx="10" fill="none" stroke="currentColor" stroke-dasharray="5 4"/>
+  <text x="660" y="148" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">Fontes de despertar:</text>
+  <text x="660" y="166" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">+15, CAN, LIN,</text>
+  <text x="660" y="184" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">linha dedicada, local</text>
+  <line x1="180" y1="135" x2="300" y2="70" stroke="currentColor" stroke-width="2"/>
+  <polygon points="300,70 288,70 294,80" fill="currentColor"/>
+  <text x="190" y="80" font-size="13" font-family="inherit" fill="currentColor">despertar</text>
+  <line x1="385" y1="100" x2="385" y2="210" stroke="currentColor" stroke-width="2"/>
+  <polygon points="379,198 385,210 391,198" fill="currentColor"/>
+  <text x="375" y="150" text-anchor="end" font-size="13" font-family="inherit" fill="currentColor">ninguém pede rede</text>
+  <text x="375" y="168" text-anchor="end" font-size="13" font-family="inherit" fill="currentColor">(+15 off, sem NM)</text>
+  <line x1="300" y1="245" x2="180" y2="180" stroke="currentColor" stroke-width="2"/>
+  <polygon points="180,180 192,180 186,190" fill="currentColor"/>
+  <text x="140" y="245" font-size="13" font-family="inherit" fill="currentColor">tempo esgotado</text>
+  <path d="M 470 245 Q 540 160 470 70" fill="none" stroke="var(--acc)" stroke-width="2"/>
+  <polygon points="470,70 476,82 482,72" fill="var(--acc)"/>
+  <text x="512" y="165" font-size="13" font-family="inherit" fill="currentColor">NM ou +15</text>
+</svg>

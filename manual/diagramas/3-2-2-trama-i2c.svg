@@ -1,0 +1,17 @@
+<svg viewBox="0 0 760 260" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="26" font-size="15" font-family="inherit" fill="currentColor">Byte de endereço I2C: 24C02 no endereço 0x50, escrita (0xA0 no fio)</text>
+  <text x="20" y="80" font-size="13" font-family="inherit" fill="currentColor">SCL</text>
+  <text x="20" y="160" font-size="13" font-family="inherit" fill="currentColor">SDA</text>
+  <polyline fill="none" stroke="currentColor" stroke-width="2.5" points="60,60 100,60 100,90 125,90 125,60 150,60 150,90 175,90 175,60 200,60 200,90 225,90 225,60 250,60 250,90 275,90 275,60 300,60 300,90 325,90 325,60 350,60 350,90 375,90 375,60 400,60 400,90 425,90 425,60 450,60 450,90 475,90 475,60 500,60 500,90 525,90 525,60 550,60 550,90 575,90 575,60 740,60"/>
+  <polyline fill="none" stroke="var(--acc)" stroke-width="2.5" points="60,140 80,140 80,170 100,170 100,140 150,140 150,170 200,170 200,140 250,140 250,170 600,170 600,140 740,140"/>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="133" y="122">1</text><text x="183" y="122">0</text><text x="233" y="122">1</text><text x="283" y="122">0</text>
+    <text x="333" y="122">0</text><text x="383" y="122">0</text><text x="433" y="122">0</text><text x="476" y="122">W=0</text><text x="520" y="122">ACK</text>
+    <text x="55" y="196">START</text>
+    <text x="150" y="196">endereço de 7 bits (1010000)</text>
+    <text x="440" y="214">R/W</text>
+    <text x="505" y="196">escravo puxa SDA</text>
+    <text x="590" y="214">STOP</text>
+    <text x="40" y="246">Os dados só mudam com SCL em baixo. SDA a descer com SCL alto = START; a subir = STOP.</text>
+  </g>
+</svg>

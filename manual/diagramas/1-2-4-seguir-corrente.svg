@@ -1,0 +1,22 @@
+<svg viewBox="0 0 720 250" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="seta-1-2-4" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="var(--acc)"/></marker></defs>
+<rect x="20" y="80" width="100" height="60" rx="4" fill="var(--panel)" stroke="currentColor"/>
+<text x="70" y="106" font-size="14" font-family="inherit" fill="currentColor" text-anchor="middle">Fonte CC</text>
+<text x="70" y="126" font-size="13" font-family="inherit" fill="currentColor" text-anchor="middle">1 A, ≤ V nominal</text>
+<line x1="120" y1="110" x2="330" y2="110" stroke="currentColor" stroke-width="4"/>
+<text x="225" y="98" font-size="13" font-family="inherit" fill="currentColor" text-anchor="middle">barramento</text>
+<polyline points="330,110 330,60 590,60" fill="none" stroke="currentColor" stroke-width="4"/>
+<polyline points="330,110 330,160 590,160" fill="none" stroke="currentColor" stroke-width="4"/>
+<line x1="350" y1="74" x2="400" y2="74" stroke="var(--acc)" stroke-width="2" marker-end="url(#seta-1-2-4)"/>
+<rect x="590" y="44" width="110" height="32" rx="4" fill="var(--acc)" fill-opacity="0.35" stroke="var(--acc)" stroke-width="2"/>
+<text x="645" y="65" font-size="13" font-family="inherit" fill="currentColor" text-anchor="middle">MLCC em curto</text>
+<rect x="590" y="144" width="110" height="32" rx="4" fill="var(--panel)" stroke="currentColor"/>
+<text x="645" y="165" font-size="13" font-family="inherit" fill="currentColor" text-anchor="middle">C sem defeito</text>
+<line x1="440" y1="48" x2="440" y2="60" stroke="var(--acc)" stroke-width="2"/>
+<line x1="520" y1="48" x2="520" y2="60" stroke="var(--acc)" stroke-width="2"/>
+<text x="480" y="40" font-size="13" font-family="inherit" fill="var(--acc)" text-anchor="middle">ramo A: 0,80 mV</text>
+<line x1="440" y1="160" x2="440" y2="172" stroke="currentColor" stroke-width="2"/>
+<line x1="520" y1="160" x2="520" y2="172" stroke="currentColor" stroke-width="2"/>
+<text x="480" y="190" font-size="13" font-family="inherit" fill="currentColor" text-anchor="middle">ramo B: ≈ 0,002 mV</text>
+<text x="360" y="236" font-size="14" font-family="inherit" fill="currentColor" text-anchor="middle">só há queda onde há corrente: o ramo com milivolts leva ao curto</text>
+</svg>

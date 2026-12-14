@@ -1,0 +1,14 @@
+<svg viewBox="0 0 760 320" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="26" font-size="15" font-family="inherit" fill="currentColor">Ripple no B+ (acoplamento AC, ~100 mV/div, ~0,5 ms/div), alternador com carga</text>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="60" y="62">Ponte boa: picos regulares e iguais, tipicamente &lt; 100–300 mV pico a pico</text>
+    <text x="60" y="182">Díodo aberto: um em cada três picos falta e a tensão afunda nessa posição</text>
+    <text x="60" y="300">Díodo em curto: amplitude muito maior e irregular, zumbido no rádio, consumo com o carro parado</text>
+  </g>
+  <path d="M60,120 Q75,80 90,120 Q105,80 120,120 Q135,80 150,120 Q165,80 180,120 Q195,80 210,120 Q225,80 240,120 Q255,80 270,120 Q285,80 300,120 Q315,80 330,120 Q345,80 360,120 Q375,80 390,120 Q405,80 420,120 Q435,80 450,120 Q465,80 480,120 Q495,80 510,120 Q525,80 540,120 Q555,80 570,120 Q585,80 600,120 Q615,80 630,120 Q645,80 660,120" fill="none" stroke="var(--acc)" stroke-width="2.5"/>
+  <path d="M60,240 Q75,200 90,240 Q105,200 120,240 Q135,290 150,240 Q165,200 180,240 Q195,200 210,240 Q225,290 240,240 Q255,200 270,240 Q285,200 300,240 Q315,290 330,240 Q345,200 360,240 Q375,200 390,240 Q405,290 420,240 Q435,200 450,240 Q465,200 480,240 Q495,290 510,240 Q525,200 540,240 Q555,200 570,240 Q585,290 600,240 Q615,200 630,240 Q645,200 660,240" fill="none" stroke="var(--acc)" stroke-width="2.5"/>
+  <g stroke="currentColor" stroke-width="1" stroke-dasharray="3 5">
+    <line x1="60" y1="120" x2="660" y2="120"/>
+    <line x1="60" y1="240" x2="660" y2="240"/>
+  </g>
+</svg>

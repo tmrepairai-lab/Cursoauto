@@ -1,0 +1,23 @@
+<svg viewBox="0 0 740 310" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="26" font-size="15" font-family="inherit" fill="currentColor">Sensor de pressão absoluta ratiométrico (exemplo: 0,2–3 bar abs → 0,5–4,5 V)</text>
+  <g stroke="currentColor" stroke-width="1.5">
+    <line x1="100" y1="50" x2="100" y2="260"/>
+    <line x1="100" y1="260" x2="720" y2="260"/>
+  </g>
+  <g stroke="currentColor" stroke-width="1" stroke-dasharray="3 5">
+    <line x1="100" y1="80" x2="720" y2="80"/>
+    <line x1="100" y1="240" x2="720" y2="240"/>
+  </g>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="50" y="85">4,5 V</text>
+    <text x="50" y="245">0,5 V</text>
+    <text x="95" y="282">0</text><text x="292" y="282">1</text><text x="492" y="282">2</text><text x="680" y="282">3 bar</text>
+    <text x="120" y="70">zona reservada: curto ao 5 V / aberto</text>
+    <text x="300" y="232">zona reservada: curto à massa</text>
+    <text x="310" y="216">motor parado em Viseu: ~0,955 bar ≈ 1,6 V</text>
+    <text x="330" y="112">plena carga ~2,4 bar ≈ 3,6 V</text>
+  </g>
+  <line x1="140" y1="240" x2="700" y2="80" stroke="var(--acc)" stroke-width="3"/>
+  <circle cx="291" cy="197" r="6" fill="var(--acc)"/>
+  <circle cx="580" cy="114" r="6" fill="var(--acc)"/>
+</svg>

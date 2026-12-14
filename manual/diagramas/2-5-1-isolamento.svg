@@ -1,0 +1,40 @@
+<svg viewBox="0 0 780 330" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="26" font-size="14" font-family="inherit" fill="currentColor">Sem isolamento</text>
+  <text x="410" y="26" font-size="14" font-family="inherit" fill="currentColor">Com transformador de isolamento</text>
+  <!-- LEFT: mains -->
+  <text x="20" y="70" font-size="13" font-family="inherit" fill="currentColor">fase</text>
+  <text x="20" y="150" font-size="13" font-family="inherit" fill="currentColor">neutro</text>
+  <line x1="70" y1="65" x2="250" y2="65" stroke="currentColor" stroke-width="2"/>
+  <line x1="70" y1="145" x2="250" y2="145" stroke="currentColor" stroke-width="2"/>
+  <line x1="90" y1="145" x2="90" y2="270" stroke="currentColor" stroke-width="2"/>
+  <line x1="75" y1="270" x2="105" y2="270" stroke="currentColor" stroke-width="2"/>
+  <line x1="80" y1="277" x2="100" y2="277" stroke="currentColor" stroke-width="2"/>
+  <text x="40" y="300" font-size="12" font-family="inherit" fill="currentColor">neutro à terra</text>
+  <rect x="250" y="50" width="90" height="110" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="262" y="110" font-size="13" font-family="inherit" fill="currentColor">aparelho</text>
+  <!-- person touching phase -->
+  <circle cx="200" cy="90" r="5" fill="var(--acc)"/>
+  <path d="M200 90 L200 220 L330 270" fill="none" stroke="var(--acc)" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <line x1="315" y1="270" x2="345" y2="270" stroke="currentColor" stroke-width="2"/>
+  <line x1="320" y1="277" x2="340" y2="277" stroke="currentColor" stroke-width="2"/>
+  <text x="140" y="250" font-size="12" font-family="inherit" fill="var(--acc)">corpo → chão</text>
+  <text x="200" y="320" font-size="12" font-family="inherit" fill="var(--acc)">fecha circuito: choque</text>
+  <!-- RIGHT -->
+  <line x1="410" y1="65" x2="450" y2="65" stroke="currentColor" stroke-width="2"/>
+  <line x1="410" y1="145" x2="450" y2="145" stroke="currentColor" stroke-width="2"/>
+  <rect x="450" y="50" width="70" height="110" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <line x1="485" y1="55" x2="485" y2="155" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="440" y="185" font-size="12" font-family="inherit" fill="currentColor">isolamento 1:1</text>
+  <line x1="520" y1="65" x2="660" y2="65" stroke="currentColor" stroke-width="2"/>
+  <line x1="520" y1="145" x2="660" y2="145" stroke="currentColor" stroke-width="2"/>
+  <rect x="660" y="50" width="90" height="110" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="672" y="110" font-size="13" font-family="inherit" fill="currentColor">aparelho</text>
+  <text x="530" y="58" font-size="12" font-family="inherit" fill="currentColor">secundário flutuante</text>
+  <circle cx="600" cy="65" r="5" fill="var(--acc)"/>
+  <path d="M600 65 L600 220 L700 270" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="6 4"/>
+  <line x1="685" y1="270" x2="715" y2="270" stroke="currentColor" stroke-width="2"/>
+  <line x1="690" y1="277" x2="710" y2="277" stroke="currentColor" stroke-width="2"/>
+  <text x="425" y="232" font-size="12" font-family="inherit" fill="currentColor">sem retorno: sem corrente</text>
+  <text x="430" y="305" font-size="12" font-family="inherit" fill="var(--acc)">Mas tocar nos dois condutores continua a ser letal,</text>
+  <text x="430" y="322" font-size="12" font-family="inherit" fill="var(--acc)">e o diferencial não atua no secundário.</text>
+</svg>

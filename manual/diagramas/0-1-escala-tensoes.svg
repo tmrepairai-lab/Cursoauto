@@ -1,0 +1,21 @@
+<svg viewBox="0 0 640 180" xmlns="http://www.w3.org/2000/svg">
+<text x="40" y="22" font-size="13" font-family="inherit" fill="currentColor">BAIXA TENSÃO</text>
+<text x="600" y="22" font-size="13" font-family="inherit" fill="currentColor" text-anchor="end">TENSÃO PERIGOSA (&gt; 60 V DC)</text>
+<rect x="40" y="76" width="332" height="20" fill="var(--panel)" stroke="currentColor"/>
+<rect x="372" y="76" width="228" height="20" fill="var(--acc)" fill-opacity="0.35" stroke="var(--acc)"/>
+<line x1="171" y1="58" x2="171" y2="76" stroke="currentColor"/>
+<text x="171" y="52" font-size="13" font-family="inherit" fill="currentColor" text-anchor="middle">5 V USB</text>
+<line x1="354" y1="58" x2="354" y2="76" stroke="currentColor"/>
+<text x="354" y="52" font-size="13" font-family="inherit" fill="currentColor" text-anchor="middle">48 V híbrido suave</text>
+<line x1="509" y1="58" x2="509" y2="76" stroke="currentColor"/>
+<text x="509" y="52" font-size="13" font-family="inherit" fill="currentColor" text-anchor="middle">325 V condensador</text>
+<line x1="242" y1="96" x2="242" y2="112" stroke="currentColor"/>
+<text x="242" y="128" font-size="13" font-family="inherit" fill="currentColor" text-anchor="middle">12 V carro</text>
+<line x1="372" y1="96" x2="372" y2="112" stroke="var(--acc)" stroke-width="2"/>
+<text x="372" y="128" font-size="13" font-family="inherit" fill="var(--acc)" text-anchor="middle">60 V limiar</text>
+<line x1="481" y1="96" x2="481" y2="112" stroke="currentColor"/>
+<text x="474" y="128" font-size="13" font-family="inherit" fill="currentColor" text-anchor="middle">230 V rede</text>
+<polyline points="526,96 526,146 582,146 582,96" fill="none" stroke="currentColor"/>
+<text x="560" y="166" font-size="13" font-family="inherit" fill="currentColor" text-anchor="middle">400–800 V tração</text>
+<text x="40" y="166" font-size="13" font-family="inherit" fill="currentColor">escala logarítmica, 1 V a 1000 V</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg viewBox="0 0 760 320" xmlns="http://www.w3.org/2000/svg">
+  <text x="40" y="30" font-size="14" font-family="inherit" fill="currentColor">Complementares (soma constante)</text>
+  <line x1="60" y1="260" x2="340" y2="260" stroke="currentColor"/>
+  <line x1="60" y1="260" x2="60" y2="50" stroke="currentColor"/>
+  <text x="54" y="84" text-anchor="end" font-size="13" font-family="inherit" fill="currentColor">4,5 V</text>
+  <text x="54" y="244" text-anchor="end" font-size="13" font-family="inherit" fill="currentColor">0,5 V</text>
+  <line x1="60" y1="240" x2="330" y2="80" stroke="var(--acc)" stroke-width="3"/>
+  <line x1="60" y1="80" x2="330" y2="240" stroke="currentColor" stroke-width="3" stroke-dasharray="8 5"/>
+  <text x="200" y="285" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">posição (fechado → aberto)</text>
+  <text x="440" y="30" font-size="14" font-family="inherit" fill="currentColor">Paralelas (inclinações diferentes)</text>
+  <line x1="440" y1="260" x2="720" y2="260" stroke="currentColor"/>
+  <line x1="440" y1="260" x2="440" y2="50" stroke="currentColor"/>
+  <line x1="440" y1="240" x2="710" y2="80" stroke="var(--acc)" stroke-width="3"/>
+  <line x1="440" y1="250" x2="710" y2="160" stroke="currentColor" stroke-width="3" stroke-dasharray="8 5"/>
+  <text x="580" y="285" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">posição (fechado → aberto)</text>
+  <text x="20" y="312" font-size="13" font-family="inherit" fill="currentColor">Contínuo: pista 1. Tracejado: pista 2. A ECU compara as duas; qualquer desacordo é erro de plausibilidade.</text>
+</svg>

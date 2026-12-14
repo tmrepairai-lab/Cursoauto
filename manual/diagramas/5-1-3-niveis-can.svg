@@ -1,0 +1,33 @@
+<svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg">
+  <text x="190" y="24" text-anchor="middle" font-size="15" font-family="inherit" fill="currentColor">CAN alta velocidade (ISO 11898-2)</text>
+  <text x="570" y="24" text-anchor="middle" font-size="15" font-family="inherit" fill="currentColor">CAN tolerante a falhas (ISO 11898-3)</text>
+  <!-- eixos esquerda -->
+  <line x1="60" y1="50" x2="60" y2="280" stroke="currentColor"/>
+  <line x1="60" y1="280" x2="340" y2="280" stroke="currentColor"/>
+  <text x="50" y="84" text-anchor="end" font-size="13" font-family="inherit" fill="currentColor">5 V</text>
+  <text x="50" y="146" text-anchor="end" font-size="13" font-family="inherit" fill="currentColor">3,5</text>
+  <text x="50" y="180" text-anchor="end" font-size="13" font-family="inherit" fill="currentColor">2,5</text>
+  <text x="50" y="214" text-anchor="end" font-size="13" font-family="inherit" fill="currentColor">1,5</text>
+  <text x="50" y="284" text-anchor="end" font-size="13" font-family="inherit" fill="currentColor">0</text>
+  <!-- HS: H -->
+  <polyline points="70,176 130,176 130,142 200,142 200,176 250,176 250,142 300,142 300,176 335,176" fill="none" stroke="var(--acc)" stroke-width="2.5"/>
+  <polyline points="70,180 130,180 130,214 200,214 200,180 250,180 250,214 300,214 300,180 335,180" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <text x="165" y="134" text-anchor="middle" font-size="13" font-family="inherit" fill="var(--acc)">CAN-H</text>
+  <text x="165" y="232" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">CAN-L</text>
+  <text x="80" y="300" font-size="13" font-family="inherit" fill="currentColor">recessivo</text>
+  <text x="140" y="300" font-size="13" font-family="inherit" fill="currentColor">dominante</text>
+  <!-- eixos direita -->
+  <line x1="440" y1="50" x2="440" y2="280" stroke="currentColor"/>
+  <line x1="440" y1="280" x2="740" y2="280" stroke="currentColor"/>
+  <text x="430" y="84" text-anchor="end" font-size="13" font-family="inherit" fill="currentColor">5 V</text>
+  <text x="430" y="125" text-anchor="end" font-size="13" font-family="inherit" fill="currentColor">3,6</text>
+  <text x="430" y="238" text-anchor="end" font-size="13" font-family="inherit" fill="currentColor">1,4</text>
+  <text x="430" y="284" text-anchor="end" font-size="13" font-family="inherit" fill="currentColor">0</text>
+  <polyline points="450,276 510,276 510,121 580,121 580,276 630,276 630,121 680,121 680,276 735,276" fill="none" stroke="var(--acc)" stroke-width="2.5"/>
+  <polyline points="450,80 510,80 510,234 580,234 580,80 630,80 630,234 680,234 680,80 735,80" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <text x="545" y="112" text-anchor="middle" font-size="13" font-family="inherit" fill="var(--acc)">CAN-H</text>
+  <text x="545" y="70" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">CAN-L</text>
+  <text x="450" y="300" font-size="13" font-family="inherit" fill="currentColor">recessivo</text>
+  <text x="520" y="300" font-size="13" font-family="inherit" fill="currentColor">dominante</text>
+  <text x="20" y="330" font-size="13" font-family="inherit" fill="currentColor">Valores típicos: dependem do transceptor, da alimentação e da carga do barramento.</text>
+</svg>

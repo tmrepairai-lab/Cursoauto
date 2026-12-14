@@ -1,0 +1,15 @@
+<svg viewBox="0 0 720 340" xmlns="http://www.w3.org/2000/svg">
+  <line x1="80" y1="40" x2="80" y2="280" stroke="currentColor" stroke-width="1.5"/>
+  <line x1="80" y1="170" x2="680" y2="170" stroke="currentColor" stroke-width="1.5"/>
+  <line x1="80" y1="280" x2="680" y2="280" stroke="currentColor" stroke-width="1"/>
+  <text x="70" y="60" text-anchor="end" font-size="13" font-family="inherit" fill="currentColor">+20 %</text>
+  <text x="70" y="174" text-anchor="end" font-size="13" font-family="inherit" fill="currentColor">0</text>
+  <text x="70" y="275" text-anchor="end" font-size="13" font-family="inherit" fill="currentColor">−20 %</text>
+  <text x="380" y="305" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">caudal de ar (ralenti → plena carga)</text>
+  <text x="30" y="30" font-size="13" font-family="inherit" fill="currentColor">correção total de mistura</text>
+  <path d="M 90 60 C 140 120, 220 150, 300 158 S 520 166, 670 167" fill="none" stroke="var(--acc)" stroke-width="2.5"/>
+  <text x="330" y="215" font-size="13" font-family="inherit" fill="var(--acc)">aditivo: grande ao ralenti, desaparece em carga</text>
+  <text x="330" y="233" font-size="13" font-family="inherit" fill="var(--acc)">(fuga de ar não medido)</text>
+  <line x1="90" y1="120" x2="670" y2="120" stroke="currentColor" stroke-width="2.5" stroke-dasharray="8 5"/>
+  <text x="330" y="110" font-size="13" font-family="inherit" fill="currentColor">multiplicativo: igual em todo o caudal (medidor de ar, pressão)</text>
+</svg>

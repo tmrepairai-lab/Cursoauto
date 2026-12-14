@@ -1,0 +1,32 @@
+<svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="24" font-size="15" font-family="inherit" fill="currentColor">Tensão na bateria durante o arranque de um diesel saudável (esboço, 1 s/div)</text>
+  <g stroke="currentColor" stroke-width="1" stroke-dasharray="3 5">
+    <line x1="80" y1="78" x2="720" y2="78"/>
+    <line x1="80" y1="113" x2="720" y2="113"/>
+    <line x1="80" y1="171" x2="720" y2="171"/>
+    <line x1="80" y1="216" x2="720" y2="216"/>
+  </g>
+  <g stroke="currentColor" stroke-width="1">
+    <line x1="80" y1="50" x2="80" y2="260"/>
+    <line x1="80" y1="260" x2="720" y2="260"/>
+  </g>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="30" y="82">14,2 V</text>
+    <text x="30" y="117">12,6 V</text>
+    <text x="30" y="175">10 V</text>
+    <text x="38" y="220">8 V</text>
+    <text x="80" y="278">0</text><text x="183" y="278">1 s</text><text x="290" y="278">2 s</text><text x="396" y="278">3 s</text><text x="503" y="278">4 s</text><text x="610" y="278">5 s</text>
+  </g>
+  <polyline fill="none" stroke="var(--acc)" stroke-width="2.5" points="80,113 165,113 165,122 240,122 242,216 248,200 252,171 259,180 267,166 274,180 282,166 289,180 297,166 304,180 312,166 319,180 327,166 334,180 342,166 349,180 357,166 364,180 372,166 379,180 387,166 394,180 402,166 420,150 440,108 500,106 520,104 545,80 720,78"/>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="92" y="100">repouso</text>
+    <text x="150" y="145">velas de incandescência</text>
+    <text x="250" y="240">inrush: 7–9 V durante ms</text>
+    <line x1="244" y1="226" x2="244" y2="218" stroke="currentColor"/>
+    <text x="275" y="202">ondulação de compressões</text>
+    <text x="452" y="135">motor pegou</text>
+    <text x="560" y="100">alternador a carregar</text>
+    <text x="20" y="305">Arranque estável abaixo de ~9,6 V com bateria carregada: bateria fraca ou resistência nos cabos.</text>
+    <text x="20" y="325">Vales de ondulação desiguais: compressão desigual entre cilindros (lição 5.4.2).</text>
+  </g>
+</svg>

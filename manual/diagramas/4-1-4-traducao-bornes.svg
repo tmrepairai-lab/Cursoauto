@@ -1,0 +1,37 @@
+<svg viewBox="0 0 760 290" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="24" font-size="15" font-family="inherit" fill="currentColor">Mesma função, nomes diferentes: tabela de tradução para ler esquemas de várias marcas</text>
+  <g fill="var(--panel)" stroke="currentColor" stroke-width="1">
+    <rect x="20" y="40" width="720" height="34"/>
+  </g>
+  <g font-size="14" font-family="inherit" fill="currentColor">
+    <text x="30" y="62">Função</text>
+    <text x="250" y="62">VAG</text>
+    <text x="370" y="62">PSA</text>
+    <text x="490" y="62">BMW</text>
+    <text x="630" y="62">Renault</text>
+  </g>
+  <g stroke="currentColor" stroke-width="1">
+    <line x1="20" y1="108" x2="740" y2="108"/>
+    <line x1="20" y1="142" x2="740" y2="142"/>
+    <line x1="20" y1="176" x2="740" y2="176"/>
+    <line x1="20" y1="210" x2="740" y2="210"/>
+    <line x1="20" y1="244" x2="740" y2="244"/>
+    <line x1="240" y1="40" x2="240" y2="244"/>
+    <line x1="360" y1="40" x2="360" y2="244"/>
+    <line x1="480" y1="40" x2="480" y2="244"/>
+    <line x1="620" y1="40" x2="620" y2="244"/>
+  </g>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="30" y="96">Positivo permanente</text>
+    <text x="250" y="96">30</text><text x="370" y="96">+BAT</text><text x="490" y="96">Kl. 30 / 30g / 30B</text><text x="630" y="96">+AVC</text>
+    <text x="30" y="130">Depois da ignição</text>
+    <text x="250" y="130">15</text><text x="370" y="130">+APC</text><text x="490" y="130">Kl. 15</text><text x="630" y="130">+APC</text>
+    <text x="30" y="164">Massa</text>
+    <text x="250" y="164">31</text><text x="370" y="164">M + código</text><text x="490" y="164">Kl. 31</text><text x="630" y="164">massa n.º</text>
+    <text x="30" y="198">Módulo de carroçaria</text>
+    <text x="250" y="198">J519</text><text x="370" y="198">BSI</text><text x="490" y="198">FRM/FEM/BDC</text><text x="630" y="198">UCH</text>
+    <text x="30" y="232">Centralina de motor</text>
+    <text x="250" y="232">J623</text><text x="370" y="232">1320</text><text x="490" y="232">DME / DDE</text><text x="630" y="232">120</text>
+  </g>
+  <text x="20" y="275" font-size="13" font-family="inherit" fill="var(--acc)">Códigos de uso corrente; a legenda do esquema da variante concreta é sempre a referência.</text>
+</svg>

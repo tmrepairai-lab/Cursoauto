@@ -1,0 +1,29 @@
+<svg viewBox="0 0 760 270" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="26" font-size="15" font-family="inherit" fill="currentColor">Leitura de uma EEPROM SPI 95xxx (comando READ 0x03, endereço de 16 bits)</text>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="20" y="70">CS#</text><text x="20" y="120">SCK</text><text x="20" y="170">MOSI</text><text x="20" y="220">MISO</text>
+  </g>
+  <polyline fill="none" stroke="var(--acc)" stroke-width="2.5" points="70,55 100,55 100,80 700,80 700,55 740,55"/>
+  <!-- SCK as burst blocks -->
+  <g stroke="currentColor" stroke-width="2" fill="none">
+    <polyline points="70,130 120,130 120,105 130,105 130,130 140,130 140,105 150,105 150,130 160,130 160,105 170,105 170,130 180,130 180,105 190,105 190,130 200,130"/>
+    <text x="210" y="124" font-size="13" font-family="inherit" fill="currentColor" stroke="none">…  8 + 16 + 8·n ciclos  …</text>
+    <polyline points="560,130 580,130 580,105 590,105 590,130 600,130 600,105 610,105 610,130 680,130 740,130"/>
+  </g>
+  <!-- MOSI segments -->
+  <g stroke="currentColor" stroke-width="2" fill="var(--panel)">
+    <rect x="110" y="155" width="120" height="26"/>
+    <rect x="230" y="155" width="200" height="26"/>
+    <rect x="430" y="205" width="260" height="26"/>
+  </g>
+  <line x1="430" y1="168" x2="690" y2="168" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="110" y1="218" x2="430" y2="218" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="128" y="173">0x03 (READ)</text>
+    <text x="250" y="173">endereço A15…A0</text>
+    <text x="445" y="160">MOSI irrelevante</text>
+    <text x="150" y="212">MISO em alta impedância</text>
+    <text x="450" y="223">dados D0, D1, D2… (auto-incremento)</text>
+    <text x="40" y="258">Modo 0 (CPOL=0, CPHA=0): o escravo lê no flanco ascendente de SCK e muda no descendente.</text>
+  </g>
+</svg>

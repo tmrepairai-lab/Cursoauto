@@ -1,0 +1,47 @@
+<svg viewBox="0 0 760 430" xmlns="http://www.w3.org/2000/svg">
+  <rect x="300" y="170" width="160" height="80" rx="8" fill="var(--panel)" stroke="var(--acc)" stroke-width="2.5"/>
+  <text x="380" y="203" text-anchor="middle" font-size="15" font-family="inherit" fill="currentColor">J533 gateway</text>
+  <text x="380" y="225" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">(interface de diagnóstico)</text>
+  <!-- trem de potência -->
+  <line x1="40" y1="60" x2="300" y2="60" stroke="currentColor" stroke-width="2.5"/>
+  <line x1="300" y1="60" x2="340" y2="170" stroke="currentColor" stroke-width="2"/>
+  <text x="40" y="45" font-size="14" font-family="inherit" fill="currentColor">CAN trem de potência 500 kbit/s</text>
+  <rect x="40" y="75" width="70" height="34" rx="5" fill="none" stroke="currentColor"/>
+  <text x="75" y="97" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">J623</text>
+  <rect x="120" y="75" width="70" height="34" rx="5" fill="none" stroke="currentColor"/>
+  <text x="155" y="97" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">ABS J104</text>
+  <rect x="200" y="75" width="80" height="34" rx="5" fill="none" stroke="currentColor"/>
+  <text x="240" y="97" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">airbag J234</text>
+  <!-- conforto -->
+  <line x1="460" y1="60" x2="720" y2="60" stroke="currentColor" stroke-width="2.5"/>
+  <line x1="460" y1="60" x2="420" y2="170" stroke="currentColor" stroke-width="2"/>
+  <text x="470" y="45" font-size="14" font-family="inherit" fill="currentColor">CAN conforto 100 kbit/s</text>
+  <rect x="470" y="75" width="70" height="34" rx="5" fill="none" stroke="currentColor"/>
+  <text x="505" y="97" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">J519</text>
+  <rect x="550" y="75" width="70" height="34" rx="5" fill="none" stroke="currentColor"/>
+  <text x="585" y="97" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">J393</text>
+  <rect x="630" y="75" width="80" height="34" rx="5" fill="none" stroke="currentColor"/>
+  <text x="670" y="97" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">portas</text>
+  <!-- infotainment -->
+  <line x1="460" y1="360" x2="720" y2="360" stroke="currentColor" stroke-width="2.5"/>
+  <line x1="420" y1="250" x2="460" y2="360" stroke="currentColor" stroke-width="2"/>
+  <text x="470" y="400" font-size="14" font-family="inherit" fill="currentColor">CAN infotainment 100 kbit/s</text>
+  <rect x="490" y="310" width="80" height="34" rx="5" fill="none" stroke="currentColor"/>
+  <text x="530" y="332" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">rádio</text>
+  <rect x="590" y="310" width="110" height="34" rx="5" fill="none" stroke="currentColor"/>
+  <text x="645" y="332" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">telefone / nav</text>
+  <!-- quadrante -->
+  <line x1="40" y1="360" x2="300" y2="360" stroke="currentColor" stroke-width="2.5"/>
+  <line x1="340" y1="250" x2="300" y2="360" stroke="currentColor" stroke-width="2"/>
+  <text x="40" y="400" font-size="14" font-family="inherit" fill="currentColor">CAN quadrante e CAN diagnóstico (troços distintos)</text>
+  <rect x="60" y="310" width="90" height="34" rx="5" fill="none" stroke="currentColor"/>
+  <text x="105" y="332" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">J285</text>
+  <rect x="170" y="310" width="110" height="34" rx="5" fill="none" stroke="currentColor"/>
+  <text x="225" y="332" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">OBD pinos 6/14</text>
+  <!-- LIN -->
+  <line x1="460" y1="210" x2="700" y2="210" stroke="var(--acc)" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="560" y="200" font-size="13" font-family="inherit" fill="currentColor">LIN (sensor de bateria, alternador…)</text>
+  <text x="40" y="215" font-size="13" font-family="inherit" fill="currentColor">Cada barramento é isolado:</text>
+  <text x="40" y="233" font-size="13" font-family="inherit" fill="currentColor">o gateway só reencaminha</text>
+  <text x="40" y="251" font-size="13" font-family="inherit" fill="currentColor">as mensagens que conhece.</text>
+</svg>

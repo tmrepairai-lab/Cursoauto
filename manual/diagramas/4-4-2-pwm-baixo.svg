@@ -1,0 +1,23 @@
+<svg viewBox="0 0 760 350" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="26" font-size="15" font-family="inherit" fill="currentColor">Válvula proporcional em low-side com recirculação, razão cíclica de 40 %</text>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="20" y="74">14 V</text>
+    <text x="20" y="134">0 V</text>
+    <text x="20" y="304">0 A</text>
+    <text x="150" y="54">desligado: pino a bateria + ~0,7 V (sem pico)</text>
+    <text x="82" y="152">ligado</text>
+    <text x="80" y="210">Corrente na bobina: dente de serra à volta da média, sem ir a zero</text>
+  </g>
+  <g stroke="currentColor" stroke-width="1" stroke-dasharray="3 5">
+    <line x1="70" y1="70" x2="740" y2="70"/>
+    <line x1="70" y1="130" x2="740" y2="130"/>
+    <line x1="70" y1="300" x2="740" y2="300"/>
+    <line x1="70" y1="240" x2="740" y2="240"/>
+  </g>
+  <polyline fill="none" stroke="var(--acc)" stroke-width="3" points="80,130 144,130 144,66 240,66 240,130 304,130 304,66 400,66 400,130 464,130 464,66 560,66 560,130 624,130 624,66 720,66"/>
+  <polyline fill="none" stroke="currentColor" stroke-width="3" points="80,250 144,230 240,250 304,230 400,250 464,230 560,250 624,230 720,250"/>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="600" y="275">média ≈ 1,8 A (3 Ω)</text>
+    <text x="20" y="335">Com grampo zener (on/off, injetores): pico de 40–70 V em cada corte e corrente a cair a zero.</text>
+  </g>
+</svg>

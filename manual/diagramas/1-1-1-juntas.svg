@@ -1,0 +1,20 @@
+<svg viewBox="0 0 640 230" xmlns="http://www.w3.org/2000/svg">
+<text x="20" y="24" font-size="13" font-family="inherit" fill="currentColor">terminal</text>
+<text x="20" y="166" font-size="13" font-family="inherit" fill="currentColor">placa</text>
+<rect x="20" y="130" width="600" height="22" fill="var(--panel)" stroke="currentColor"/>
+<rect x="76" y="124" width="68" height="6" fill="currentColor"/>
+<rect x="105" y="36" width="10" height="134" fill="currentColor"/>
+<path d="M78,124 Q102,118 105,72 L115,72 Q118,118 142,124 Z" fill="var(--acc)" fill-opacity="0.45" stroke="var(--acc)"/>
+<text x="110" y="196" font-size="14" font-family="inherit" fill="currentColor" text-anchor="middle">Boa</text>
+<text x="110" y="214" font-size="13" font-family="inherit" fill="currentColor" text-anchor="middle">filete côncavo</text>
+<rect x="286" y="124" width="68" height="6" fill="currentColor"/>
+<rect x="315" y="36" width="10" height="134" fill="currentColor"/>
+<ellipse cx="334" cy="108" rx="20" ry="16" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 2"/>
+<text x="320" y="196" font-size="14" font-family="inherit" fill="currentColor" text-anchor="middle">Fria</text>
+<text x="320" y="214" font-size="13" font-family="inherit" fill="currentColor" text-anchor="middle">bola, não molha</text>
+<rect x="496" y="124" width="68" height="6" fill="currentColor"/>
+<rect x="525" y="36" width="10" height="134" fill="currentColor"/>
+<path d="M496,124 Q486,62 530,58 Q574,62 564,124 Z" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+<text x="530" y="196" font-size="14" font-family="inherit" fill="currentColor" text-anchor="middle">Excesso</text>
+<text x="530" y="214" font-size="13" font-family="inherit" fill="currentColor" text-anchor="middle">esconde a molhagem</text>
+</svg>

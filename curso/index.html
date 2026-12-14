@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Curso de eletrónica automóvel</title>
+<meta name="claude:search" content="Curso interativo em português, do zero à reparação de ECUs e módulos automóveis, em sete níveis com módulos e lições. Cada lição tem resumo, diagrama, recursos com ligações, exercício com passos para marcar e verificação com repetição espaçada. Inclui painel semanal, simulador de casos de diagnóstico, orçamento por nível, registo de testes, diário de bancada com fotografias e cópia de segurança. Visual de instrumento de bancada, escuro ou claro.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#inicio">Curso de eletrónica automóvel</a>
+  <div class="topnav">
+    <a href="#inicio" data-top="inicio">Início</a>
+    <a href="#revisao" data-top="revisao">Revisão<span class="badge" id="rev-badge" hidden></span></a>
+    <a href="#casos" data-top="casos">Casos</a>
+    <a href="#material" data-top="material">Material</a>
+    <a href="#diario" data-top="diario">Diário</a>
+    <a href="#dados" data-top="dados">Dados</a>
+  </div>
+  <span id="status" role="status">A ligar ao armazenamento…</span>
+</header>
+<nav class="levels" id="levels" aria-label="Níveis do curso"></nav>
+<main id="main"><p style="padding:20px">A carregar o curso…</p></main>
+<div id="bench" hidden role="dialog" aria-modal="true" aria-label="Modo bancada"></div>
+<script src="js/n0-n1.js"></script>
+<script src="js/m12.js"></script>
+<script src="js/m13.js"></script>
+<script src="js/course.js"></script>
+<script src="js/links.js"></script>
+<script src="js/figs.js"></script>
+<script src="js/casos.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

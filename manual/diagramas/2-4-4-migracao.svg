@@ -1,0 +1,22 @@
+<svg viewBox="0 0 720 260" xmlns="http://www.w3.org/2000/svg">
+  <rect x="40" y="200" width="640" height="24" fill="var(--panel)" stroke="currentColor" stroke-width="1.5"/>
+  <text x="300" y="248" font-size="13" font-family="inherit" fill="currentColor">placa</text>
+  <!-- anode -->
+  <rect x="80" y="170" width="120" height="30" fill="currentColor"/>
+  <text x="80" y="160" font-size="13" font-family="inherit" fill="currentColor">ânodo (+5 V)</text>
+  <!-- cathode -->
+  <rect x="520" y="170" width="120" height="30" fill="currentColor"/>
+  <text x="520" y="160" font-size="13" font-family="inherit" fill="currentColor">cátodo (massa)</text>
+  <!-- water film -->
+  <path d="M60 168 Q 360 140 660 168" fill="none" stroke="var(--acc)" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="290" y="135" font-size="13" font-family="inherit" fill="var(--acc)">película de humidade com iões</text>
+  <!-- ions arrow -->
+  <line x1="220" y1="180" x2="380" y2="180" stroke="currentColor" stroke-width="1.5"/>
+  <polygon points="380,175 392,180 380,185" fill="currentColor"/>
+  <text x="225" y="172" font-size="12" font-family="inherit" fill="currentColor">Cu²⁺, Sn²⁺ dissolvidos</text>
+  <!-- dendrite -->
+  <path d="M520 190 L470 186 L440 190 L420 184 M470 186 L455 176 M440 190 L425 196 M500 188 L490 196" fill="none" stroke="var(--acc)" stroke-width="2"/>
+  <text x="420" y="105" font-size="12" font-family="inherit" fill="currentColor">dendrite cresce para o ânodo</text>
+  <text x="40" y="40" font-size="13" font-family="inherit" fill="currentColor">Com tensão aplicada, o metal do ânodo dissolve-se e deposita-se no cátodo,</text>
+  <text x="40" y="60" font-size="13" font-family="inherit" fill="currentColor">crescendo até tocar o ânodo: curto que se vaporiza e volta a crescer.</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg viewBox="0 0 760 400" xmlns="http://www.w3.org/2000/svg">
+  <text x="380" y="24" text-anchor="middle" font-size="15" font-family="inherit" fill="currentColor">Bancada de uma ECU open-source</text>
+  <rect x="290" y="130" width="180" height="130" rx="6" fill="var(--panel)" stroke="var(--acc)" stroke-width="2"/>
+  <text x="380" y="160" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">ECU</text>
+  <text x="380" y="182" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">Speeduino / rusEFI</text>
+  <text x="380" y="204" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">USB → TunerStudio</text>
+  <rect x="290" y="44" width="180" height="50" rx="6" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="380" y="66" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">Fonte 12–14 V</text>
+  <text x="380" y="84" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">limite 0,5 A ao início</text>
+  <line x1="380" y1="94" x2="380" y2="130" stroke="currentColor" stroke-width="2"/>
+  <rect x="20" y="70" width="200" height="60" rx="6" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="120" y="96" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">Simulador de cambota</text>
+  <text x="120" y="116" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">36-1 / 60-2 + cames</text>
+  <rect x="20" y="170" width="200" height="110" rx="6" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="120" y="196" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">Sensores simulados</text>
+  <text x="120" y="218" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">TPS: potenciómetro</text>
+  <text x="120" y="238" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">MAP: sensor + seringa</text>
+  <text x="120" y="258" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">CLT/IAT: resistências</text>
+  <line x1="220" y1="100" x2="290" y2="160" stroke="currentColor" stroke-width="2"/><polygon points="290,160 279,157 285,149" fill="currentColor"/>
+  <line x1="220" y1="225" x2="290" y2="225" stroke="currentColor" stroke-width="2"/><polygon points="290,225 281,220 281,230" fill="currentColor"/>
+  <rect x="540" y="70" width="200" height="200" rx="6" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="640" y="96" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">Cargas</text>
+  <text x="640" y="120" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">injetor real (12–16 Ω)</text>
+  <text x="640" y="140" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">ou resistência 15 Ω</text>
+  <text x="640" y="170" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">ignição: saída lógica</text>
+  <text x="640" y="190" text-anchor="middle" font-size="13" font-family="inherit" fill="var(--acc)">sem bobina real</text>
+  <text x="640" y="220" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">relé da bomba + LED</text>
+  <line x1="470" y1="195" x2="540" y2="195" stroke="currentColor" stroke-width="2"/><polygon points="540,195 531,190 531,200" fill="currentColor"/>
+  <rect x="250" y="310" width="260" height="60" rx="6" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="380" y="336" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">Osciloscópio (4 canais)</text>
+  <text x="380" y="356" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">cambota · cames · injetor · ignição</text>
+  <line x1="380" y1="260" x2="380" y2="310" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <line x1="640" y1="270" x2="510" y2="330" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <line x1="120" y1="280" x2="250" y2="330" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 4"/>
+</svg>

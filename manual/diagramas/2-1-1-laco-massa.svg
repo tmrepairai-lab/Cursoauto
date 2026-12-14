@@ -1,0 +1,28 @@
+<svg viewBox="0 0 740 300" xmlns="http://www.w3.org/2000/svg">
+  <text x="40" y="26" font-size="15" font-family="inherit" fill="currentColor">Fio de massa de 15 cm</text>
+  <text x="420" y="26" font-size="15" font-family="inherit" fill="currentColor">Mola de massa curta</text>
+  <!-- PCB strips -->
+  <rect x="30" y="220" width="300" height="20" fill="var(--panel)" stroke="currentColor" stroke-width="1.5"/>
+  <rect x="410" y="220" width="300" height="20" fill="var(--panel)" stroke="currentColor" stroke-width="1.5"/>
+  <text x="140" y="270" font-size="13" font-family="inherit" fill="currentColor">placa</text>
+  <text x="520" y="270" font-size="13" font-family="inherit" fill="currentColor">placa</text>
+  <!-- left probe -->
+  <rect x="80" y="60" width="26" height="110" rx="6" fill="none" stroke="currentColor" stroke-width="2"/>
+  <line x1="93" y1="170" x2="93" y2="220" stroke="currentColor" stroke-width="2"/>
+  <circle cx="93" cy="220" r="4" fill="currentColor"/>
+  <text x="60" y="212" font-size="13" font-family="inherit" fill="currentColor">sinal</text>
+  <path d="M106 90 C 220 80, 300 120, 280 220" fill="none" stroke="var(--acc)" stroke-width="2"/>
+  <circle cx="280" cy="220" r="4" fill="currentColor"/>
+  <text x="250" y="212" font-size="13" font-family="inherit" fill="currentColor">massa</text>
+  <path d="M93 218 L280 218" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="150" y="150" font-size="13" font-family="inherit" fill="var(--acc)">área grande:</text>
+  <text x="150" y="167" font-size="13" font-family="inherit" fill="var(--acc)">~150 nH, apanha campo</text>
+  <!-- right probe -->
+  <rect x="540" y="60" width="26" height="110" rx="6" fill="none" stroke="currentColor" stroke-width="2"/>
+  <line x1="553" y1="170" x2="553" y2="220" stroke="currentColor" stroke-width="2"/>
+  <circle cx="553" cy="220" r="4" fill="currentColor"/>
+  <path d="M553 182 L565 186 L555 192 L567 196 L557 202 L569 206 L567 220" fill="none" stroke="var(--acc)" stroke-width="2"/>
+  <circle cx="567" cy="220" r="4" fill="currentColor"/>
+  <text x="590" y="200" font-size="13" font-family="inherit" fill="currentColor">massa a &lt; 1 cm</text>
+  <text x="590" y="150" font-size="13" font-family="inherit" fill="var(--acc)">laço mínimo</text>
+</svg>

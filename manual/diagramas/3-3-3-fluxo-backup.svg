@@ -1,0 +1,26 @@
+<svg viewBox="0 0 760 250" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="26" font-size="15" font-family="inherit" fill="currentColor">Fluxo de uma cópia verificada antes de qualquer escrita</text>
+  <g stroke="currentColor" stroke-width="2" fill="var(--panel)">
+    <rect x="20" y="60" width="120" height="56"/>
+    <rect x="165" y="60" width="120" height="56"/>
+    <rect x="310" y="60" width="120" height="56"/>
+    <rect x="455" y="60" width="130" height="56"/>
+    <rect x="610" y="60" width="130" height="56"/>
+  </g>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="30" y="84">Ler 3 vezes</text><text x="30" y="102">(ou mais)</text>
+    <text x="175" y="84">Comparar:</text><text x="175" y="102">hashes iguais?</text>
+    <text x="320" y="84">Plausível?</text><text x="320" y="102">não 00/FF, VIN…</text>
+    <text x="465" y="84">Guardar original</text><text x="465" y="102">só leitura + hash</text>
+    <text x="620" y="84">Só então</text><text x="620" y="102">escrever e reler</text>
+  </g>
+  <g stroke="var(--acc)" stroke-width="2" fill="var(--acc)">
+    <line x1="140" y1="88" x2="160" y2="88"/><polygon points="158,83 165,88 158,93"/>
+    <line x1="285" y1="88" x2="305" y2="88"/><polygon points="303,83 310,88 303,93"/>
+    <line x1="430" y1="88" x2="450" y2="88"/><polygon points="448,83 455,88 448,93"/>
+    <line x1="585" y1="88" x2="605" y2="88"/><polygon points="603,83 610,88 603,93"/>
+  </g>
+  <path d="M225 116 L225 160 L80 160 L80 120" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="95" y="182" font-size="13" font-family="inherit" fill="currentColor">diferentes: rever ligação, alimentação, clip, velocidade</text>
+  <text x="20" y="225" font-size="13" font-family="inherit" fill="currentColor">Regra: nenhum byte é escrito num módulo sem um original lido, repetido, verificado e arquivado.</text>
+</svg>

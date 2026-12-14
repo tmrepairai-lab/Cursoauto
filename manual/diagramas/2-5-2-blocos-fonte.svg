@@ -1,0 +1,56 @@
+<svg viewBox="0 0 800 340" xmlns="http://www.w3.org/2000/svg">
+  <!-- primary zone -->
+  <rect x="10" y="40" width="500" height="270" rx="8" fill="none" stroke="var(--acc)" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="20" y="30" font-size="13" font-family="inherit" fill="var(--acc)">PRIMÁRIO: potencial da rede, perigoso</text>
+  <text x="560" y="30" font-size="13" font-family="inherit" fill="currentColor">SECUNDÁRIO: isolado</text>
+  <!-- blocks row -->
+  <rect x="25" y="70" width="80" height="50" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="33" y="92" font-size="12" font-family="inherit" fill="currentColor">fusível</text>
+  <text x="33" y="108" font-size="12" font-family="inherit" fill="currentColor">MOV, NTC</text>
+  <rect x="120" y="70" width="80" height="50" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="128" y="92" font-size="12" font-family="inherit" fill="currentColor">filtro EMI</text>
+  <text x="128" y="108" font-size="12" font-family="inherit" fill="currentColor">X, L, Y</text>
+  <rect x="215" y="70" width="80" height="50" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="223" y="92" font-size="12" font-family="inherit" fill="currentColor">ponte</text>
+  <text x="223" y="108" font-size="12" font-family="inherit" fill="currentColor">(+ PFC)</text>
+  <rect x="310" y="70" width="80" height="50" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="318" y="92" font-size="12" font-family="inherit" fill="currentColor">C entrada</text>
+  <text x="318" y="108" font-size="12" font-family="inherit" fill="currentColor">325–400 V</text>
+  <line x1="105" y1="95" x2="120" y2="95" stroke="currentColor" stroke-width="2"/>
+  <line x1="200" y1="95" x2="215" y2="95" stroke="currentColor" stroke-width="2"/>
+  <line x1="295" y1="95" x2="310" y2="95" stroke="currentColor" stroke-width="2"/>
+  <!-- transformer -->
+  <rect x="460" y="65" width="100" height="110" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="470" y="115" font-size="12" font-family="inherit" fill="currentColor">transformador</text>
+  <line x1="510" y1="70" x2="510" y2="170" stroke="currentColor" stroke-width="1.5"/>
+  <line x1="390" y1="95" x2="460" y2="95" stroke="currentColor" stroke-width="2"/>
+  <!-- MOSFET + controller -->
+  <rect x="320" y="170" width="90" height="50" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="328" y="192" font-size="12" font-family="inherit" fill="currentColor">MOSFET</text>
+  <text x="328" y="208" font-size="12" font-family="inherit" fill="currentColor">+ sense</text>
+  <line x1="470" y1="150" x2="410" y2="185" stroke="currentColor" stroke-width="2"/>
+  <rect x="180" y="170" width="110" height="50" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="188" y="192" font-size="12" font-family="inherit" fill="currentColor">controlador</text>
+  <text x="188" y="208" font-size="12" font-family="inherit" fill="currentColor">VCC, FB, CS</text>
+  <line x1="290" y1="195" x2="320" y2="195" stroke="currentColor" stroke-width="2"/>
+  <text x="40" y="200" font-size="12" font-family="inherit" fill="currentColor">arranque +</text>
+  <text x="40" y="216" font-size="12" font-family="inherit" fill="currentColor">aux. → VCC</text>
+  <line x1="120" y1="195" x2="180" y2="195" stroke="currentColor" stroke-width="1.5"/>
+  <!-- secondary -->
+  <rect x="600" y="70" width="80" height="50" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="608" y="92" font-size="12" font-family="inherit" fill="currentColor">díodo</text>
+  <text x="608" y="108" font-size="12" font-family="inherit" fill="currentColor">+ C saída</text>
+  <line x1="560" y1="95" x2="600" y2="95" stroke="currentColor" stroke-width="2"/>
+  <line x1="680" y1="95" x2="740" y2="95" stroke="currentColor" stroke-width="2"/>
+  <text x="745" y="100" font-size="13" font-family="inherit" fill="currentColor">Vout</text>
+  <rect x="640" y="200" width="80" height="50" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="650" y="222" font-size="12" font-family="inherit" fill="currentColor">TL431</text>
+  <text x="650" y="238" font-size="12" font-family="inherit" fill="currentColor">divisor</text>
+  <line x1="680" y1="120" x2="680" y2="200" stroke="currentColor" stroke-width="1.5"/>
+  <!-- opto across barrier -->
+  <rect x="460" y="240" width="100" height="40" fill="var(--panel)" stroke="var(--acc)" stroke-width="2"/>
+  <text x="470" y="265" font-size="12" font-family="inherit" fill="currentColor">optoacoplador</text>
+  <line x1="640" y1="225" x2="560" y2="255" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M460 260 L235 260 L235 220" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <text x="260" y="280" font-size="12" font-family="inherit" fill="currentColor">realimentação → FB</text>
+</svg>

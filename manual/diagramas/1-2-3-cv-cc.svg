@@ -1,0 +1,18 @@
+<svg viewBox="0 0 640 260" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="seta-1-2-3" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="currentColor"/></marker></defs>
+<line x1="80" y1="220" x2="600" y2="220" stroke="currentColor" marker-end="url(#seta-1-2-3)"/>
+<line x1="80" y1="220" x2="80" y2="20" stroke="currentColor" marker-end="url(#seta-1-2-3)"/>
+<text x="596" y="244" font-size="13" font-family="inherit" fill="currentColor" text-anchor="end">corrente I</text>
+<text x="70" y="30" font-size="13" font-family="inherit" fill="currentColor" text-anchor="end">V</text>
+<polyline points="80,70 420,70 420,220" fill="none" stroke="var(--acc)" stroke-width="3"/>
+<text x="70" y="75" font-size="13" font-family="inherit" fill="currentColor" text-anchor="end">V_set</text>
+<text x="420" y="244" font-size="13" font-family="inherit" fill="currentColor" text-anchor="middle">I_lim</text>
+<text x="185" y="58" font-size="14" font-family="inherit" fill="var(--acc)" text-anchor="middle">CV: tensão constante</text>
+<text x="432" y="200" font-size="14" font-family="inherit" fill="var(--acc)">CC: corrente constante</text>
+<line x1="80" y1="220" x2="330" y2="40" stroke="currentColor" stroke-dasharray="5 4"/>
+<text x="190" y="130" font-size="13" font-family="inherit" fill="currentColor" text-anchor="end">carga leve</text>
+<line x1="80" y1="220" x2="560" y2="140" stroke="currentColor" stroke-dasharray="5 4"/>
+<text x="600" y="126" font-size="13" font-family="inherit" fill="currentColor" text-anchor="end">curto ou carga pesada</text>
+<circle cx="288" cy="70" r="5" fill="currentColor"/>
+<circle cx="420" cy="163" r="5" fill="currentColor"/>
+</svg>

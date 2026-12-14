@@ -1,0 +1,28 @@
+<svg viewBox="0 0 760 330" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="26" font-size="15" font-family="inherit" fill="currentColor">MAF analógico (tipo HFM5): sinal num acelerão rápido com o motor parado em ponto morto</text>
+  <g stroke="currentColor" stroke-width="1">
+    <line x1="80" y1="60" x2="80" y2="260"/>
+    <line x1="80" y1="260" x2="730" y2="260"/>
+  </g>
+  <g stroke="currentColor" stroke-width="1" stroke-dasharray="3 5">
+    <line x1="80" y1="220" x2="730" y2="220"/>
+    <line x1="80" y1="200" x2="730" y2="200"/>
+    <line x1="80" y1="92" x2="730" y2="92"/>
+  </g>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="30" y="264">0 V</text>
+    <text x="30" y="224">1,0 V</text>
+    <text x="30" y="198">1,5 V</text>
+    <text x="30" y="96">4,2 V</text>
+  </g>
+  <polyline fill="none" stroke="var(--acc)" stroke-width="3" points="80,220 160,220 175,195 190,202 200,200 300,200 315,110 330,92 345,98 380,112 395,150 405,228 420,232 440,215 460,202 480,200 730,200"/>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="88" y="243">ignição ligada, motor parado</text>
+    <text x="205" y="187">ralenti</text>
+    <text x="345" y="80">pedal a fundo: subida em ~0,1 s</text>
+    <text x="430" y="250">pedal solto: cai abaixo do ralenti</text>
+    <text x="520" y="187">regresso ao ralenti sem oscilações</text>
+    <text x="80" y="300">Um medidor contaminado sobe mais devagar e fica abaixo do pico esperado.</text>
+    <text x="80" y="320">Num HFM em frequência a forma é a mesma, mas lê-se em kHz (frequencímetro ou osciloscópio).</text>
+  </g>
+</svg>

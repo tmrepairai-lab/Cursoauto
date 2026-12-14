@@ -1,0 +1,17 @@
+<svg viewBox="0 0 760 240" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="28" font-size="15" font-family="inherit" fill="currentColor">Byte 0x55 em UART 8N1 (bit menos significativo primeiro), nível TTL</text>
+  <text x="20" y="78" font-size="13" font-family="inherit" fill="currentColor">1</text>
+  <text x="20" y="148" font-size="13" font-family="inherit" fill="currentColor">0</text>
+  <!-- idle 40..100 high(y=75); start 100..160 low; b0..b7 alternate 1,0,1,0,1,0,1,0 each 60; stop 640..700 high; idle -->
+  <polyline fill="none" stroke="var(--acc)" stroke-width="3" points="40,75 100,75 100,145 160,145 160,75 220,75 220,145 280,145 280,75 340,75 340,145 400,145 400,75 460,75 460,145 520,145 520,75 580,75 580,145 640,145 640,75 740,75"/>
+  <g stroke="currentColor" stroke-width="1" stroke-dasharray="3 4">
+    <line x1="100" y1="60" x2="100" y2="165"/><line x1="160" y1="60" x2="160" y2="165"/><line x1="220" y1="60" x2="220" y2="165"/><line x1="280" y1="60" x2="280" y2="165"/><line x1="340" y1="60" x2="340" y2="165"/><line x1="400" y1="60" x2="400" y2="165"/><line x1="460" y1="60" x2="460" y2="165"/><line x1="520" y1="60" x2="520" y2="165"/><line x1="580" y1="60" x2="580" y2="165"/><line x1="640" y1="60" x2="640" y2="165"/><line x1="700" y1="60" x2="700" y2="165"/>
+  </g>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="45" y="185">repouso</text>
+    <text x="108" y="185">início</text>
+    <text x="180" y="185">b0</text><text x="240" y="185">b1</text><text x="300" y="185">b2</text><text x="360" y="185">b3</text><text x="420" y="185">b4</text><text x="480" y="185">b5</text><text x="540" y="185">b6</text><text x="600" y="185">b7</text>
+    <text x="652" y="185">paragem</text>
+    <text x="100" y="220">cada bit dura 1/baud: 104,2 µs a 9600, 8,68 µs a 115 200</text>
+  </g>
+</svg>

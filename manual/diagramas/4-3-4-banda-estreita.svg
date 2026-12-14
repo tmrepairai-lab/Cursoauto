@@ -1,0 +1,25 @@
+<svg viewBox="0 0 760 310" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="26" font-size="15" font-family="inherit" fill="currentColor">Sonda de banda estreita (zircónia), motor quente a ~2000 rpm</text>
+  <g stroke="currentColor" stroke-width="1">
+    <line x1="80" y1="60" x2="80" y2="250"/>
+    <line x1="80" y1="250" x2="720" y2="250"/>
+  </g>
+  <g stroke="currentColor" stroke-width="1" stroke-dasharray="3 5">
+    <line x1="80" y1="88" x2="720" y2="88"/>
+    <line x1="80" y1="169" x2="720" y2="169"/>
+    <line x1="80" y1="232" x2="720" y2="232"/>
+  </g>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="22" y="92">0,9 V</text>
+    <text x="16" y="173">0,45 V</text>
+    <text x="22" y="236">0,1 V</text>
+  </g>
+  <polyline fill="none" stroke="var(--acc)" stroke-width="3" points="80,232 90,90 122,95 132,228 165,232 175,90 207,95 217,228 250,232 260,90 292,95 302,228 335,232 345,90 377,95 387,228 420,232 432,232 442,96 540,94 550,94 560,242 700,242"/>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="150" y="56">malha fechada: rico / pobre</text>
+    <text x="450" y="56">propano: &gt; 0,8 V</text>
+    <text x="575" y="225">corte de injeção</text>
+    <text x="80" y="278">Bordos rico→pobre e pobre→rico em menos de 100 ms (entre 0,3 e 0,6 V).</text>
+    <text x="80" y="298">Sonda envelhecida: amplitude menor, bordos arredondados, frequência mais baixa.</text>
+  </g>
+</svg>

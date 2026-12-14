@@ -1,0 +1,28 @@
+<svg viewBox="0 0 760 260" xmlns="http://www.w3.org/2000/svg">
+  <rect x="20" y="70" width="150" height="110" rx="8" fill="var(--panel)" stroke="currentColor"/>
+  <text x="95" y="100" text-anchor="middle" font-size="15" font-family="inherit" fill="currentColor">Modelo</text>
+  <text x="95" y="124" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">rpm, km/h, °C,</text>
+  <text x="95" y="142" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">luzes, avisos</text>
+  <text x="95" y="160" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">(perfil no tempo)</text>
+  <line x1="170" y1="125" x2="210" y2="125" stroke="currentColor" stroke-width="2"/>
+  <polygon points="210,119 222,125 210,131" fill="currentColor"/>
+  <rect x="225" y="70" width="160" height="110" rx="8" fill="var(--panel)" stroke="currentColor"/>
+  <text x="305" y="100" text-anchor="middle" font-size="15" font-family="inherit" fill="currentColor">Codificador</text>
+  <text x="305" y="124" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">DBC: fator, bits</text>
+  <text x="305" y="142" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">+ contador</text>
+  <text x="305" y="160" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">+ checksum</text>
+  <line x1="385" y1="125" x2="425" y2="125" stroke="currentColor" stroke-width="2"/>
+  <polygon points="425,119 437,125 425,131" fill="currentColor"/>
+  <rect x="440" y="70" width="140" height="110" rx="8" fill="var(--panel)" stroke="currentColor"/>
+  <text x="510" y="100" text-anchor="middle" font-size="15" font-family="inherit" fill="currentColor">Agendador</text>
+  <text x="510" y="124" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">10, 20, 100 ms</text>
+  <text x="510" y="142" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">por mensagem</text>
+  <line x1="580" y1="125" x2="620" y2="125" stroke="currentColor" stroke-width="2"/>
+  <polygon points="620,119 632,125 620,131" fill="currentColor"/>
+  <rect x="635" y="70" width="110" height="110" rx="8" fill="none" stroke="var(--acc)" stroke-width="2.5"/>
+  <text x="690" y="118" text-anchor="middle" font-size="15" font-family="inherit" fill="currentColor">Módulo</text>
+  <text x="690" y="140" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">em teste</text>
+  <path d="M 690 180 L 690 225 L 95 225 L 95 180" fill="none" stroke="currentColor" stroke-dasharray="5 4"/>
+  <text x="390" y="248" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">respostas e avarias lidas por diagnóstico (validação)</text>
+  <text x="20" y="40" font-size="13" font-family="inherit" fill="currentColor">Cada camada testa-se sozinha: o modelo sem CAN, o codificador contra uma gravação real.</text>
+</svg>

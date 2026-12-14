@@ -1,0 +1,39 @@
+<svg viewBox="0 0 760 360" xmlns="http://www.w3.org/2000/svg">
+  <text x="380" y="24" text-anchor="middle" font-size="15" font-family="inherit" fill="currentColor">Cadeia do imobilizador (conceito)</text>
+  <!-- Chave -->
+  <rect x="20" y="110" width="140" height="90" rx="6" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="90" y="138" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">Chave</text>
+  <text x="90" y="160" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">transponder</text>
+  <text x="90" y="180" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">segredo A</text>
+  <!-- Imobilizador -->
+  <rect x="290" y="100" width="180" height="110" rx="6" fill="var(--panel)" stroke="var(--acc)" stroke-width="2"/>
+  <text x="380" y="128" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">Imobilizador</text>
+  <text x="380" y="150" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">(quadrante, BSI, CAS…)</text>
+  <text x="380" y="172" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">lista de chaves</text>
+  <text x="380" y="192" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">segredos A e B</text>
+  <!-- ECU -->
+  <rect x="600" y="110" width="140" height="90" rx="6" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="670" y="138" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">ECU de motor</text>
+  <text x="670" y="160" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">segredo B</text>
+  <text x="670" y="180" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">autoriza injeção</text>
+  <!-- arrows key-immo -->
+  <line x1="160" y1="140" x2="290" y2="140" stroke="currentColor" stroke-width="2"/>
+  <polygon points="290,140 281,135 281,145" fill="currentColor"/>
+  <line x1="290" y1="172" x2="160" y2="172" stroke="currentColor" stroke-width="2"/>
+  <polygon points="160,172 169,167 169,177" fill="currentColor"/>
+  <text x="225" y="128" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">resposta</text>
+  <text x="225" y="196" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">desafio (125 kHz)</text>
+  <!-- immo-ecu -->
+  <line x1="470" y1="140" x2="600" y2="140" stroke="currentColor" stroke-width="2"/>
+  <polygon points="600,140 591,135 591,145" fill="currentColor"/>
+  <line x1="600" y1="172" x2="470" y2="172" stroke="currentColor" stroke-width="2"/>
+  <polygon points="470,172 479,167 479,177" fill="currentColor"/>
+  <text x="535" y="128" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">resposta</text>
+  <text x="535" y="196" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">desafio (CAN)</text>
+  <!-- server -->
+  <rect x="290" y="270" width="180" height="60" rx="6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="380" y="295" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">Servidor do fabricante</text>
+  <text x="380" y="314" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">emparelhamento (acesso RMI)</text>
+  <line x1="380" y1="210" x2="380" y2="270" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="380" y="62" text-anchor="middle" font-size="13" font-family="inherit" fill="var(--acc)">ECU de outro carro = segredo B diferente: a resposta falha e a ECU não injeta</text>
+</svg>

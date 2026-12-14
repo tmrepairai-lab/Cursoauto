@@ -1,0 +1,27 @@
+<svg viewBox="0 0 760 320" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="26" font-size="15" font-family="inherit" fill="currentColor">Corrente da bateria depois de trancar (escala vertical comprimida, valores típicos)</text>
+  <g stroke="currentColor" stroke-width="1.5">
+    <line x1="90" y1="50" x2="90" y2="260"/>
+    <line x1="90" y1="260" x2="740" y2="260"/>
+  </g>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="30" y="74">2–5 A</text>
+    <text x="30" y="154">0,3 A</text>
+    <text x="30" y="214">50 mA</text>
+    <text x="30" y="244">25 mA</text>
+    <text x="80" y="282">trancar</text>
+    <text x="640" y="282">tempo →</text>
+  </g>
+  <g stroke="currentColor" stroke-width="1" stroke-dasharray="3 5">
+    <line x1="90" y1="150" x2="740" y2="150"/>
+    <line x1="90" y1="210" x2="740" y2="210"/>
+  </g>
+  <polyline fill="none" stroke="var(--acc)" stroke-width="3" points="90,70 130,70 130,150 250,150 250,200 380,200 380,240 470,240 470,225 476,225 476,240 600,240 600,225 606,225 606,240 740,240"/>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="135" y="62">luzes, fecho</text>
+    <text x="140" y="140">módulos a gravar</text>
+    <text x="255" y="190">rede a adormecer</text>
+    <text x="400" y="232">repouso</text>
+    <text x="470" y="206">picos: alarme, chave, telemática</text>
+  </g>
+</svg>

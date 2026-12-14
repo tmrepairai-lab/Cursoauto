@@ -1,0 +1,44 @@
+<svg viewBox="0 0 760 360" xmlns="http://www.w3.org/2000/svg">
+  <text x="380" y="24" text-anchor="middle" font-size="15" font-family="inherit" fill="currentColor">Corte de um circuito híbrido cerâmico com fios de ligação</text>
+  <!-- placa base -->
+  <rect x="80" y="250" width="600" height="24" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="380" y="296" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">placa de suporte metálica (dissipador)</text>
+  <!-- cola -->
+  <rect x="110" y="240" width="540" height="10" fill="none" stroke="currentColor" stroke-dasharray="3 3"/>
+  <!-- substrato -->
+  <rect x="110" y="222" width="540" height="18" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="700" y="236" font-size="13" font-family="inherit" fill="currentColor">alumina</text>
+  <text x="700" y="252" font-size="13" font-family="inherit" fill="currentColor">(Al₂O₃)</text>
+  <!-- pistas -->
+  <rect x="130" y="216" width="70" height="6" fill="currentColor"/>
+  <rect x="300" y="216" width="40" height="6" fill="currentColor"/>
+  <rect x="420" y="216" width="40" height="6" fill="currentColor"/>
+  <rect x="560" y="216" width="70" height="6" fill="currentColor"/>
+  <!-- die logica -->
+  <rect x="215" y="200" width="70" height="16" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="250" y="190" text-anchor="middle" font-size="12" font-family="inherit" fill="currentColor">die lógico</text>
+  <!-- die potencia -->
+  <rect x="475" y="196" width="70" height="20" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="510" y="186" text-anchor="middle" font-size="12" font-family="inherit" fill="currentColor">die de potência</text>
+  <!-- fio fino ouro -->
+  <path d="M165 216 Q190 160 225 200" fill="none" stroke="currentColor" stroke-width="1"/>
+  <path d="M275 200 Q295 165 318 216" fill="none" stroke="currentColor" stroke-width="1"/>
+  <!-- fio grosso Al -->
+  <path d="M440 216 Q460 130 490 196" fill="none" stroke="var(--acc)" stroke-width="4"/>
+  <path d="M530 196 Q565 130 595 216" fill="none" stroke="var(--acc)" stroke-width="4"/>
+  <!-- gel -->
+  <path d="M110 222 L110 120 L650 120 L650 222" fill="none" stroke="currentColor" stroke-dasharray="6 4"/>
+  <text x="380" y="112" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">gel de silicone (ou resina) sobre tudo</text>
+  <!-- legendas -->
+  <text x="140" y="150" font-size="12" font-family="inherit" fill="currentColor">ouro 25–50 µm</text>
+  <text x="420" y="150" font-size="12" font-family="inherit" fill="var(--acc)">alumínio 100–500 µm</text>
+  <!-- pontos de falha -->
+  <circle cx="595" cy="214" r="9" fill="none" stroke="var(--acc)" stroke-width="2"/>
+  <text x="560" y="330" font-size="13" font-family="inherit" fill="currentColor">1 descolagem do pé</text>
+  <circle cx="452" cy="182" r="9" fill="none" stroke="var(--acc)" stroke-width="2"/>
+  <text x="330" y="330" font-size="13" font-family="inherit" fill="currentColor">2 fissura no calcanhar</text>
+  <text x="90" y="330" font-size="13" font-family="inherit" fill="currentColor">3 fissura no substrato / cola</text>
+  <line x1="200" y1="318" x2="200" y2="240" stroke="var(--acc)" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="450" y1="318" x2="452" y2="192" stroke="var(--acc)" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="620" y1="318" x2="598" y2="223" stroke="var(--acc)" stroke-width="1" stroke-dasharray="3 3"/>
+</svg>

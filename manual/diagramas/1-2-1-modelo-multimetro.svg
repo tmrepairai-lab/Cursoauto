@@ -1,0 +1,35 @@
+<svg viewBox="0 0 720 220" xmlns="http://www.w3.org/2000/svg">
+<text x="120" y="24" font-size="14" font-family="inherit" fill="currentColor" text-anchor="middle">Tensão DC</text>
+<circle cx="50" cy="110" r="16" fill="none" stroke="currentColor"/>
+<text x="50" y="115" font-size="13" font-family="inherit" fill="currentColor" text-anchor="middle">V</text>
+<polyline points="50,94 50,70 76,70" fill="none" stroke="currentColor"/>
+<rect x="76" y="62" width="50" height="16" fill="var(--panel)" stroke="currentColor"/>
+<text x="101" y="54" font-size="13" font-family="inherit" fill="currentColor" text-anchor="middle">R_th</text>
+<polyline points="126,70 190,70 190,96" fill="none" stroke="currentColor"/>
+<rect x="182" y="96" width="16" height="50" fill="var(--panel)" stroke="var(--acc)" stroke-width="2"/>
+<text x="176" y="118" font-size="13" font-family="inherit" fill="var(--acc)" text-anchor="end">R_in</text>
+<text x="176" y="134" font-size="13" font-family="inherit" fill="var(--acc)" text-anchor="end">10 MΩ</text>
+<polyline points="190,146 190,170 50,170 50,126" fill="none" stroke="currentColor"/>
+<text x="120" y="200" font-size="13" font-family="inherit" fill="currentColor" text-anchor="middle">em paralelo: carrega o nó</text>
+<text x="360" y="24" font-size="14" font-family="inherit" fill="currentColor" text-anchor="middle">Corrente</text>
+<circle cx="290" cy="110" r="16" fill="none" stroke="currentColor"/>
+<text x="290" y="115" font-size="13" font-family="inherit" fill="currentColor" text-anchor="middle">V</text>
+<polyline points="290,94 290,70 316,70" fill="none" stroke="currentColor"/>
+<rect x="316" y="62" width="60" height="16" fill="var(--panel)" stroke="var(--acc)" stroke-width="2"/>
+<text x="346" y="54" font-size="13" font-family="inherit" fill="var(--acc)" text-anchor="middle">shunt + fusível</text>
+<polyline points="376,70 420,70 420,90" fill="none" stroke="currentColor"/>
+<rect x="412" y="90" width="16" height="56" fill="var(--panel)" stroke="currentColor"/>
+<text x="436" y="123" font-size="13" font-family="inherit" fill="currentColor">carga</text>
+<polyline points="420,146 420,170 290,170 290,126" fill="none" stroke="currentColor"/>
+<text x="360" y="200" font-size="13" font-family="inherit" fill="currentColor" text-anchor="middle">em série: tensão de carga</text>
+<text x="600" y="24" font-size="14" font-family="inherit" fill="currentColor" text-anchor="middle">Resistência e díodo</text>
+<circle cx="530" cy="110" r="16" fill="none" stroke="var(--acc)" stroke-width="2"/>
+<line x1="530" y1="120" x2="530" y2="100" stroke="var(--acc)" stroke-width="2"/>
+<polyline points="525,105 530,99 535,105" fill="none" stroke="var(--acc)" stroke-width="2"/>
+<text x="552" y="98" font-size="13" font-family="inherit" fill="var(--acc)">≈ 1 mA</text>
+<polyline points="530,94 530,70 680,70 680,90" fill="none" stroke="currentColor"/>
+<rect x="672" y="90" width="16" height="56" fill="var(--panel)" stroke="currentColor"/>
+<text x="664" y="140" font-size="13" font-family="inherit" fill="currentColor" text-anchor="end">componente</text>
+<polyline points="680,146 680,170 530,170 530,126" fill="none" stroke="currentColor"/>
+<text x="600" y="200" font-size="13" font-family="inherit" fill="currentColor" text-anchor="middle">fonte de corrente; lê a tensão</text>
+</svg>

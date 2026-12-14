@@ -1,0 +1,23 @@
+<svg viewBox="0 0 640 230" xmlns="http://www.w3.org/2000/svg">
+<rect x="20" y="20" width="600" height="130" rx="6" fill="none" stroke="currentColor"/>
+<rect x="32" y="32" width="180" height="106" rx="4" fill="var(--panel)" stroke="currentColor"/>
+<text x="122" y="58" font-size="14" font-family="inherit" fill="currentColor" text-anchor="middle">Desmontagem</text>
+<text x="122" y="78" font-size="13" font-family="inherit" fill="currentColor" text-anchor="middle">parafusos e fotos</text>
+<rect x="224" y="32" width="192" height="106" rx="4" fill="var(--panel)" stroke="var(--acc)" stroke-width="2"/>
+<text x="320" y="58" font-size="14" font-family="inherit" fill="currentColor" text-anchor="middle">Medição e trabalho</text>
+<rect x="254" y="84" width="132" height="38" rx="4" fill="none" stroke="currentColor" stroke-dasharray="4 3"/>
+<text x="320" y="108" font-size="13" font-family="inherit" fill="currentColor" text-anchor="middle">tapete ESD</text>
+<rect x="428" y="32" width="180" height="106" rx="4" fill="var(--panel)" stroke="currentColor"/>
+<text x="518" y="58" font-size="14" font-family="inherit" fill="currentColor" text-anchor="middle">Zona quente</text>
+<text x="518" y="78" font-size="13" font-family="inherit" fill="currentColor" text-anchor="middle">ferro e ar quente</text>
+<polyline points="320,122 320,184 410,184" fill="none" stroke="currentColor"/>
+<rect x="410" y="172" width="60" height="24" rx="3" fill="none" stroke="var(--acc)" stroke-width="2"/>
+<text x="440" y="189" font-size="13" font-family="inherit" fill="currentColor" text-anchor="middle">1 MΩ</text>
+<line x1="470" y1="184" x2="560" y2="184" stroke="currentColor"/>
+<line x1="560" y1="184" x2="560" y2="196" stroke="currentColor"/>
+<line x1="546" y1="196" x2="574" y2="196" stroke="currentColor"/>
+<line x1="551" y1="202" x2="569" y2="202" stroke="currentColor"/>
+<line x1="556" y1="208" x2="564" y2="208" stroke="currentColor"/>
+<text x="560" y="226" font-size="13" font-family="inherit" fill="currentColor" text-anchor="middle">terra</text>
+<text x="230" y="189" font-size="13" font-family="inherit" fill="currentColor" text-anchor="middle">pulseira e tapete</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg viewBox="0 0 700 300" xmlns="http://www.w3.org/2000/svg">
+  <line x1="80" y1="250" x2="660" y2="250" stroke="currentColor" stroke-width="2"/>
+  <line x1="80" y1="250" x2="80" y2="30" stroke="currentColor" stroke-width="2"/>
+  <text x="300" y="285" font-size="13" font-family="inherit" fill="currentColor">corrente de saída</text>
+  <text x="10" y="40" font-size="13" font-family="inherit" fill="currentColor">ESR</text>
+  <text x="10" y="58" font-size="13" font-family="inherit" fill="currentColor">(log)</text>
+  <!-- upper boundary -->
+  <path d="M80 90 C 250 80, 450 70, 660 60" fill="none" stroke="currentColor" stroke-width="2"/>
+  <!-- lower boundary -->
+  <path d="M80 200 C 250 205, 450 195, 660 190" fill="none" stroke="currentColor" stroke-width="2"/>
+  <text x="280" y="140" font-size="15" font-family="inherit" fill="var(--acc)">zona estável</text>
+  <text x="250" y="55" font-size="13" font-family="inherit" fill="currentColor">instável: electrolítico seco, ESR alto</text>
+  <text x="200" y="232" font-size="13" font-family="inherit" fill="currentColor">instável: cerâmico onde o LDO pedia tântalo</text>
+  <text x="520" y="140" font-size="13" font-family="inherit" fill="currentColor">(curva do datasheet)</text>
+</svg>

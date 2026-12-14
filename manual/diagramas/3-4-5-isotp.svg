@@ -1,0 +1,20 @@
+<svg viewBox="0 0 760 330" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="26" font-size="15" font-family="inherit" fill="currentColor">ISO-TP: pedido curto e resposta de 20 bytes (ex.: leitura do VIN)</text>
+  <line x1="150" y1="50" x2="150" y2="315" stroke="currentColor" stroke-width="2"/>
+  <line x1="610" y1="50" x2="610" y2="315" stroke="currentColor" stroke-width="2"/>
+  <text x="95" y="46" font-size="14" font-family="inherit" fill="currentColor">Ferramenta</text>
+  <text x="590" y="46" font-size="14" font-family="inherit" fill="currentColor">ECU</text>
+  <g stroke="currentColor" stroke-width="2" fill="currentColor" font-size="13" font-family="inherit">
+    <line x1="150" y1="80" x2="600" y2="80"/><polygon points="600,75 610,80 600,85"/>
+    <text x="170" y="72" stroke="none">SF  03 22 F1 90  (Single Frame, 3 bytes: serviço 0x22, DID 0xF190)</text>
+    <line x1="610" y1="125" x2="160" y2="125"/><polygon points="160,120 150,125 160,130"/>
+    <text x="170" y="117" stroke="none">FF  10 14 62 F1 90 57 56 57  (First Frame, total 0x014 = 20 bytes)</text>
+    <line x1="150" y1="170" x2="600" y2="170"/><polygon points="600,165 610,170 600,175"/>
+    <text x="170" y="162" stroke="none">FC  30 00 00  (Flow Control: continua, sem limite de bloco, STmin 0)</text>
+    <line x1="610" y1="215" x2="160" y2="215"/><polygon points="160,210 150,215 160,220"/>
+    <text x="170" y="207" stroke="none">CF  21 + 7 bytes  (Consecutive Frame, sequência 1)</text>
+    <line x1="610" y1="260" x2="160" y2="260"/><polygon points="160,255 150,260 160,265"/>
+    <text x="170" y="252" stroke="none">CF  22 + 7 bytes  (sequência 2: 6 + 7 + 7 = 20 bytes, fim)</text>
+  </g>
+  <text x="170" y="300" font-size="13" font-family="inherit" fill="var(--acc)">O primeiro nibble do primeiro byte diz o tipo: 0 SF, 1 FF, 2 CF, 3 FC.</text>
+</svg>

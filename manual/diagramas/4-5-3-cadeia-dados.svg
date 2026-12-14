@@ -1,0 +1,26 @@
+<svg viewBox="0 0 780 230" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="26" font-size="15" font-family="inherit" fill="currentColor">Da ECU ao gráfico: cada seta é uma tradução de formato</text>
+  <g fill="var(--panel)" stroke="currentColor" stroke-width="1.5">
+    <rect x="20" y="70" width="120" height="70" rx="6"/>
+    <rect x="200" y="70" width="130" height="70" rx="6"/>
+    <rect x="390" y="70" width="130" height="70" rx="6"/>
+    <rect x="580" y="70" width="180" height="70" rx="6"/>
+  </g>
+  <rect x="200" y="70" width="130" height="70" rx="6" fill="none" stroke="var(--acc)" stroke-width="3"/>
+  <g font-size="14" font-family="inherit" fill="currentColor" text-anchor="middle">
+    <text x="80" y="100">ECU de motor</text><text x="80" y="120">(EDC17, 7E8)</text>
+    <text x="265" y="100">ELM327</text><text x="265" y="120">CAN ↔ texto</text>
+    <text x="455" y="100">Python</text><text x="455" y="120">pyserial → CSV</text>
+    <text x="670" y="100">pandas</text><text x="670" y="120">contas e gráficos</text>
+  </g>
+  <g stroke="currentColor" stroke-width="1.5" fill="none">
+    <line x1="140" y1="105" x2="196" y2="105"/><polyline points="190,100 196,105 190,110"/>
+    <line x1="330" y1="105" x2="386" y2="105"/><polyline points="380,100 386,105 380,110"/>
+    <line x1="520" y1="105" x2="576" y2="105"/><polyline points="570,100 576,105 570,110"/>
+  </g>
+  <g font-size="13" font-family="inherit" fill="currentColor" text-anchor="middle">
+    <text x="170" y="170">tramas CAN</text><text x="170" y="186">500 kbit/s</text>
+    <text x="360" y="170">«41 0C 1A F8»</text><text x="360" y="186">USB/série</text>
+    <text x="550" y="170">t_s, rpm, map…</text><text x="550" y="186">uma linha por ciclo</text>
+  </g>
+</svg>
