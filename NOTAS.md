@@ -43,3 +43,26 @@ tomar com o Claude
 Diz: «continua o manual a partir de NOTAS.md no repositório Cursoauto». O trabalho foi feito num clone em `Cursoauto-repo`; numa máquina nova, clona `https://github.com/tmrepairai-lab/Cursoauto` e abre a sessão nessa pasta.
 
 Os commits usam o autor `tmrepairai-lab <tmrepairai-lab@users.noreply.github.com>` (configurado só neste clone) para não expor o email do trabalho.
+
+## Melhorias propostas (revisão de 14/12/2026, ainda por fazer)
+
+Revisão do manual do ponto de vista de um reparador de ECUs e eletrónica automóvel. Nada disto foi implementado.
+
+1. **Mercado português**: o N6 está muito centrado em VAG/Bosch. Acrescentar ao 6.2.5 (e ao 6.4.3 onde se aplicar):
+   - Siemens/Continental **SID803/SID807** (PSA 1.6 HDi, Ford TDCi), hoje ausentes;
+   - secção própria para **Magneti Marelli** (Fiat/Opel 1.3 Multijet, IAW/MJD);
+   - confirmar a profundidade de **Delphi DCM3.x** (Renault 1.5 dCi);
+   - reforçar **Denso** (Toyota, Mazda) e **Kostal/Hella** (BCM e conforto).
+2. **Tabela de integrados de bancada**: ASIC → função → família de ECU → substituto/doadora (Bosch 30xxx, CJ9xx, ST L9xxx, Infineon TLE). Hoje nenhum destes códigos aparece no texto.
+3. **Matriz de ferramentas por família**: método (OBD, bench, boot, BDM) e ferramentas habituais (KTAG/Kess, Autel, Xprog, Orange5, PCMflash, Foxflash). Hoje o texto só diz «consulta a lista de suporte».
+4. **Limpar os «confirma»**: há lições com 9–15 avisos (6.3.4, 6.6.4, 6.7.2, 6.9.1). Confirmar cada um ou trocá-lo por uma fonte concreta (datasheet, ElsaWin/erWin). O 6.9.1 (fiscal) tem de ser revisto todos os anos.
+5. **Prática**: o manual novo perdeu os exercícios do `curso/`. No fim de cada lição do N6, pôr um caso real (sintoma, medições, «onde está a avaria?») e uma ficha de bancada para imprimir (consumo no arranque, referências de 5 V, CAN, resultado da leitura). Isto implica rever a regra «sem exercícios» do `GUIA.md`.
+6. **Fotografias**: o N5 e o 6.6–6.9 só têm diagramas. Fotografias de placas reais com os blocos assinalados (alimentação, etapas de injeção, cristal, ponto de boot); podem ser das minhas placas, que também servem de portefólio.
+7. **Temas em falta**: reballing/reflow BGA (só aparece uma vez), unidades de comando das velas de incandescência, recuperação de pistas de etapas queimadas com fotografias do antes e depois.
+8. **Site e repositório**:
+   - `js/dados.js` tem 2,4 MB e carrega tudo de uma vez: dividir por nível;
+   - fontes do Google Fonts não funcionam sem internet na bancada: servir as fontes a partir do repositório;
+   - imagens duplicadas (`img/` e `manual/img/`, ~36 MB): gerar a raiz no build e pô-la no `.gitignore`, ou deixar de versionar uma das cópias;
+   - visibilidade: o repositório está **público**. Se passar a privado no plano gratuito, o GitHub Pages deixa de funcionar. Decidir.
+
+Ordem sugerida: 1 e 2 primeiro, depois 5.
