@@ -198,10 +198,12 @@ function vNivel(n){
   return '<div class="wrap" style="max-width:900px"><div class="crumb"><a href="#inicio">Início</a> / Nível '+n+'</div><span class="eyebrow">Nível '+n+' · '+c.t+' lições</span><h1 style="font-size:2.6rem;margin:6px 0 10px">'+esc(lv.t)+'</h1><p class="lede">'+esc(lv.desc)+'</p>'
    +'<ul class="mods">'+lv.modulos.map(function(m){ return '<li><h3>'+esc(m.id)+' · '+esc(m.t)+'</h3><ol>'+m.licoes.map(function(l){ var has=hasL(l[0]);
       return '<li><span class="i">'+esc(l[0])+'</span>'+(has?'<a href="'+lessonUrl(l[0])+'">'+esc(l[1])+'</a>':'<strong>'+esc(l[1])+'</strong> <span class="pill">por escrever</span>')+(S.lidas[l[0]]?' <span class="pill" style="color:var(--ok)">lida</span>':'')+'<br><span class="o">'+esc(l[2])+'</span></li>'; }).join("")+'</ol></li>'; }).join("")+'</ul>'
-   +(form?'<div class="sec card"><h2>Formação recomendada</h2><p style="color:var(--ink)">'+esc(form)+'</p></div>':'')
-   +(MAT[n]&&MAT[n].length?'<div class="sec"><h2>Material deste nível</h2>'+matTable(n)+'<p class="muted" style="margin-top:8px">A lista completa está em <a href="#material">Material</a>.</p></div>':'')
+   +(form?'<div class="sec card"><h2>Formação recomendada</h2><p style="color:var(--ink)">'+esc(form)+'</p>'+naApp("formacao","Na app, as formações (com links e estado) estão no Training, grupo «Formações do automóvel».")+'</div>':'')
+   +(MAT[n]&&MAT[n].length?'<div class="sec"><h2>Material deste nível</h2>'+naApp("material","Na app, a lista de compras única é o Lab Kit: o que marcas lá conta para os agentes. Esta tabela diz só o que este nível pede.")+matTable(n)+'<p class="muted" style="margin-top:8px">A lista completa está em <a href="#material">Material</a>.</p></div>':'')
    +'</div>';
 }
+/* Dentro da app (ponte-app.js), a lista com modelos, preços e checks é o Lab Kit e a das formações é o Training. */
+function naApp(qual,texto){ var a=window.MANUAL_APP; return a&&a[qual]?'<p class="card" style="margin:8px 0">'+texto+' <a href="'+esc(a[qual])+'" target="_top">Abrir '+(qual==="material"?"o Lab Kit":"o Training")+'</a></p>':''; }
 function euros(a,b){ if(a==null) return "a consultar"; return a===b?a+" €":a+"–"+b+" €"; }
 function matTable(n){
   var items=MAT[n]||[], ta=0, tb=0;
@@ -210,7 +212,7 @@ function matTable(n){
   return '<div class="tw2"><table class="mat"><thead><tr><th>Item</th><th>Quando</th><th>Preço</th></tr></thead><tbody>'+rows+'<tr><td colspan="2"><strong>Total sem opcionais</strong></td><td class="num"><strong>'+ta+'–'+tb+' €</strong></td></tr></tbody></table></div>';
 }
 function vMaterial(){
-  return '<div class="wrap" style="max-width:1000px"><div class="crumb"><a href="#inicio">Início</a> / Material</div><h1 style="font-size:2.6rem;margin-bottom:10px">Material por nível</h1><p class="lede">Compra só o material do nível em que estás. Preços revistos em lojas europeias em dezembro de 2026, com IVA; mudam depressa, confirma antes de comprar. Marca o que já tens.</p>'
+  return '<div class="wrap" style="max-width:1000px"><div class="crumb"><a href="#inicio">Início</a> / Material</div><h1 style="font-size:2.6rem;margin-bottom:10px">Material por nível</h1><p class="lede">Compra só o material do nível em que estás. Preços revistos em lojas europeias em dezembro de 2026, com IVA; mudam depressa, confirma antes de comprar. Marca o que já tens.</p>'+naApp("material","Na app, a lista de compras única é o Lab Kit (fases 1–6 e A1–A3), com modelos, lojas e o que já compraste; os agentes usam-na. Esta página diz só o que cada nível pede.")
    +ESTRUTURA.map(function(lv){ return MAT[lv.n]&&MAT[lv.n].length?'<div class="sec"><h2>Nível '+lv.n+' · '+esc(lv.t)+'</h2>'+matTable(lv.n)+'</div>':''; }).join("")+'</div>';
 }
 function plain(s){ return String(s).replace(/```[\s\S]*?```/g," ").replace(/!\[([^\]]*)\]\([^)]*\)/g," $1 ").replace(/\[([^\]]+)\]\([^)]*\)/g,"$1").replace(/[#>*`|]/g," ").replace(/\[!\w+\]/g," ").replace(/\s+/g," "); }
