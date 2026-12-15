@@ -1,6 +1,6 @@
 # Guia de escrita do manual
 
-O curso passou a ser um **manual de ensino e consulta**: sem exercícios soltos, sem perguntas de verificação, sem passos para marcar. A única exceção são os casos de bancada e as fichas de bancada do nível 6 (ver «Adenda de 15/12/2026» no fim). Lê-se como um bom livro técnico escrito por um reparador experiente, e volta-se a ele como referência.
+O curso passou a ser um **manual de ensino e consulta**: sem exercícios soltos, sem perguntas de verificação, sem passos para marcar. As exceções são os casos de bancada e as fichas de bancada do nível 6 e a secção «Prática na bancada» dos níveis 1 e 2 (ver as adendas no fim). Lê-se como um bom livro técnico escrito por um reparador experiente, e volta-se a ele como referência.
 
 ## Leitor
 
@@ -143,3 +143,26 @@ Fotografias tiradas pelo autor do manual (placas reparadas, antes e depois) entr
 ### Referências cruzadas
 
 As lições de referência do módulo 6.10 (integrados de bancada, ferramentas por família) são consultadas a partir das outras: quando uma lição fala de um integrado ou de uma ferramenta, aponta para elas («ver 6.10.1»).
+
+## Adenda de 15/12/2026 (2): prática na bancada nos níveis 1 e 2
+
+Um técnico que avaliou o manual apontou a falta de prática guiada. Cada lição dos níveis 1 e 2 tem por isso, imediatamente antes de `## Referência rápida`, uma secção `## Prática na bancada`, sempre com este formato:
+
+```
+## Prática na bancada
+
+**Tempo:** cerca de 30 min. **Material:** só o que a lista de material do nível já pede.
+
+1. Passo curto: o que montar ou medir.
+2. **Prevê:** o valor que o leitor escreve antes de medir. Mede.
+
+**Feito quando:** critério observável ou valor esperado.
+```
+
+Regras:
+
+- Cerca de 30 minutos, com o material do nível (`MATERIAL` em `curso/js/course.js`) e dos níveis anteriores; nada novo.
+- Passos numerados, uma linha cada. Em cada prática o leitor **prevê antes de medir**.
+- O valor esperado vem do texto da própria lição ou calcula-se a partir dele. Se a lição não dá um número e ele não é calculável, o critério é observável («o componente sai sem ser puxado»), não um número inventado.
+- Uma só linha «Feito quando».
+- Segurança: nada a 230 V antes da lição 2.5.1 (só aparelhos com transformador externo de baixa tensão). No módulo 2.5 a prática segue o que a lição manda: transformador de isolamento, lâmpada em série, uma mão, medir e descarregar o condensador de entrada, massa do osciloscópio nunca no primário. As práticas 2.5.1 a 2.5.3 fazem-se com a ficha fora da tomada.
