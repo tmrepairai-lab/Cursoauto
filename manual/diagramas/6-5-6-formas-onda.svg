@@ -1,0 +1,23 @@
+<svg viewBox="0 0 780 380" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="24" font-size="14" font-family="inherit" fill="currentColor">O que se vê no osciloscópio (forma, não escala)</text>
+  <!-- trace 1: command from ECU -->
+  <text x="20" y="60" font-size="13" font-family="inherit" fill="currentColor">Comando da ECU</text>
+  <path d="M150 80 L180 80 L180 55 L200 55 L200 80 L260 80 L260 55 L280 55 L280 80 L340 80 L340 55 L360 55 L360 80 L420 80 L420 55 L455 55 L455 80 L500 80 L500 55 L535 55 L535 80 L580 80 L580 55 L615 55 L615 80 L740 80" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <text x="430" y="45" font-size="13" font-family="inherit" fill="currentColor">ciclo codifica o pedido</text>
+  <!-- trace 2: plug 1 voltage -->
+  <text x="20" y="140" font-size="13" font-family="inherit" fill="currentColor">Vela 1 (tensão)</text>
+  <path d="M150 160 L170 160 L170 115 L330 115 L330 160 L345 160 L345 115 L385 115 L385 160 L410 160 L410 115 L440 115 L440 160 L470 160 L470 115 L495 115 L495 160 L530 160 L530 115 L552 115 L552 160 L590 160 L590 115 L610 115 L610 160 L740 160" fill="none" stroke="var(--acc)" stroke-width="2"/>
+  <text x="180" y="108" font-size="13" font-family="inherit" fill="currentColor">aquecimento rápido</text>
+  <text x="450" y="104" font-size="13" font-family="inherit" fill="currentColor">PWM: on-time encurta</text>
+  <!-- trace 3: plug 2 voltage phase-shifted -->
+  <text x="20" y="215" font-size="13" font-family="inherit" fill="currentColor">Vela 2 (tensão)</text>
+  <path d="M150 235 L178 235 L178 190 L338 190 L338 235 L360 235 L360 190 L400 190 L400 235 L425 235 L425 190 L455 190 L455 235 L485 235 L485 190 L510 190 L510 235 L545 235 L545 190 L567 190 L567 235 L605 235 L605 190 L625 190 L625 235 L740 235" fill="none" stroke="var(--acc)" stroke-width="2"/>
+  <text x="640" y="214" font-size="13" font-family="inherit" fill="currentColor">desfasada</text>
+  <!-- trace 4: current plug 1 -->
+  <text x="20" y="290" font-size="13" font-family="inherit" fill="currentColor">Corrente vela 1</text>
+  <path d="M150 320 L170 320 L170 262 Q 200 280 250 292 L330 296 L330 320 L345 320 L345 296 L385 296 L385 320 L410 320 L410 296 L440 296 L440 320 L740 320" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <text x="180" y="256" font-size="13" font-family="inherit" fill="currentColor">pico a frio, cai ao aquecer</text>
+  <line x1="150" y1="345" x2="740" y2="345" stroke="currentColor" stroke-width="1"/>
+  <text x="600" y="368" font-size="13" font-family="inherit" fill="currentColor">tempo (segundos)</text>
+  <text x="150" y="368" font-size="13" font-family="inherit" fill="currentColor">ignição ligada</text>
+</svg>

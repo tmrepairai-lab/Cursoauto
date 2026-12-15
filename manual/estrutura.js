@@ -127,14 +127,17 @@ var ESTRUTURA = [
    ["6.1.1","Abrir sem destruir","Caixas coladas e cravadas, gel, verniz de proteção e como voltar a fechar."],
    ["6.1.2","Blocos funcionais de uma ECU","Alimentação, microcontrolador, ASICs, drivers e condicionamento de entradas."],
    ["6.1.3","Eletrónica de grau automóvel","AEC-Q100/Q200, substratos, cerâmicas, híbridos, fios de ligação e porque falham."],
-   ["6.1.4","Bancada de teste para módulos","Alimentar, simular sensores e cargas e comunicar com um módulo fora do carro."]]},
+   ["6.1.4","Bancada de teste para módulos","Alimentar, simular sensores e cargas e comunicar com um módulo fora do carro."],
+   ["6.1.5","BGA em módulos: reflow e reballing","Quando um BGA de uma ECU ou quadrante se solta, o que se pode recuperar e o que não compensa."]]},
   {id:"6.2", t:"Reparação de ECUs de motor", licoes:[
    ["6.2.1","Alimentação e reguladores da ECU","Reguladores de sistema (TLE, L9xxx), watchdog, reset e a falha «sem comunicação»."],
    ["6.2.2","Drivers de injetores e etapas de potência","Boost de injeção, drivers de válvulas, falhas de etapa de saída e substituição."],
    ["6.2.3","Alimentações de sensores e entradas","Os 5 V de referência, proteções, entradas de cambota e as avarias em cadeia."],
    ["6.2.4","Água, corrosão e danos térmicos","Diagnóstico e recuperação de ECUs alagadas ou sobreaquecidas."],
    ["6.2.5","Casos Bosch, Siemens/Continental e Delphi","EDC16, EDC17, MED17, SIMOS, SID: avarias conhecidas e onde olhar."],
-   ["6.2.6","Validação pós-reparação","Provar em bancada e no carro que a ECU está boa."]]},
+   ["6.2.6","Casos Siemens SID, Magneti Marelli, Delphi DCM3 e Denso","SID803/SID807, Marelli MJD/IAW, Delphi DCM3.x e Denso: as ECUs mais comuns no mercado português fora da Bosch."],
+   ["6.2.7","Recuperar pistas e etapas queimadas","Reconstruir pistas, vias e pads de etapas de potência queimadas, com o antes e o depois."],
+   ["6.2.8","Validação pós-reparação","Provar em bancada e no carro que a ECU está boa."]]},
   {id:"6.3", t:"ABS e ESP", licoes:[
    ["6.3.1","Arquitetura do módulo ABS/ESP","Grupo hidráulico, bobinas de válvulas, motor da bomba e eletrónica."],
    ["6.3.2","Avarias de ligação interna","Fios de ligação, juntas das bobinas e do motor, fissuras no substrato."],
@@ -150,7 +153,8 @@ var ESTRUTURA = [
    ["6.5.2","Borboletas, atuadores de turbo e EGR eletrónicas","Sensores de posição, motores, engrenagens e calibração depois da reparação."],
    ["6.5.3","Controladores de motores BLDC","Ventiladores, bombas de água e de combustível, direção assistida elétrica."],
    ["6.5.4","Airbag e sistemas de segurança","Só teoria: arquitetura, crash data, riscos e o que não se repara."],
-   ["6.5.5","Infotainment, rádios e navegação","Alimentação, amplificadores, ecrãs, leitores e códigos de rádio."]]},
+   ["6.5.5","Infotainment, rádios e navegação","Alimentação, amplificadores, ecrãs, leitores e códigos de rádio."],
+   ["6.5.6","Unidades de comando das velas de incandescência","Relés e módulos de pré-aquecimento dos diesel: diagnóstico, comunicação e reparação."]]},
   {id:"6.6", t:"Leitura, escrita e clonagem", licoes:[
    ["6.6.1","Métodos de acesso","OBD, bench, boot, BDM, JTAG e leitura direta de memória."],
    ["6.6.2","Imobilizador e codificação","Porque um módulo usado não funciona logo noutro carro e o que é legítimo fazer."],
@@ -168,5 +172,8 @@ var ESTRUTURA = [
    ["6.9.2","Receção, orçamento e garantia","Receber um módulo, registar o estado, orçamentar e garantir o trabalho."],
    ["6.9.3","Limites legais e éticos","O que recusar e porquê."],
    ["6.9.4","Preço, tempo e quando recusar","Calcular preços a partir do tempo real e recusar trabalhos fora da competência."],
-   ["6.9.5","Portefólio e primeiros clientes","Mostrar competência e começar por oficinas."]]}]}
+   ["6.9.5","Portefólio e primeiros clientes","Mostrar competência e começar por oficinas."]]},
+  {id:"6.10", t:"Referência de bancada", licoes:[
+   ["6.10.1","Integrados de ECU: função, família e substituto","Tabela de ASICs e drivers (Bosch 30xxx, CJ9xx, ST L9xxx, Infineon TLE) com a função, onde aparecem e como se substituem."],
+   ["6.10.2","Ferramentas e métodos por família de ECU","Que método de leitura (OBD, bench, boot, BDM) e que ferramentas se usam para cada família de ECU."]]}]}
 ];

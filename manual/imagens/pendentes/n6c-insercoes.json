@@ -1,0 +1,67 @@
+[
+    {
+        "licao":  "6.6.1",
+        "depois_de":  "## BDM e JTAG: um depurador de hardware ligado ao processador",
+        "linha":  "![Sonda de depuração JTAG/SWD com ligação USB ao PC](commons:Segger_J-Link_EDU.jpg)"
+    },
+    {
+        "licao":  "6.6.1",
+        "depois_de":  "## Leitura direta de memória: tirar ou prender o chip",
+        "linha":  "![Programador de memórias CH341A com pinça para ler o chip sem o dessoldar](commons:CH341A_USB_with_crocodile_clip.jpg)"
+    },
+    {
+        "licao":  "6.6.2",
+        "depois_de":  "## A cadeia do imobilizador",
+        "linha":  "![Radiografia de uma chave de automóvel: o transponder é a pequena cápsula no canto superior esquerdo](commons:Radiografia_Auto_Transponder.jpg)"
+    },
+    {
+        "licao":  "6.6.2",
+        "depois_de":  "## Como se diagnostica um problema de imobilizador",
+        "linha":  "![Luz de imobilizador ativo no quadrante de um Suzuki](commons:Vehicle_Immobilizer_Active_light_in_a_Suzuki_Vehicle.gif)"
+    },
+    {
+        "licao":  "6.6.3",
+        "depois_de":  "## O original tem de ser legível",
+        "linha":  "![EEPROM série 24C04 soldada numa placa: muitas vezes é aqui que vivem os dados a copiar](commons:Grundig_LP_300_-_board_2_-_24C04-5517.jpg)"
+    },
+    {
+        "licao":  "6.6.3",
+        "depois_de":  "## Escrever no substituto",
+        "linha":  "![Programador de memórias USB CH341A, um dos mais usados para EEPROM e flash série](commons:CH341A_USB_top_view.jpg)"
+    },
+    {
+        "licao":  "6.6.4",
+        "depois_de":  "## Conta-quilómetros",
+        "linha":  "![Conta-quilómetros eletrónico de um automóvel](commons:Electronic_odometer.jpg)"
+    },
+    {
+        "licao":  "6.7.2",
+        "depois_de":  "## Os dois projetos",
+        "linha":  "![Placa Speeduino v0.3](commons:Placa_Speeduino_v0.3.png)"
+    },
+    {
+        "licao":  "6.7.2",
+        "depois_de":  "## A bancada",
+        "linha":  "![Arduino Mega 2560, o microcontrolador das placas Speeduino clássicas](commons:Arduino_Mega_2560.jpg)"
+    },
+    {
+        "licao":  "6.7.3",
+        "depois_de":  "## Retenção, endurance e o envelhecimento das memórias",
+        "linha":  "![Memória flash Intel 28F800B3B (512K × 16 bits) soldada numa placa](commons:Motorola_cd930_-_board_-_Intel_F800B3B-2.jpg)"
+    },
+    {
+        "licao":  "6.8.1",
+        "depois_de":  "### Bateria de tração",
+        "linha":  "![Bateria de tração de um Nissan Leaf, retirada do veículo](commons:Battery-Pack-Leaf.jpg)"
+    },
+    {
+        "licao":  "6.8.1",
+        "depois_de":  "## Onde o reparador de módulos de baixa tensão se cruza com isto",
+        "linha":  "![Compartimento dianteiro de um Nissan Leaf: à esquerda a unidade eletrónica, à direita a bateria convencional de 12 V](commons:Nissan_Leaf_engine_bay_08_2013_Rio_6901.JPG)"
+    },
+    {
+        "licao":  "6.9.5",
+        "depois_de":  "## O portefólio",
+        "linha":  "![Bancada de reparação de eletrónica](commons:Electronics_Repair_Workbench.jpg)"
+    }
+]

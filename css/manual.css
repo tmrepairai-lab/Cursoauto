@@ -107,6 +107,38 @@ h1,h2,h3,h4{font-family:var(--font-display);font-weight:600;line-height:1.15;mar
 .callout.dica{border-color:var(--tip);background:var(--tip-soft)} .callout.dica .lab{color:var(--tip)}
 .callout.erro{border-color:var(--warn);background:var(--warn-soft)} .callout.erro .lab{color:var(--warn)}
 .callout.nota{border-left-color:var(--muted)} .callout.nota .lab{color:var(--muted)}
+.callout.caso{border-color:var(--ok);background:var(--ok-soft)} .callout.caso .lab{color:var(--ok)}
+.callout.caso .ct{font-family:var(--font-display);font-weight:600;font-size:1.15rem;line-height:1.25;margin:0 0 .6em}
+.callout.caso ul{margin:0 0 .7em;padding-left:1.2em}
+.resol{font-family:var(--font-body);font-size:.97rem;line-height:1.6;border:1px dashed var(--ok);border-radius:10px;margin:-.4em 0 1.4em;background:var(--surface)}
+.resol>summary{cursor:pointer;padding:10px 16px;font-weight:600;color:var(--ok);list-style:none}
+.resol>summary::-webkit-details-marker{display:none}
+.resol>summary::before{content:"▸ ";}
+.resol[open]>summary::before{content:"▾ ";}
+.resol .rb{padding:0 16px 6px}
+.resol .rb p{margin:0 0 .7em}
+
+/* Ficha de bancada */
+.ficha{border:1px solid var(--line);border-radius:12px;padding:6px 16px 4px;margin:1.6em 0;background:var(--surface)}
+.ficha-top{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.ficha-top h2{margin:.5em 0 !important;flex:1}
+.printbtn{border:1px solid var(--acc);background:none;color:var(--acc);border-radius:999px;padding:4px 14px;font:600 .84rem var(--font-body);cursor:pointer}
+.printbtn:hover{background:var(--acc-soft)}
+.ficha td{height:2.1em}
+.ficha td:last-child{min-width:110px}
+
+/* Impressão */
+@media print{
+  .top,.side,.ltoc,.pager,.meta button,.printbtn,#zoom{display:none !important}
+  body{background:#fff;color:#000}
+  .layout,.lesson{display:block !important}
+  .resol{border:1px solid #999} .resol .rb{display:block}
+  body.print-ficha *{visibility:hidden}
+  body.print-ficha .ficha.imprimir, body.print-ficha .ficha.imprimir *{visibility:visible}
+  body.print-ficha .ficha.imprimir{position:absolute;left:0;top:0;width:100%;border:0;margin:0;padding:0;background:#fff;color:#000}
+  .ficha table{font-size:11pt} .ficha th,.ficha td{border:1px solid #444 !important;color:#000}
+  .ficha .tw{border:0;overflow:visible}
+}
 
 /* Figuras */
 figure{margin:1.4em 0 1.6em}

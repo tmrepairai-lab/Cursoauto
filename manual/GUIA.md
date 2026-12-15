@@ -1,6 +1,6 @@
 # Guia de escrita do manual
 
-O curso passou a ser um **manual de ensino e consulta**: sem exercícios, sem perguntas de verificação, sem passos para marcar. Lê-se como um bom livro técnico escrito por um reparador experiente, e volta-se a ele como referência.
+O curso passou a ser um **manual de ensino e consulta**: sem exercícios soltos, sem perguntas de verificação, sem passos para marcar. A única exceção são os casos de bancada e as fichas de bancada do nível 6 (ver «Adenda de 15/12/2026» no fim). Lê-se como um bom livro técnico escrito por um reparador experiente, e volta-se a ele como referência.
 
 ## Leitor
 
@@ -14,7 +14,7 @@ O curso passou a ser um **manual de ensino e consulta**: sem exercícios, sem pe
 
 - Escreve como um técnico sénior a explicar a um colega júnior inteligente: direto, concreto, com números reais (tensões, correntes, temperaturas, tempos, referências de componentes), com «porquê» e com o que se vê de facto.
 - **Muito conteúdo.** Alvos por lição: níveis 0–3: 1500–2500 palavras; níveis 4–5: 2500–3500; nível 6 (reparação de módulos): 3000–4500. Nada de enchimento: densidade técnica.
-- Sem exercícios, tarefas, «agora faz isto», perguntas ao leitor ou listas de verificação de aprendizagem. Procedimentos de diagnóstico e reparação **são conteúdo** e devem aparecer, descritos como «o procedimento é…», «na bancada faz-se assim…».
+- Sem exercícios (exceto os casos e fichas do nível 6, ver adenda), tarefas, «agora faz isto», perguntas ao leitor ou listas de verificação de aprendizagem. Procedimentos de diagnóstico e reparação **são conteúdo** e devem aparecer, descritos como «o procedimento é…», «na bancada faz-se assim…».
 - Não inventes. Quando não tens a certeza de um valor, de uma referência de componente, de uma avaria «conhecida» ou de um recurso, diz-o («confirma no datasheet», «ordem de grandeza», «relatado com frequência em fóruns de reparação, não confirmado pelo fabricante»). Nunca inventes números de peça, nomes de pinos ou valores de documentação de fabricante.
 - Não copies texto de fontes. Escreve com as tuas palavras.
 
@@ -105,3 +105,41 @@ Regras do SVG (é inserido diretamente na página, que tem tema claro e escuro):
 ## Leituras
 
 Podes terminar com `## Para aprofundar` (livros, notas de aplicação, documentação), com ligações verificadas quando as deres. Nada de ligações não verificadas.
+
+
+## Adenda de 15/12/2026: casos, fichas, fotografias próprias, referências cruzadas
+
+### Caso de bancada (nível 6, obrigatório nas lições práticas)
+
+No fim das lições do nível 6, antes de `## Referência rápida`, uma secção `## Caso de bancada` com **um** caso completo. É um caso típico, composto a partir de avarias conhecidas desse tipo de módulo: não o apresentes como um caso documentado de um cliente real, e não inventes estatísticas. Os valores medidos têm de ser plausíveis e coerentes com o resto da lição.
+
+Formato exato (o leitor transforma isto numa caixa de caso e numa resolução que só abre com um clique):
+
+```
+## Caso de bancada
+
+> [!CASO] Golf VI 2.0 TDI: não pega, sem comunicação com a ECU
+> **Módulo:** Bosch EDC17C46, 03L 906 018 …
+> **Sintoma:** …
+> **Medições:**
+> - consumo em repouso com 12 V: …
+> - 5 V de referência: …
+> **Onde está a avaria?**
+
+> [!RESOLUCAO] Onde estava a avaria
+> Raciocínio passo a passo: o que cada medição eliminou, o componente avariado, a reparação, a validação e o que ficou registado na ficha.
+```
+
+A primeira linha da caixa `[!CASO]` leva o título do caso a seguir à etiqueta. A resolução é escrita para ensinar o raciocínio, não só a resposta.
+
+### Ficha de bancada (nível 6, nas lições onde houver um procedimento de medição)
+
+Logo a seguir ao caso, uma secção `## Ficha de bancada`: uma ou duas tabelas para imprimir e preencher à mão na bancada. Colunas típicas: `| Ponto / medição | Como medir | Valor esperado | Medido |`, com a última coluna vazia (deixa a célula com um espaço). No fim, uma linha de identificação: módulo, referência, data, resultado. Sem texto corrido; a página tem um botão que imprime só a ficha.
+
+### Fotografias próprias
+
+Fotografias tiradas pelo autor do manual (placas reparadas, antes e depois) entram como `![Legenda](foto:nome-do-ficheiro.jpg)`, com o ficheiro em `manual/fotos/`. Não uses `foto:` sem o ficheiro existir.
+
+### Referências cruzadas
+
+As lições de referência do módulo 6.10 (integrados de bancada, ferramentas por família) são consultadas a partir das outras: quando uma lição fala de um integrado ou de uma ferramenta, aponta para elas («ver 6.10.1»).

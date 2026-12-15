@@ -1,0 +1,57 @@
+<svg viewBox="0 0 760 520" xmlns="http://www.w3.org/2000/svg">
+  <text x="380" y="24" text-anchor="middle" font-size="15" font-family="inherit" fill="currentColor">Escolher o método de leitura para uma cópia completa</text>
+  <!-- inicio -->
+  <rect x="250" y="40" width="260" height="44" rx="6" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="380" y="60" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">Identificar: etiqueta, HW, SW,</text>
+  <text x="380" y="76" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">família e micro; lista de suporte</text>
+  <line x1="380" y1="84" x2="380" y2="110" stroke="currentColor" stroke-width="1.5"/>
+  <!-- q1 -->
+  <rect x="250" y="110" width="260" height="40" rx="6" fill="none" stroke="var(--acc)" stroke-width="2"/>
+  <text x="380" y="135" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">O módulo comunica na bancada?</text>
+  <!-- nao -> triagem -->
+  <line x1="510" y1="130" x2="560" y2="130" stroke="currentColor" stroke-width="1.5"/>
+  <text x="535" y="122" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">não</text>
+  <rect x="560" y="105" width="185" height="50" rx="6" fill="var(--panel)" stroke="currentColor" stroke-width="1.5"/>
+  <text x="652" y="126" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">Triagem de hardware</text>
+  <text x="652" y="144" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">(6.2.1), depois boot/BDM</text>
+  <line x1="380" y1="150" x2="380" y2="180" stroke="currentColor" stroke-width="1.5"/>
+  <text x="395" y="170" font-size="13" font-family="inherit" fill="currentColor">sim</text>
+  <!-- q2 -->
+  <rect x="230" y="180" width="300" height="40" rx="6" fill="none" stroke="var(--acc)" stroke-width="2"/>
+  <text x="380" y="205" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">Bench lê flash completa + dados?</text>
+  <line x1="530" y1="200" x2="560" y2="200" stroke="currentColor" stroke-width="1.5"/>
+  <text x="545" y="192" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">sim</text>
+  <rect x="560" y="178" width="185" height="44" rx="6" fill="var(--panel)" stroke="var(--acc)" stroke-width="2"/>
+  <text x="652" y="205" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">Bench (sem abrir)</text>
+  <line x1="380" y1="220" x2="380" y2="250" stroke="currentColor" stroke-width="1.5"/>
+  <text x="395" y="240" font-size="13" font-family="inherit" fill="currentColor">não</text>
+  <!-- q3 -->
+  <rect x="230" y="250" width="300" height="40" rx="6" fill="none" stroke="var(--acc)" stroke-width="2"/>
+  <text x="380" y="275" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">Micro com modo de boot suportado?</text>
+  <line x1="530" y1="270" x2="560" y2="270" stroke="currentColor" stroke-width="1.5"/>
+  <text x="545" y="262" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">sim</text>
+  <rect x="560" y="248" width="185" height="44" rx="6" fill="var(--panel)" stroke="currentColor" stroke-width="1.5"/>
+  <text x="652" y="275" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">Boot (abrir a caixa)</text>
+  <line x1="380" y1="290" x2="380" y2="320" stroke="currentColor" stroke-width="1.5"/>
+  <text x="395" y="310" font-size="13" font-family="inherit" fill="currentColor">não</text>
+  <!-- q4 -->
+  <rect x="230" y="320" width="300" height="40" rx="6" fill="none" stroke="var(--acc)" stroke-width="2"/>
+  <text x="380" y="345" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">BDM / JTAG / Nexus disponível?</text>
+  <line x1="530" y1="340" x2="560" y2="340" stroke="currentColor" stroke-width="1.5"/>
+  <text x="545" y="332" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">sim</text>
+  <rect x="560" y="318" width="185" height="44" rx="6" fill="var(--panel)" stroke="currentColor" stroke-width="1.5"/>
+  <text x="652" y="345" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">BDM / JTAG</text>
+  <line x1="380" y1="360" x2="380" y2="390" stroke="currentColor" stroke-width="1.5"/>
+  <text x="395" y="380" font-size="13" font-family="inherit" fill="currentColor">não</text>
+  <!-- fim -->
+  <rect x="200" y="390" width="360" height="50" rx="6" fill="var(--panel)" stroke="currentColor" stroke-width="1.5"/>
+  <text x="380" y="411" text-anchor="middle" font-size="14" font-family="inherit" fill="currentColor">Sem cópia completa possível:</text>
+  <text x="380" y="429" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">o cliente decide antes de qualquer reparação</text>
+  <!-- nota lateral -->
+  <text x="20" y="190" font-size="13" font-family="inherit" fill="currentColor">EEPROM externa</text>
+  <text x="20" y="208" font-size="13" font-family="inherit" fill="currentColor">(EDC15/EDC16, BCM):</text>
+  <text x="20" y="226" font-size="13" font-family="inherit" fill="currentColor">lê-se também à parte</text>
+  <text x="20" y="244" font-size="13" font-family="inherit" fill="currentColor">com programador</text>
+  <text x="380" y="480" text-anchor="middle" font-size="13" font-family="inherit" fill="var(--acc)">Em todos os ramos: duas leituras iguais, hash guardado, antes de escrever</text>
+  <text x="380" y="500" text-anchor="middle" font-size="13" font-family="inherit" fill="currentColor">OBD fica como complemento: raramente dá a cópia completa</text>
+</svg>

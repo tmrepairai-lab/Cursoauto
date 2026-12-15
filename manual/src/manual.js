@@ -1,11 +1,29 @@
 "use strict";
 /* Manual de eletrónica automóvel: leitor de lições, navegação, pesquisa, lidas e material.
-   Dados globais: ESTRUTURA, CONTEUDO, DIAGRAMAS, IMAGENS, MATERIAL, FORMACAO. */
+   Dados globais: ESTRUTURA, IMAGENS, FOTOS, MATERIAL, FORMACAO e
+   - ficheiro único: CONTEUDO e DIAGRAMAS completos;
+   - site dividido: LICOES (títulos e resumos) e um ficheiro por nível (js/n<N>.js) que chama MANUAL_NIVEL. */
 (function(){
 var $ = function(id){ return document.getElementById(id); };
 var C = (typeof CONTEUDO!=="undefined") ? CONTEUDO : {};
 var D = (typeof DIAGRAMAS!=="undefined") ? DIAGRAMAS : {};
 var IMG = (typeof IMAGENS!=="undefined") ? IMAGENS : {};
+var FOT = (typeof FOTOS!=="undefined") ? FOTOS : {};
+var META = (typeof LICOES!=="undefined") ? LICOES : null;
+var NIVEIS = {}, PEND = {}, INDEX = null;
+function hasL(id){ return META ? !!META[id] : (id in C); }
+function lvOf(id){ return parseInt(String(id).split(".")[0],10); }
+function nivelPronto(n){ return !META || !!NIVEIS[n]; }
+window.MANUAL_NIVEL=function(n,dados){ var k; for(k in dados.conteudo) C[k]=dados.conteudo[k]; for(k in (dados.diagramas||{})) D[k]=dados.diagramas[k]; NIVEIS[n]=true; INDEX=null; };
+function carregarNivel(n,cb){
+  if(nivelPronto(n)){ cb(); return; }
+  if(PEND[n]){ PEND[n].push(cb); return; }
+  PEND[n]=[cb]; var sc=document.createElement("script"); sc.src="js/n"+n+".js";
+  sc.onload=function(){ var l=PEND[n]; PEND[n]=null; l.forEach(function(f){ f(); }); };
+  sc.onerror=function(){ PEND[n]=null; $("main").innerHTML='<div class="wrap"><p class="muted">Não foi possível carregar o nível '+n+'. Atualiza a página.</p></div>'; };
+  document.head.appendChild(sc);
+}
+function carregarTodos(cb){ var ns=ESTRUTURA.map(function(l){return l.n;}).filter(function(n){return !nivelPronto(n);}), f=ns.length; if(!f){ cb(); return; } ns.forEach(function(n){ carregarNivel(n,function(){ if(--f===0) cb(); }); }); }
 var MAT = (typeof MATERIAL!=="undefined") ? MATERIAL : [];
 var FORM = (typeof FORMACAO!=="undefined") ? FORMACAO : {};
 var LS = "manual-eletronica-v1";
@@ -22,10 +40,10 @@ function setStatus(t,err){ var s=$("status"); if(s){ s.textContent=t; s.classNam
 /* ---------- índice linear ---------- */
 var FLAT=[], BYID={};
 ESTRUTURA.forEach(function(lv){ lv.modulos.forEach(function(m){ m.licoes.forEach(function(l){
-  var o={id:l[0], t:l[1], obj:l[2], lv:lv, m:m, has:!!C[l[0]]}; FLAT.push(o); BYID[l[0]]=o;
+  var o={id:l[0], t:l[1], obj:l[2], lv:lv, m:m, has:hasL(l[0])}; FLAT.push(o); BYID[l[0]]=o;
 }); }); });
 function nextOf(id,dir){ var i=FLAT.findIndex(function(x){return x.id===id;}); for(var j=i+dir;j>=0&&j<FLAT.length;j+=dir){ if(FLAT[j].has) return FLAT[j]; } return null; }
-function lvCount(lv){ var t=0,h=0,r=0; lv.modulos.forEach(function(m){ m.licoes.forEach(function(l){ t++; if(C[l[0]]){ h++; if(S.lidas[l[0]]) r++; } }); }); return {t:t,h:h,r:r}; }
+function lvCount(lv){ var t=0,h=0,r=0; lv.modulos.forEach(function(m){ m.licoes.forEach(function(l){ t++; if(hasL(l[0])){ h++; if(S.lidas[l[0]]) r++; } }); }); return {t:t,h:h,r:r}; }
 
 /* ---------- armazenamento ---------- */
 function initStore(){
@@ -57,7 +75,7 @@ function setLida(id,on){ if(on) S.lidas[id]=true; else delete S.lidas[id]; save(
 function setUltimo(id){ if(S.ultimo===id) return; S.ultimo=id; save("state","leitura",{ultimo:id}); }
 
 /* ---------- Markdown ---------- */
-var TAGS={SEGURANCA:["seg","Segurança"],NOCARRO:["car","No automóvel"],DICA:["dica","Dica de bancada"],ERRO:["erro","Erro comum"],NOTA:["nota","Nota"]};
+var TAGS={SEGURANCA:["seg","Segurança"],NOCARRO:["car","No automóvel"],DICA:["dica","Dica de bancada"],ERRO:["erro","Erro comum"],NOTA:["nota","Nota"],CASO:["caso","Caso de bancada"],RESOLUCAO:["resol","Resolução"]};
 function inline(s){
   var codes=[]; s=esc(s);
   s=s.replace(/`([^`]+)`/g,function(_,c){ codes.push(c); return "\u0000"+(codes.length-1)+"\u0000"; });
@@ -72,10 +90,14 @@ function figure(alt,src){
   if((m=/^svg:(.+)$/.exec(src))){ var svg=D[m[1]]; if(!svg) return ""; return '<figure><div class="svgbox" role="img" aria-label="'+esc(alt)+'">'+svg+'</div><figcaption>'+inline(alt)+'</figcaption></figure>'; }
   if((m=/^commons:(.+)$/.exec(src))){ var im=IMG[m[1]]; if(!im) return "";
     return '<figure><img src="'+esc(im.src)+'" alt="'+esc(alt)+'" loading="lazy"'+(im.w?' width="'+im.w+'" height="'+im.h+'"':'')+'><figcaption>'+inline(alt)+'<span class="cred">Foto: '+esc(im.autor||"autor desconhecido")+' · '+esc(im.licenca||"")+' · <a href="'+esc(im.pagina)+'" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a></span></figcaption></figure>'; }
+  if((m=/^foto:(.+)$/.exec(src))){ var ft=FOT[m[1]]; if(!ft) return "";
+    return '<figure><img src="'+esc(ft.src)+'" alt="'+esc(alt)+'" loading="lazy"'+(ft.w?' width="'+ft.w+'" height="'+ft.h+'"':'')+'><figcaption>'+inline(alt)+'<span class="cred">Foto do autor do manual</span></figcaption></figure>'; }
   return "";
 }
+/* separa em parágrafos as linhas de uma caixa de caso, mantendo as listas juntas */
+function linhasCaso(q){ var o=[]; q.forEach(function(l,k){ var lst=/^\s*([-*]|\d+[.)])\s+/.test(l); if(k>0 && !lst && l.trim() && o.length && o[o.length-1].trim()) o.push(""); o.push(l); }); return o.join("\n"); }
 function md(src){
-  var L=String(src).replace(/\r/g,"").split("\n"), out=[], heads=[], i=0, para=[];
+  var L=String(src).replace(/\r/g,"").split("\n"), out=[], heads=[], i=0, para=[], ficha=false;
   function flush(){ if(para.length){ out.push("<p>"+inline(para.join(" "))+"</p>"); para=[]; } }
   function isTable(k){ return /^\s*\|/.test(L[k]||"") && /^\s*\|?\s*:?-{2,}/.test(L[k+1]||""); }
   while(i<L.length){
@@ -83,7 +105,10 @@ function md(src){
     if(/^```/.test(ln)){ flush(); var code=[]; i++; while(i<L.length && !/^```/.test(L[i])){ code.push(L[i]); i++; } i++; out.push("<pre><code>"+esc(code.join("\n"))+"</code></pre>"); continue; }
     if(!ln.trim()){ flush(); i++; continue; }
     if((m=/^(#{2,4})\s+(.*)$/.exec(ln))){ flush(); var lvl=m[1].length, txt=m[2].trim(), id=slug(txt), n=2; while(heads.some(function(h){return h.id===id;})){ id=slug(txt)+"-"+(n++); }
-      heads.push({id:id,t:txt,l:lvl}); out.push("<h"+lvl+' id="'+id+'">'+inline(txt)+"</h"+lvl+">"); i++;
+      if(lvl===2 && ficha){ out.push("</section>"); ficha=false; }
+      heads.push({id:id,t:txt,l:lvl});
+      if(lvl===2 && /^ficha de bancada/.test(norm(txt))){ ficha=true; out.push('<section class="ficha"><div class="ficha-top"><h2 id="'+id+'">'+inline(txt)+'</h2><button type="button" class="printbtn" data-print>Imprimir ficha</button></div>'); i++; continue; }
+      out.push("<h"+lvl+' id="'+id+'">'+inline(txt)+"</h"+lvl+">"); i++;
       if(/^v[ií]deos/i.test(norm(txt)) || /videos para ver/.test(norm(txt))){ var items=[]; while(i<L.length && (!L[i].trim() || /^\s*[-*]\s+/.test(L[i]))){ if(L[i].trim()) items.push(L[i].replace(/^\s*[-*]\s+/,"")); i++; }
         if(items.length){ out.push('<ul class="videos">'+items.map(function(it){ var mm=/^\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)\s*[—–-]?\s*(.*)$/.exec(it); if(!mm) return "<li><span></span><span>"+inline(it)+"</span></li>";
           return '<li><span class="play" aria-hidden="true">▶</span><span><a href="'+mm[2]+'" target="_blank" rel="noopener noreferrer">'+esc(mm[1])+'</a><br><span class="vd">'+inline(mm[3])+'</span></span></li>'; }).join("")+"</ul>"); }
@@ -93,6 +118,10 @@ function md(src){
     if(/^>/.test(ln)){ flush(); var q=[]; while(i<L.length && /^>/.test(L[i])){ q.push(L[i].replace(/^>\s?/,"")); i++; }
       var tm=/^\[!(\w+)\]\s*(.*)$/.exec(q[0]||""), cls=null, lab="";
       if(tm && TAGS[tm[1].toUpperCase()]){ cls=TAGS[tm[1].toUpperCase()][0]; lab=TAGS[tm[1].toUpperCase()][1]; q[0]=tm[2]; }
+      if(cls==="caso"||cls==="resol"){ var tit=q[0].trim(), corpo=md(linhasCaso(q.slice(1))).html;
+        if(cls==="caso") out.push('<div class="callout caso"><span class="lab">'+lab+'</span>'+(tit?'<p class="ct">'+inline(tit)+'</p>':'')+corpo+'</div>');
+        else out.push('<details class="resol"><summary>Mostrar: '+inline(tit||"onde estava a avaria")+'</summary><div class="rb">'+corpo+'</div></details>');
+        continue; }
       var inner=md(q.join("\n")).html;
       out.push(cls?'<div class="callout '+cls+'"><span class="lab">'+lab+'</span>'+inner+'</div>':"<blockquote>"+inner+"</blockquote>"); continue; }
     if(isTable(i)){ flush(); var rows=[]; while(i<L.length && /^\s*\|/.test(L[i])){ rows.push(L[i]); i++; }
@@ -108,6 +137,7 @@ function md(src){
     para.push(ln.trim()); i++;
   }
   flush();
+  if(ficha) out.push("</section>");
   return {html:out.join("\n"), heads:heads};
 }
 function list(lines){
@@ -134,7 +164,7 @@ function renderSide(){
   var h=ESTRUTURA.map(function(lv){ var c=lvCount(lv);
     return '<details class="toc-lvl"'+(lv.n===curLv?" open":"")+'><summary><span class="n">N'+lv.n+'</span><span>'+esc(lv.t)+'</span><span class="c">'+c.r+'/'+c.h+'</span></summary>'
       +lv.modulos.map(function(m){ return '<div class="toc-mod"><div class="mt">'+esc(m.id)+' · '+esc(m.t)+'</div>'
-        +m.licoes.map(function(l){ var has=!!C[l[0]]; return '<a href="'+(has?lessonUrl(l[0]):"#n"+lv.n)+'" class="'+(S.lidas[l[0]]?"lida":"")+(has?"":" vazia")+'"'+(l[0]===cur?' aria-current="page"':"")+'><span class="i">'+esc(l[0])+'</span><span>'+esc(l[1])+'</span></a>'; }).join("")+'</div>'; }).join("")
+        +m.licoes.map(function(l){ var has=hasL(l[0]); return '<a href="'+(has?lessonUrl(l[0]):"#n"+lv.n)+'" class="'+(S.lidas[l[0]]?"lida":"")+(has?"":" vazia")+'"'+(l[0]===cur?' aria-current="page"':"")+'><span class="i">'+esc(l[0])+'</span><span>'+esc(l[1])+'</span></a>'; }).join("")+'</div>'; }).join("")
       +'</details>'; }).join("");
   $("toc").innerHTML=h;
   var a=$("toc").querySelector('[aria-current="page"]'); if(a && a.scrollIntoView){ var r=a.getBoundingClientRect(), sr=$("side").getBoundingClientRect(); if(r.top<sr.top||r.bottom>sr.bottom) a.scrollIntoView({block:"center"}); }
@@ -158,7 +188,7 @@ function vNivel(n){
   var lv=ESTRUTURA.filter(function(x){return x.n===n;})[0]; if(!lv) return vInicio();
   var c=lvCount(lv), form=FORM[n];
   return '<div class="wrap" style="max-width:900px"><div class="crumb"><a href="#inicio">Início</a> / Nível '+n+'</div><span class="eyebrow">Nível '+n+' · '+c.t+' lições</span><h1 style="font-size:2.6rem;margin:6px 0 10px">'+esc(lv.t)+'</h1><p class="lede">'+esc(lv.desc)+'</p>'
-   +'<ul class="mods">'+lv.modulos.map(function(m){ return '<li><h3>'+esc(m.id)+' · '+esc(m.t)+'</h3><ol>'+m.licoes.map(function(l){ var has=!!C[l[0]];
+   +'<ul class="mods">'+lv.modulos.map(function(m){ return '<li><h3>'+esc(m.id)+' · '+esc(m.t)+'</h3><ol>'+m.licoes.map(function(l){ var has=hasL(l[0]);
       return '<li><span class="i">'+esc(l[0])+'</span>'+(has?'<a href="'+lessonUrl(l[0])+'">'+esc(l[1])+'</a>':'<strong>'+esc(l[1])+'</strong> <span class="pill">por escrever</span>')+(S.lidas[l[0]]?' <span class="pill" style="color:var(--ok)">lida</span>':'')+'<br><span class="o">'+esc(l[2])+'</span></li>'; }).join("")+'</ol></li>'; }).join("")+'</ul>'
    +(form?'<div class="sec card"><h2>Formação recomendada</h2><p style="color:var(--ink)">'+esc(form)+'</p></div>':'')
    +(MAT[n]&&MAT[n].length?'<div class="sec"><h2>Material deste nível</h2>'+matTable(n)+'<p class="muted" style="margin-top:8px">A lista completa está em <a href="#material">Material</a>.</p></div>':'')
@@ -175,8 +205,7 @@ function vMaterial(){
   return '<div class="wrap" style="max-width:1000px"><div class="crumb"><a href="#inicio">Início</a> / Material</div><h1 style="font-size:2.6rem;margin-bottom:10px">Material por nível</h1><p class="lede">Compra só o material do nível em que estás. Preços revistos em lojas europeias em dezembro de 2026, com IVA; mudam depressa, confirma antes de comprar. Marca o que já tens.</p>'
    +ESTRUTURA.map(function(lv){ return MAT[lv.n]&&MAT[lv.n].length?'<div class="sec"><h2>Nível '+lv.n+' · '+esc(lv.t)+'</h2>'+matTable(lv.n)+'</div>':''; }).join("")+'</div>';
 }
-function plain(s){ return String(s).replace(/```[\s\S]*?```/g," ").replace(/!\[[^\]]*\]\([^)]*\)/g," ").replace(/\[([^\]]+)\]\([^)]*\)/g,"$1").replace(/[#>*`|]/g," ").replace(/\[!\w+\]/g," ").replace(/\s+/g," "); }
-var INDEX=null;
+function plain(s){ return String(s).replace(/```[\s\S]*?```/g," ").replace(/!\[([^\]]*)\]\([^)]*\)/g," $1 ").replace(/\[([^\]]+)\]\([^)]*\)/g,"$1").replace(/[#>*`|]/g," ").replace(/\[!\w+\]/g," ").replace(/\s+/g," "); }
 function buildIndex(){ INDEX=FLAT.filter(function(x){return x.has;}).map(function(x){ var c=C[x.id], t=plain(c.md); return {x:x, txt:t, n:norm(t), nt:norm(x.t+" "+(c.resumo||""))}; }); }
 function vProcurar(q){
   if(!INDEX) buildIndex();
@@ -206,6 +235,8 @@ function vLicao(id){
 var lastKey=null;
 function render(){
   var v=view(), key=v.name+":"+(v.id||v.n||v.q||""), h;
+  if(v.name==="licao" && BYID[v.id] && hasL(v.id) && !nivelPronto(lvOf(v.id))){ $("main").innerHTML='<div class="wrap"><p class="muted">A carregar…</p></div>'; lastKey=null; carregarNivel(lvOf(v.id),render); renderSide(); return; }
+  if(v.name==="procurar" && META && ESTRUTURA.some(function(l){return !nivelPronto(l.n);})){ $("main").innerHTML='<div class="wrap"><p class="muted">A preparar a pesquisa em todas as lições…</p></div>'; lastKey=null; carregarTodos(render); renderSide(); return; }
   if(v.name==="licao") h=vLicao(v.id);
   else if(v.name==="nivel") h=vNivel(v.n);
   else if(v.name==="material") h=vMaterial();
@@ -230,6 +261,9 @@ function spy(){ clearTimeout(spyT); spyT=setTimeout(function(){ var links=docume
 /* ---------- eventos ---------- */
 document.addEventListener("click",function(e){
   var t=e.target;
+  var pr=t.closest&&t.closest("[data-print]"); if(pr){ var sec=pr.closest(".ficha"); document.body.classList.add("print-ficha"); sec.classList.add("imprimir");
+    var fim=function(){ document.body.classList.remove("print-ficha"); sec.classList.remove("imprimir"); window.removeEventListener("afterprint",fim); }; window.addEventListener("afterprint",fim);
+    try{ window.print(); }catch(_){ } setTimeout(fim,60000); return; }
   var b=t.closest&&t.closest("[data-lida]"); if(b){ var id=b.getAttribute("data-lida"); setLida(id,!S.lidas[id]); return; }
   var nx=t.closest&&t.closest("[data-next]"); if(nx){ var cid=nx.getAttribute("data-next"); if(!S.lidas[cid]) setLida(cid,true); }
   if(t.tagName==="IMG" && t.closest(".prose")){ var z=$("zoom"); z.querySelector("img").src=t.src; z.querySelector("img").alt=t.alt; z.classList.add("on"); return; }

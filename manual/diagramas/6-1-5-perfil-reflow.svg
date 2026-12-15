@@ -1,0 +1,37 @@
+<svg viewBox="0 0 760 360" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="24" font-size="14" font-family="inherit" fill="currentColor">Perfil típico sem chumbo (SAC) medido por termopar junto ao BGA — ordem de grandeza</text>
+  <!-- axes -->
+  <line x1="80" y1="310" x2="730" y2="310" stroke="currentColor" stroke-width="1.5"/>
+  <line x1="80" y1="310" x2="80" y2="45" stroke="currentColor" stroke-width="1.5"/>
+  <text x="640" y="340" font-size="13" font-family="inherit" fill="currentColor">tempo (s)</text>
+  <text x="20" y="50" font-size="13" font-family="inherit" fill="currentColor">°C</text>
+  <!-- y ticks: 25 at 310, scale 1 px per 1 degC: y = 335 - T -->
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="45" y="289">50</text>
+    <text x="38" y="190">150</text>
+    <text x="38" y="122">217</text>
+    <text x="38" y="94">245</text>
+  </g>
+  <line x1="80" y1="118" x2="730" y2="118" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="600" y="112" font-size="13" font-family="inherit" fill="currentColor">liquidus SAC ≈ 217 °C</text>
+  <line x1="80" y1="183" x2="730" y2="183" stroke="currentColor" stroke-width="1" stroke-dasharray="2 5"/>
+  <!-- x ticks: 0..360 s mapped to 80..710 (1.75 px/s) -->
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="75" y="328">0</text>
+    <text x="242" y="328">90</text>
+    <text x="400" y="328">180</text>
+    <text x="557" y="328">270</text>
+  </g>
+  <!-- profile curve -->
+  <path d="M80 310 L237 185 L377 160 L420 118 L470 92 L520 118 L610 250 L700 300" fill="none" stroke="var(--acc)" stroke-width="2.5"/>
+  <!-- zone labels -->
+  <text x="200" y="270" font-size="13" font-family="inherit" fill="currentColor">pré-aquecimento</text>
+  <text x="200" y="286" font-size="13" font-family="inherit" fill="currentColor">1–2 °C/s</text>
+  <text x="170" y="140" font-size="13" font-family="inherit" fill="currentColor">patamar 150–190 °C</text>
+  <text x="170" y="156" font-size="13" font-family="inherit" fill="currentColor">60–120 s (ativa o fluxo)</text>
+  <text x="470" y="70" font-size="13" font-family="inherit" fill="currentColor">pico 235–245 °C</text>
+  <text x="610" y="140" font-size="13" font-family="inherit" fill="currentColor">acima de 217 °C:</text>
+  <text x="610" y="156" font-size="13" font-family="inherit" fill="currentColor">45–90 s</text>
+  <text x="630" y="200" font-size="13" font-family="inherit" fill="currentColor">arrefecer sem</text>
+  <text x="630" y="216" font-size="13" font-family="inherit" fill="currentColor">soprar: ≤ 3–4 °C/s</text>
+</svg>

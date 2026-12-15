@@ -1,0 +1,58 @@
+<svg viewBox="0 0 780 400" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="26" font-size="14" font-family="inherit" fill="currentColor">Sistema de pré-aquecimento com módulo eletrónico (4 cilindros)</text>
+  <!-- ECU -->
+  <rect x="30" y="80" width="150" height="110" fill="var(--panel)" stroke="currentColor" stroke-width="1.5"/>
+  <text x="50" y="110" font-size="14" font-family="inherit" fill="currentColor">ECU de motor</text>
+  <text x="50" y="132" font-size="13" font-family="inherit" fill="currentColor">temp. motor, rpm,</text>
+  <text x="50" y="150" font-size="13" font-family="inherit" fill="currentColor">tensão, regeneração</text>
+  <!-- links -->
+  <line x1="180" y1="110" x2="320" y2="110" stroke="currentColor" stroke-width="1.5"/>
+  <text x="190" y="102" font-size="13" font-family="inherit" fill="currentColor">comando (PWM)</text>
+  <line x1="180" y1="160" x2="320" y2="160" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text x="190" y="152" font-size="13" font-family="inherit" fill="currentColor">diagnóstico</text>
+  <text x="190" y="182" font-size="13" font-family="inherit" fill="currentColor">ou LIN (um fio)</text>
+  <!-- module -->
+  <rect x="320" y="60" width="230" height="250" fill="var(--panel)" stroke="currentColor" stroke-width="1.5"/>
+  <text x="335" y="84" font-size="14" font-family="inherit" fill="currentColor">Módulo (ex.: J179)</text>
+  <rect x="335" y="98" width="90" height="60" fill="none" stroke="currentColor" stroke-width="1.2"/>
+  <text x="345" y="124" font-size="13" font-family="inherit" fill="currentColor">micro /</text>
+  <text x="345" y="142" font-size="13" font-family="inherit" fill="currentColor">ASIC</text>
+  <g fill="none" stroke="var(--acc)" stroke-width="1.5">
+    <rect x="450" y="100" width="80" height="34"/>
+    <rect x="450" y="144" width="80" height="34"/>
+    <rect x="450" y="188" width="80" height="34"/>
+    <rect x="450" y="232" width="80" height="34"/>
+  </g>
+  <g font-size="13" font-family="inherit" fill="currentColor">
+    <text x="458" y="122">HS 1</text>
+    <text x="458" y="166">HS 2</text>
+    <text x="458" y="210">HS 3</text>
+    <text x="458" y="254">HS 4</text>
+  </g>
+  <line x1="425" y1="128" x2="450" y2="128" stroke="currentColor" stroke-width="1"/>
+  <text x="335" y="200" font-size="13" font-family="inherit" fill="currentColor">medição de</text>
+  <text x="335" y="218" font-size="13" font-family="inherit" fill="currentColor">corrente por</text>
+  <text x="335" y="236" font-size="13" font-family="inherit" fill="currentColor">canal</text>
+  <!-- power -->
+  <line x1="435" y1="360" x2="435" y2="310" stroke="var(--acc)" stroke-width="3"/>
+  <text x="300" y="380" font-size="13" font-family="inherit" fill="currentColor">30 (bateria) por fusível de dezenas de A</text>
+  <line x1="350" y1="310" x2="350" y2="340" stroke="currentColor" stroke-width="1.5"/>
+  <line x1="338" y1="340" x2="362" y2="340" stroke="currentColor" stroke-width="1.5"/>
+  <text x="250" y="345" font-size="13" font-family="inherit" fill="currentColor">massa</text>
+  <!-- plugs -->
+  <g stroke="var(--acc)" stroke-width="2.5">
+    <line x1="530" y1="117" x2="640" y2="117"/>
+    <line x1="530" y1="161" x2="640" y2="161"/>
+    <line x1="530" y1="205" x2="640" y2="205"/>
+    <line x1="530" y1="249" x2="640" y2="249"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <rect x="640" y="107" width="60" height="20"/>
+    <rect x="640" y="151" width="60" height="20"/>
+    <rect x="640" y="195" width="60" height="20"/>
+    <rect x="640" y="239" width="60" height="20"/>
+  </g>
+  <text x="640" y="95" font-size="13" font-family="inherit" fill="currentColor">velas</text>
+  <text x="600" y="290" font-size="13" font-family="inherit" fill="currentColor">massa pela rosca</text>
+  <text x="600" y="306" font-size="13" font-family="inherit" fill="currentColor">na cabeça do motor</text>
+</svg>

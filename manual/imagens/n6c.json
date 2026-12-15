@@ -1,1 +1,106 @@
-{}
+{
+    "Segger_J-Link_EDU.jpg":  {
+                                  "thumb":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Segger_J-Link_EDU.jpg/960px-Segger_J-Link_EDU.jpg",
+                                  "autor":  "SEGGER Microcontroller GmbH \u0026 Co",
+                                  "licenca":  "CC BY-SA 3.0",
+                                  "pagina":  "https://commons.wikimedia.org/wiki/File:Segger_J-Link_EDU.jpg",
+                                  "largura":  960,
+                                  "altura":  1048
+                              },
+    "CH341A_USB_with_crocodile_clip.jpg":  {
+                                               "thumb":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/CH341A_USB_with_crocodile_clip.jpg/960px-CH341A_USB_with_crocodile_clip.jpg",
+                                               "autor":  "RAIL P (RAIL.PHOTOGRAPHY)",
+                                               "licenca":  "CC0",
+                                               "pagina":  "https://commons.wikimedia.org/wiki/File:CH341A_USB_with_crocodile_clip.jpg",
+                                               "largura":  960,
+                                               "altura":  638
+                                           },
+    "Radiografia_Auto_Transponder.jpg":  {
+                                             "thumb":  "https://upload.wikimedia.org/wikipedia/commons/c/cf/Radiografia_Auto_Transponder.jpg",
+                                             "autor":  "Ed 69302",
+                                             "licenca":  "CC BY-SA 4.0",
+                                             "pagina":  "https://commons.wikimedia.org/wiki/File:Radiografia_Auto_Transponder.jpg",
+                                             "largura":  960,
+                                             "altura":  1098
+                                         },
+    "Vehicle_Immobilizer_Active_light_in_a_Suzuki_Vehicle.gif":  {
+                                                                     "thumb":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Vehicle_Immobilizer_Active_light_in_a_Suzuki_Vehicle.gif/960px-Vehicle_Immobilizer_Active_light_in_a_Suzuki_Vehicle.gif",
+                                                                     "autor":  "Atharv Chandel",
+                                                                     "licenca":  "CC BY 4.0",
+                                                                     "pagina":  "https://commons.wikimedia.org/wiki/File:Vehicle_Immobilizer_Active_light_in_a_Suzuki_Vehicle.gif",
+                                                                     "largura":  960,
+                                                                     "altura":  540
+                                                                 },
+    "Grundig_LP_300_-_board_2_-_24C04-5517.jpg":  {
+                                                      "thumb":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Grundig_LP_300_-_board_2_-_24C04-5517.jpg/960px-Grundig_LP_300_-_board_2_-_24C04-5517.jpg",
+                                                      "autor":  "Raimond Spekking",
+                                                      "licenca":  "CC BY-SA 4.0",
+                                                      "pagina":  "https://commons.wikimedia.org/wiki/File:Grundig_LP_300_-_board_2_-_24C04-5517.jpg",
+                                                      "largura":  960,
+                                                      "altura":  960
+                                                  },
+    "CH341A_USB_top_view.jpg":  {
+                                    "thumb":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/CH341A_USB_top_view.jpg/960px-CH341A_USB_top_view.jpg",
+                                    "autor":  "RAIL P (RAIL.PHOTOGRAPHY)",
+                                    "licenca":  "CC0",
+                                    "pagina":  "https://commons.wikimedia.org/wiki/File:CH341A_USB_top_view.jpg",
+                                    "largura":  960,
+                                    "altura":  638
+                                },
+    "Electronic_odometer.jpg":  {
+                                    "thumb":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Electronic_odometer.jpg/960px-Electronic_odometer.jpg",
+                                    "autor":  "Santeri Viinamäki",
+                                    "licenca":  "CC BY-SA 4.0",
+                                    "pagina":  "https://commons.wikimedia.org/wiki/File:Electronic_odometer.jpg",
+                                    "largura":  960,
+                                    "altura":  721
+                                },
+    "Placa_Speeduino_v0.3.png":  {
+                                     "thumb":  "https://upload.wikimedia.org/wikipedia/commons/c/cf/Placa_Speeduino_v0.3.png",
+                                     "autor":  "Ecofloss",
+                                     "licenca":  "CC BY-SA 4.0",
+                                     "pagina":  "https://commons.wikimedia.org/wiki/File:Placa_Speeduino_v0.3.png",
+                                     "largura":  960,
+                                     "altura":  576
+                                 },
+    "Arduino_Mega_2560.jpg":  {
+                                  "thumb":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Arduino_Mega_2560.jpg/960px-Arduino_Mega_2560.jpg",
+                                  "autor":  "SimonWaldherr",
+                                  "licenca":  "CC BY-SA 4.0",
+                                  "pagina":  "https://commons.wikimedia.org/wiki/File:Arduino_Mega_2560.jpg",
+                                  "largura":  960,
+                                  "altura":  638
+                              },
+    "Motorola_cd930_-_board_-_Intel_F800B3B-2.jpg":  {
+                                                         "thumb":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Motorola_cd930_-_board_-_Intel_F800B3B-2.jpg/960px-Motorola_cd930_-_board_-_Intel_F800B3B-2.jpg",
+                                                         "autor":  "Raimond Spekking",
+                                                         "licenca":  "CC BY-SA 4.0",
+                                                         "pagina":  "https://commons.wikimedia.org/wiki/File:Motorola_cd930_-_board_-_Intel_F800B3B-2.jpg",
+                                                         "largura":  960,
+                                                         "altura":  720
+                                                     },
+    "Battery-Pack-Leaf.jpg":  {
+                                  "thumb":  "https://upload.wikimedia.org/wikipedia/commons/6/65/Battery-Pack-Leaf.jpg",
+                                  "autor":  "Gereon Meyer",
+                                  "licenca":  "CC BY-SA 4.0",
+                                  "pagina":  "https://commons.wikimedia.org/wiki/File:Battery-Pack-Leaf.jpg",
+                                  "largura":  960,
+                                  "altura":  720
+                              },
+    "Nissan_Leaf_engine_bay_08_2013_Rio_6901.JPG":  {
+                                                        "thumb":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Nissan_Leaf_engine_bay_08_2013_Rio_6901.JPG/960px-Nissan_Leaf_engine_bay_08_2013_Rio_6901.JPG",
+                                                        "autor":  "Mariordo (Mario Roberto Duran Ortiz)",
+                                                        "licenca":  "CC BY-SA 3.0",
+                                                        "pagina":  "https://commons.wikimedia.org/wiki/File:Nissan_Leaf_engine_bay_08_2013_Rio_6901.JPG",
+                                                        "largura":  960,
+                                                        "altura":  640
+                                                    },
+    "Electronics_Repair_Workbench.jpg":  {
+                                             "thumb":  "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Electronics_Repair_Workbench.jpg/960px-Electronics_Repair_Workbench.jpg",
+                                             "autor":  "10kdollz",
+                                             "licenca":  "CC BY-SA 4.0",
+                                             "pagina":  "https://commons.wikimedia.org/wiki/File:Electronics_Repair_Workbench.jpg",
+                                             "largura":  960,
+                                             "altura":  720
+                                         }
+}

@@ -1,0 +1,31 @@
+<svg viewBox="0 0 760 300" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="26" font-size="14" font-family="inherit" fill="currentColor">Corte: via queimada reposta com fio passante e ilha levantada substituída</text>
+  <!-- board -->
+  <rect x="40" y="90" width="300" height="90" fill="var(--panel)" stroke="currentColor" stroke-width="1.5"/>
+  <rect x="420" y="90" width="300" height="90" fill="var(--panel)" stroke="currentColor" stroke-width="1.5"/>
+  <!-- inner layers -->
+  <line x1="40" y1="120" x2="160" y2="120" stroke="currentColor" stroke-width="3"/>
+  <line x1="220" y1="150" x2="340" y2="150" stroke="currentColor" stroke-width="3"/>
+  <!-- top and bottom copper -->
+  <line x1="40" y1="88" x2="160" y2="88" stroke="currentColor" stroke-width="4"/>
+  <line x1="220" y1="182" x2="340" y2="182" stroke="currentColor" stroke-width="4"/>
+  <!-- drilled hole -->
+  <rect x="180" y="86" width="20" height="98" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3"/>
+  <!-- wire through -->
+  <line x1="190" y1="70" x2="190" y2="200" stroke="var(--acc)" stroke-width="4"/>
+  <path d="M160 86 Q 175 70 190 74" fill="none" stroke="var(--acc)" stroke-width="3"/>
+  <path d="M190 196 Q 205 200 220 184" fill="none" stroke="var(--acc)" stroke-width="3"/>
+  <text x="40" y="60" font-size="13" font-family="inherit" fill="currentColor">furo limpo (metalização perdida)</text>
+  <text x="40" y="225" font-size="13" font-family="inherit" fill="currentColor">fio de cobre soldado em cima e em baixo;</text>
+  <text x="40" y="243" font-size="13" font-family="inherit" fill="currentColor">camadas interiores: só se o fabricante ligava</text>
+  <text x="40" y="261" font-size="13" font-family="inherit" fill="currentColor">aí — confirma continuidade antes e depois</text>
+  <!-- right: lifted pad replacement -->
+  <rect x="500" y="72" width="70" height="16" fill="var(--acc)" fill-opacity="0.6" stroke="var(--acc)" stroke-width="1.5"/>
+  <path d="M570 80 L680 80" fill="none" stroke="var(--acc)" stroke-width="3"/>
+  <line x1="580" y1="88" x2="720" y2="88" stroke="currentColor" stroke-width="4"/>
+  <rect x="490" y="88" width="90" height="6" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 2"/>
+  <text x="420" y="60" font-size="13" font-family="inherit" fill="currentColor">ilha nova colada (epóxi), cauda soldada à pista</text>
+  <text x="420" y="210" font-size="13" font-family="inherit" fill="currentColor">a cauda sobrepõe 2–3 mm de pista raspada;</text>
+  <text x="420" y="228" font-size="13" font-family="inherit" fill="currentColor">a cola segura a ilha, a solda faz o contacto;</text>
+  <text x="420" y="246" font-size="13" font-family="inherit" fill="currentColor">máscara UV por cima da cauda, nunca na ilha</text>
+</svg>

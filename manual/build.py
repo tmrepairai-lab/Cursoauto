@@ -1,19 +1,36 @@
 # Constrói o manual.
-#   py build.py artifact   -> dist/ (index.html, css, js, img) com imagens locais
-#   py build.py single F   -> um só ficheiro HTML com imagens remotas do Commons
-import os, re, sys, json, glob, shutil
+#   py build.py artifact      -> dist/ (index.html, css, js por nível, fonts, img) para o artifact do claude.ai
+#   py build.py site DESTINO  -> site na pasta DESTINO (a raiz do repositório), sem copiar imagens:
+#                                as páginas usam manual/img, manual/fotos e manual/fontes diretamente
+#   py build.py single F      -> um só ficheiro HTML com imagens remotas do Commons e fontes do Google
+import os, re, sys, json, glob, shutil, hashlib
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CURSO = os.path.join(ROOT, "..", "curso", "js", "course.js")
+GOOGLE_FONTS = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">'
 
 def read(p):
     with open(p, encoding="utf-8") as f: return f.read()
 
+def write(p, s):
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    with open(p, "w", encoding="utf-8") as f: f.write(s)
+
 def safe_name(n, thumb=""):
+    """Nome antigo (longo) das imagens; só serve para migrar ficheiros já descarregados."""
     base, ext = os.path.splitext(n)
     s = re.sub(r"[^A-Za-z0-9._-]+", "_", base)[:80]
     t = thumb.lower().split("?")[0]
     return s + (".png" if t.endswith(".png") else ".webp" if t.endswith(".webp") else ".jpg")
+
+def local_name(n, thumb=""):
+    """Nome curto do ficheiro em manual/img (evita caminhos longos no Windows)."""
+    f = safe_name(n, thumb)
+    base, ext = os.path.splitext(f)
+    return re.sub(r"[^A-Za-z0-9]+", "-", base)[:36].strip("-") + "-" + hashlib.md5(f.encode()).hexdigest()[:6] + ext
+
+def lesson_key(lid):
+    return [int(x) for x in re.findall(r"\d+", lid)]
 
 def conteudo():
     out = {}
@@ -28,7 +45,7 @@ def conteudo():
             body = m.group(2)
         lid = meta.get("id") or os.path.splitext(os.path.basename(p))[0]
         out[lid] = {"titulo": meta.get("titulo", ""), "resumo": meta.get("resumo", ""), "leitura": meta.get("leitura", ""), "md": body.strip()}
-    return out
+    return dict(sorted(out.items(), key=lambda kv: lesson_key(kv[0])))
 
 def diagramas():
     out = {}
@@ -49,7 +66,20 @@ def diagramas():
         out[os.path.splitext(os.path.basename(p))[0]] = s.strip()
     return out
 
-def imagens(mode):
+def migrar_imagens():
+    """Renomeia para o nome curto as imagens descarregadas com o nome antigo."""
+    for p in glob.glob(os.path.join(ROOT, "imagens", "*.json")):
+        try: data = json.loads(read(p))
+        except Exception: continue
+        for name, v in data.items():
+            name = name.replace("File:", "").strip()
+            old = os.path.join(ROOT, "img", safe_name(name, v.get("thumb", "")))
+            new = os.path.join(ROOT, "img", local_name(name, v.get("thumb", "")))
+            if os.path.exists(old) and not os.path.exists(new):
+                os.rename(old, new)
+
+def imagens(mode, prefix="img/"):
+    """mode 'local': só imagens descarregadas, com src = prefix + nome curto; 'remote': miniatura do Commons."""
     out = {}
     for p in sorted(glob.glob(os.path.join(ROOT, "imagens", "*.json"))):
         try: data = json.loads(read(p))
@@ -57,18 +87,24 @@ def imagens(mode):
             print("manifesto inválido:", p, e); continue
         for name, v in data.items():
             name = name.replace("File:", "").strip()
-            if mode == "artifact":
-                f = safe_name(name, v.get("thumb", ""))
+            if mode == "local":
+                f = local_name(name, v.get("thumb", ""))
                 if not os.path.exists(os.path.join(ROOT, "img", f)): continue
-                import hashlib
-                short = re.sub(r"[^A-Za-z0-9]+", "-", os.path.splitext(f)[0])[:36].strip("-") + "-" + hashlib.md5(f.encode()).hexdigest()[:6] + os.path.splitext(f)[1]
-                src = "img/" + short
-                v = dict(v); v["_orig"] = os.path.join(ROOT, "img", f)
+                src = prefix + f
             else:
                 src = v.get("thumb") or ""
                 if not src: continue
-            out[name] = {"src": src, "autor": re.sub(r"<[^>]+>", "", str(v.get("autor", ""))).strip()[:160],
-                         "licenca": v.get("licenca", ""), "pagina": v.get("pagina", ""), "w": v.get("largura"), "h": v.get("altura"), "_orig": v.get("_orig")}
+            out[name] = {"src": src, "ficheiro": local_name(name, v.get("thumb", "")),
+                         "autor": re.sub(r"<[^>]+>", "", str(v.get("autor", ""))).strip()[:160],
+                         "licenca": v.get("licenca", ""), "pagina": v.get("pagina", ""), "w": v.get("largura"), "h": v.get("altura")}
+    return out
+
+def fotos(prefix):
+    """Fotografias próprias em manual/fotos (usadas com foto:nome.jpg)."""
+    out = {}
+    for p in sorted(glob.glob(os.path.join(ROOT, "fotos", "*"))):
+        if os.path.splitext(p)[1].lower() in (".jpg", ".jpeg", ".png", ".webp"):
+            out[os.path.basename(p)] = {"src": prefix + os.path.basename(p)}
     return out
 
 def material():
@@ -94,16 +130,36 @@ def material():
         if e: form[m.group(1)] = e.group(1)
     return out, form
 
-def js_data(mode):
+def js(obj):
+    return json.dumps(obj, ensure_ascii=False).replace("</", "<\\/")
+
+def clean_imgs(imgs):
+    return {k: {a: b for a, b in v.items() if a != "ficheiro"} for k, v in imgs.items()}
+
+def base_data(imgs, fts):
     mat, form = material()
-    parts = [
-        "var CONTEUDO=" + json.dumps(conteudo(), ensure_ascii=False) + ";",
-        "var DIAGRAMAS=" + json.dumps(diagramas(), ensure_ascii=False) + ";",
-        "var IMAGENS=" + json.dumps({k: {a: b for a, b in v.items() if a != "_orig"} for k, v in imagens(mode).items()}, ensure_ascii=False) + ";",
-        "var MATERIAL=" + json.dumps(mat, ensure_ascii=False) + ";",
-        "var FORMACAO=" + json.dumps(form, ensure_ascii=False) + ";",
-    ]
-    return "\n".join(parts).replace("</", "<\\/")
+    return "\n".join(["var IMAGENS=" + js(clean_imgs(imgs)) + ";", "var FOTOS=" + js(fts) + ";",
+                      "var MATERIAL=" + js(mat) + ";", "var FORMACAO=" + js(form) + ";"])
+
+def split_data(cont, diag):
+    """LICOES (para o índice) e um script por nível com o texto e os diagramas usados nesse nível."""
+    licoes = {k: {"titulo": v["titulo"], "resumo": v["resumo"]} for k, v in cont.items()}
+    niveis = {}
+    for lid, v in cont.items():
+        niveis.setdefault(lid.split(".")[0], {})[lid] = v
+    files = {}
+    for n, lessons in niveis.items():
+        used = set()
+        for v in lessons.values():
+            used.update(re.findall(r"\]\(svg:([^)\s]+)\)", v["md"]))
+        dg = {k: diag[k] for k in sorted(used) if k in diag}
+        files["n%s.js" % n] = "MANUAL_NIVEL(%s," % n + js({"conteudo": lessons, "diagramas": dg}) + ");"
+    return "var LICOES=" + js(licoes) + ";", files
+
+def fontes_css(prefix):
+    p = os.path.join(ROOT, "fontes", "fontes.css")
+    if not os.path.exists(p): return None
+    return read(p).replace("url(", "url(" + prefix)
 
 HEAD = """<!DOCTYPE html>
 <html lang="pt-PT">
@@ -111,8 +167,8 @@ HEAD = """<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manual de eletrónica automóvel</title>
-<meta name="claude:search" content="Manual em português de eletrónica e reparação automóvel, para ler por ordem e consultar: segurança, soldadura, instrumentos, reparação de componentes, embebidos e redes CAN, eletricidade automóvel, diagnóstico e, com mais profundidade, reparação de ECUs, ABS, quadrantes, BCM, mecatrónicas e outros módulos. Índice lateral, pesquisa, fotografias reais e diagramas, referência rápida e vídeos recomendados no fim de cada lição, material por nível.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<meta name="claude:search" content="Manual em português de eletrónica e reparação automóvel, para ler por ordem e consultar: segurança, soldadura, instrumentos, reparação de componentes, embebidos e redes CAN, eletricidade automóvel, diagnóstico e, com mais profundidade, reparação de ECUs, ABS, quadrantes, BCM, mecatrónicas e outros módulos, com casos de bancada, fichas para imprimir e tabelas de integrados e ferramentas. Índice lateral, pesquisa, fotografias reais e diagramas, referência rápida e vídeos recomendados no fim de cada lição, material por nível.">
+%FONTS%
 %CSS%
 </head>
 <body>
@@ -137,33 +193,63 @@ HEAD = """<!DOCTYPE html>
 </html>
 """
 
-def main():
-    mode = sys.argv[1] if len(sys.argv) > 1 else "artifact"
+def build_split(dest, img_prefix, foto_prefix, font_prefix, copy_assets):
     css = read(os.path.join(ROOT, "src", "manual.css"))
     est = read(os.path.join(ROOT, "estrutura.js"))
     app = read(os.path.join(ROOT, "src", "manual.js"))
+    cont, diag = conteudo(), diagramas()
+    imgs, fts = imagens("local", img_prefix), fotos(foto_prefix)
+    licoes, files = split_data(cont, diag)
+    for sub in ("css", "js"):
+        d = os.path.join(dest, sub)
+        if os.path.isdir(d): shutil.rmtree(d)
+    write(os.path.join(dest, "css", "manual.css"), css)
+    fcss = fontes_css(font_prefix)
+    if fcss: write(os.path.join(dest, "css", "fontes.css"), fcss)
+    write(os.path.join(dest, "js", "estrutura.js"), est)
+    write(os.path.join(dest, "js", "dados.js"), licoes + "\n" + base_data(imgs, fts))
+    for name, s in files.items(): write(os.path.join(dest, "js", name), s)
+    write(os.path.join(dest, "js", "manual.js"), app)
+    if copy_assets:
+        for sub in ("img", "fonts"):
+            d = os.path.join(dest, sub)
+            if os.path.isdir(d): shutil.rmtree(d)
+        for v in imgs.values():
+            dst = os.path.join(dest, v["src"]); os.makedirs(os.path.dirname(dst), exist_ok=True)
+            shutil.copy(os.path.join(ROOT, "img", v["ficheiro"]), dst)
+        for k, v in fts.items():
+            dst = os.path.join(dest, v["src"]); os.makedirs(os.path.dirname(dst), exist_ok=True)
+            shutil.copy(os.path.join(ROOT, "fotos", k), dst)
+        if fcss:
+            os.makedirs(os.path.join(dest, "fonts"), exist_ok=True)
+            for p in glob.glob(os.path.join(ROOT, "fontes", "*.woff2")): shutil.copy(p, os.path.join(dest, "fonts"))
+    fonts = '<link rel="stylesheet" href="css/fontes.css">' if fcss else GOOGLE_FONTS
+    html = HEAD.replace("%FONTS%", fonts).replace("%CSS%", '<link rel="stylesheet" href="css/manual.css">').replace("%JS%",
+        '<script src="js/estrutura.js"></script>\n<script src="js/dados.js"></script>\n<script src="js/manual.js"></script>')
+    write(os.path.join(dest, "index.html"), html)
+    return cont, imgs, diag, files
+
+def main():
+    mode = sys.argv[1] if len(sys.argv) > 1 else "artifact"
+    migrar_imagens()
     if mode == "artifact":
         dist = os.path.join(ROOT, "dist")
         if os.path.isdir(dist): shutil.rmtree(dist)
-        os.makedirs(os.path.join(dist, "css")); os.makedirs(os.path.join(dist, "js"))
-        open(os.path.join(dist, "css", "manual.css"), "w", encoding="utf-8").write(css)
-        open(os.path.join(dist, "js", "estrutura.js"), "w", encoding="utf-8").write(est)
-        open(os.path.join(dist, "js", "dados.js"), "w", encoding="utf-8").write(js_data("artifact"))
-        open(os.path.join(dist, "js", "manual.js"), "w", encoding="utf-8").write(app)
-        imgs = imagens("artifact")
-        if imgs:
-            os.makedirs(os.path.join(dist, "img"))
-            for v in imgs.values():
-                shutil.copy(v["_orig"], os.path.join(dist, v["src"]))
-        html = HEAD.replace("%CSS%", '<link rel="stylesheet" href="css/manual.css">').replace("%JS%",
-            '<script src="js/estrutura.js"></script>\n<script src="js/dados.js"></script>\n<script src="js/manual.js"></script>')
-        open(os.path.join(dist, "index.html"), "w", encoding="utf-8").write(html)
-        print("dist pronto:", len(conteudo()), "lições,", len(imgs), "imagens,", len(diagramas()), "diagramas")
+        cont, imgs, diag, files = build_split(dist, "img/", "img/fotos/", "../fonts/", True)
+        print("dist pronto:", len(cont), "lições,", len(imgs), "imagens,", len(diag), "diagramas,", len(files), "ficheiros de nível")
+    elif mode == "site":
+        dest = os.path.abspath(sys.argv[2])
+        cont, imgs, diag, files = build_split(dest, "manual/img/", "manual/fotos/", "../manual/fontes/", False)
+        print("site pronto em", dest, ":", len(cont), "lições,", len(imgs), "imagens,", len(diag), "diagramas")
     else:
         outp = sys.argv[2]
-        html = HEAD.replace("%CSS%", "<style>" + css + "</style>").replace("%JS%",
-            "<script>" + est.replace("</", "<\\/") + "</script>\n<script>" + js_data("single") + "</script>\n<script>" + app.replace("</", "<\\/") + "</script>")
-        open(outp, "w", encoding="utf-8").write(html)
+        css = read(os.path.join(ROOT, "src", "manual.css"))
+        est = read(os.path.join(ROOT, "estrutura.js"))
+        app = read(os.path.join(ROOT, "src", "manual.js"))
+        data = "var CONTEUDO=" + js(conteudo()) + ";\nvar DIAGRAMAS=" + js(diagramas()) + ";\n" + base_data(imagens("remote"), {})
+        html = HEAD.replace("%FONTS%", GOOGLE_FONTS).replace("%CSS%", "<style>" + css + "</style>").replace("%JS%",
+            "<script>" + est.replace("</", "<\\/") + "</script>\n<script>" + data + "</script>\n<script>" + app.replace("</", "<\\/") + "</script>")
+        write(os.path.abspath(outp), html)
         print("ficheiro único:", outp, round(len(html) / 1024), "KB")
 
 if __name__ == "__main__":

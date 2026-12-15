@@ -1,0 +1,31 @@
+<svg viewBox="0 0 760 250" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="b626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor"/>
+    </marker>
+  </defs>
+  <rect x="20" y="40" width="200" height="120" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="34" y="66" font-size="14" font-family="inherit" fill="currentColor">ECU de motor Denso</text>
+  <text x="34" y="88" font-size="13" font-family="inherit" fill="currentColor">microcontrolador,</text>
+  <text x="34" y="106" font-size="13" font-family="inherit" fill="currentColor">sensores, mapas</text>
+  <text x="34" y="124" font-size="13" font-family="inherit" fill="currentColor">sinais lógicos de</text>
+  <text x="34" y="142" font-size="13" font-family="inherit" fill="currentColor">comando</text>
+  <rect x="300" y="40" width="200" height="120" fill="var(--panel)" stroke="var(--acc)" stroke-width="2"/>
+  <text x="314" y="66" font-size="14" font-family="inherit" fill="var(--acc)">EDU (driver de injetores)</text>
+  <text x="314" y="88" font-size="13" font-family="inherit" fill="currentColor">conversor de alta</text>
+  <text x="314" y="106" font-size="13" font-family="inherit" fill="currentColor">tensão + comutadores</text>
+  <text x="314" y="124" font-size="13" font-family="inherit" fill="currentColor">caixa própria, perto</text>
+  <text x="314" y="142" font-size="13" font-family="inherit" fill="currentColor">do motor</text>
+  <line x1="220" y1="80" x2="296" y2="80" stroke="currentColor" stroke-width="2" marker-end="url(#b626)"/>
+  <text x="228" y="72" font-size="12" font-family="inherit" fill="currentColor">comando</text>
+  <line x1="296" y1="125" x2="224" y2="125" stroke="currentColor" stroke-width="2" marker-end="url(#b626)"/>
+  <text x="226" y="145" font-size="12" font-family="inherit" fill="currentColor">confirmação</text>
+  <rect x="580" y="40" width="160" height="120" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+  <text x="594" y="70" font-size="14" font-family="inherit" fill="currentColor">Injetores</text>
+  <text x="594" y="92" font-size="13" font-family="inherit" fill="currentColor">cablagem com</text>
+  <text x="594" y="110" font-size="13" font-family="inherit" fill="currentColor">alta tensão e</text>
+  <text x="594" y="128" font-size="13" font-family="inherit" fill="currentColor">correntes de pico</text>
+  <line x1="500" y1="100" x2="576" y2="100" stroke="currentColor" stroke-width="2" marker-end="url(#b626)"/>
+  <text x="20" y="200" font-size="13" font-family="inherit" fill="currentColor">Um injetor em curto destrói a EDU nova: mede os quatro injetores e a cablagem antes</text>
+  <text x="20" y="220" font-size="13" font-family="inherit" fill="currentColor">de montar outra. Sem a confirmação da EDU, a ECU regista uma avaria do circuito de injeção.</text>
+</svg>
