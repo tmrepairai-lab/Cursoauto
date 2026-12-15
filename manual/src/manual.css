@@ -223,3 +223,39 @@ table.mat tr.opt td{color:var(--muted)}
   .pager .nx{grid-column:1}
 }
 @media print{ .top,.side,.ltoc,.pager,.readbtn{display:none} .shell{display:block} .prose{max-width:none} }
+
+/* pesquisa: filtros, sinónimos, página de ECU */
+.filtros{margin:4px 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 8px}
+.chips .cl{font-family:var(--font-display);font-weight:600;font-size:.85rem;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin-right:4px;min-width:9.5em}
+.chip{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:3px 11px;font-size:.84rem;background:var(--surface);color:var(--ink);text-decoration:none}
+.chip span{color:var(--muted);font-size:.78rem;margin-left:2px}
+a.chip:hover{border-color:var(--acc)}
+.chip.on{background:var(--acc);border-color:var(--acc);color:var(--on-acc)}
+.chip.on span{color:var(--on-acc)}
+.ecucard{display:block;border:1px solid var(--acc);border-left-width:4px;border-radius:10px;padding:12px 16px;margin:0 0 14px;background:var(--acc-soft);text-decoration:none;color:var(--ink)}
+.ecucard strong{display:block;font-family:var(--font-display);font-size:1.3rem;margin:2px 0}
+.ecucard span:last-child{color:var(--muted);font-size:.92rem}
+.ecudl{margin:0 0 12px}
+.ecudl dl{display:grid;grid-template-columns:minmax(9em,auto) 1fr;gap:6px 16px;margin:0}
+.ecudl dt{font-weight:600;color:var(--muted);font-size:.9rem}
+.ecudl dd{margin:0}
+/* casos reais da base */
+.casosreais{margin-top:2.2em}
+.casoreal{border:1px solid var(--line);border-radius:10px;margin:0 0 10px;background:var(--surface)}
+.casoreal summary{cursor:pointer;padding:10px 14px;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;list-style:none}
+.casoreal summary::-webkit-details-marker{display:none}
+.casoreal summary::before{content:"▸";color:var(--muted)}
+.casoreal[open] summary::before{content:"▾"}
+.casoreal .ap{font-weight:600}
+.casoreal .si{color:var(--muted);flex:1 1 20em}
+.casoreal .pill.ok{color:var(--ok);border-color:var(--ok)}
+.casoreal .pill.nc{color:var(--warn);border-color:var(--warn)}
+.casoreal dl{display:grid;grid-template-columns:minmax(8em,auto) 1fr;gap:6px 14px;margin:0;padding:4px 14px 6px}
+.casoreal dt{font-weight:600;color:var(--muted);font-size:.9rem}
+.casoreal dd{margin:0}
+.casoreal .fonte{font-size:.85rem;color:var(--muted);padding:0 14px 10px;margin:0}
+@media (max-width:640px){ .ecudl dl,.casoreal dl{grid-template-columns:1fr} .chips .cl{min-width:0;width:100%} }
+@media print{ .casosreais{display:none} }
+.toc-ecus{display:block;margin:0 0 10px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;font-weight:600;font-size:.9rem;text-decoration:none;color:var(--acc)}
+.toc-ecus[aria-current="page"]{background:var(--acc-soft)}

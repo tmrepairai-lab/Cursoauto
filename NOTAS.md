@@ -1,6 +1,6 @@
 # Notas para continuar
 
-Estado a 15/12/2026. Lê isto antes de mexer no manual.
+Estado a 15/12/2026 (fim do dia). Lê isto antes de mexer no manual.
 
 ## O que é este repositório
 
@@ -17,7 +17,10 @@ Estado a 15/12/2026. Lê isto antes de mexer no manual.
   - `src/manual.js`, `src/manual.css`: o leitor.
   - `build.py`: `py build.py site ..` (gera a raiz do repositório), `py build.py artifact` (→ `manual/dist/`, com cópia das imagens, para o artifact), `py build.py single F.html` (um só ficheiro).
   - `baixar_imagens.py`, `baixar_fontes.py`: descarregam fotografias e fontes.
-  - `exportar_conhecimento.py`: exporta o manual em Markdown para o repositório `conhecimento-eletronica`.
+  - `exportar_conhecimento.py`: exporta o manual em Markdown para o repositório `conhecimento-eletronica` (lições, páginas por ECU e, no fim de cada lição do N6, a ligação para os casos da base).
+  - `casos_reais.py`: escolhe casos reais da base de casos do `conhecimento-eletronica` para as lições do N6 e para as páginas por ECU; grava `casos-reais.json` (não editar à mão). O mapa lição → temas e palavras-chave está no topo do script.
+  - `ecus.json`: as famílias de ECU que têm página de referência (nome, linhas da matriz do 6.10.2 e a expressão que as encontra no texto e nos casos).
+  - `verificar.py`: verificação antes de publicar (ver «Verificação automática»).
 - **`curso/`**: o curso antigo, com exercícios. O `build.py` lê `curso/js/course.js` para o material e as formações.
 
 ## Como atualizar depois de editar
@@ -25,7 +28,9 @@ Estado a 15/12/2026. Lê isto antes de mexer no manual.
 ```powershell
 cd manual
 py baixar_imagens.py                              # só se houver imagens novas nos manifestos
+py casos_reais.py ..\..\conhecimento-eletronica   # só se a base de casos mudou
 py build.py site ..                               # site na raiz deste repositório
+py verificar.py --site                            # o mesmo que o GitHub corre a cada push
 py build.py artifact                              # manual/dist/ para o artifact do claude.ai
 py exportar_conhecimento.py ..\..\conhecimento-eletronica   # cópia em Markdown
 ```
@@ -47,6 +52,13 @@ Depois commit aqui e no `conhecimento-eletronica`. O `manual/dist/` está no `.g
 
 Também: artifact do claude.ai atualizado (slug `3d397d1c-4de8-4e88-b423-2be8d5883bea`) e ficheiro único regenerado. Total: 134 lições, cerca de 377 mil palavras, 127 diagramas, 151 fotografias.
 
+## Resumo do que foi feito em 15/12/2026, segunda parte (pontos 2, 3, 5 e 6 das melhorias à ferramenta)
+
+- **Casos reais da base nas lições (ponto 2)**: 36 lições do N6 terminam com «Casos reais da base»: quantos casos dessa área há na base do `conhecimento-eletronica`, as causas mais frequentes e os 6 casos mais completos (sintoma, medições, causa, solução, como se confirmou, ligação para o vídeo ao minuto). A escolha é automática (`casos_reais.py`): prefere casos com causa confirmada no vídeo e com medições. Alguns são de carros americanos ou de sistemas vizinhos; o texto avisa. Entram também na pesquisa.
+- **Páginas por família de ECU (ponto 3)**: menu **ECUs** (e no topo do índice lateral): 15 famílias (EDC15, EDC16, EDC17, ME7, MED17/MEVD17, MG1/MD1, SID803, SID807, PCR2.1, SIMOS, MJD, IAW, DCM3.x, DCM6.2, Denso). Cada página junta a linha da matriz do 6.10.2, os integrados do 6.10.1, as lições que falam da família (com excerto) e os casos reais. Não trazem informação nova. Escrever o nome da família na pesquisa mostra a página no topo.
+- **Pesquisa (ponto 5)**: sinónimos (FAP/DPF/filtro de partículas, centralina/ECU, BSI/BCM/UCH, quadrante/cluster, velas de incandescência/pré-aquecimento, MAF/caudalímetro, e outros: lista `SIN` em `src/manual.js`), com a linha «Também procurei: …»; filtros por marca, fabricante da ECU e nível, com contagens; a caixa de pesquisa guarda o texto.
+- **Verificação automática (ponto 6)**: `.github/workflows/verificar.yml` corre `verificar.py --site` a cada push: lições da estrutura com ficheiro, diagramas, imagens e fotografias, caixas conhecidas, cada caso de bancada com resolução, referências «(ver X.Y.Z)» e ligações internas, famílias de ECU com linha na matriz, `casos-reais.json` coerente e o site da raiz gerado com as fontes atuais. O resumo da execução mostra os pontos «não confirmado» (69 em 36 lições; 28 no 6.10.1). No `conhecimento-eletronica`, `.github/workflows/manual-sincronizado.yml` confirma que a pasta `manual/` é igual ao que o Cursoauto exporta (a cada push dessa pasta e às segundas-feiras) e avisa quando a base de casos mudou e é preciso correr `casos_reais.py`.
+
 ## O que falta
 
 1. **2 fotografias recusadas pelo Wikimedia**: `Bad_cap_PS.png` e `Placa_Speeduino_v0.3.png`. Correr `py baixar_imagens.py` noutro dia e voltar a gerar; até lá são omitidas.
@@ -55,6 +67,9 @@ Também: artifact do claude.ai atualizado (slug `3d397d1c-4de8-4e88-b423-2be8d58
 4. **Imprimir ficha dentro do artifact**: testado no site local; não confirmado se o claude.ai permite `window.print()` dentro do artifact. Se não funcionar, imprimir a partir do site ou do ficheiro único.
 5. **Visibilidade**: o repositório está **público**. Se passar a privado no plano gratuito, o GitHub Pages deixa de funcionar. Decisão tua.
 6. **Lições sem vídeos** (intencional): 2.3.5, 6.6.4, 6.9.2.
+7. **Casos reais**: a escolha por palavras-chave tem ruído (sobretudo 6.4.4, que apanha avarias de faróis e cablagem e não de balastros). Afinar o mapa no topo de `casos_reais.py`. Os casos da tua bancada (`casos-bancada/casos.csv`) ainda não entram: só os dos vídeos.
+8. **Páginas por ECU sem casos**: EDC15, SID803, SID807, MJD e DCM3.x não têm casos na base; só têm a matriz, os integrados e as lições.
+9. **Fichas preenchíveis** (ponto 1 da lista de melhorias à ferramenta) e **funcionar offline no telemóvel** (ponto 4): por fazer.
 
 ## Retomar com o Claude
 

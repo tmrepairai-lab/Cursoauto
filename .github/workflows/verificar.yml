@@ -1,0 +1,20 @@
+# Verifica o manual a cada push: lições, imagens, diagramas, casos de bancada com resolução,
+# ligações internas, páginas por ECU e se o site da raiz foi gerado com as fontes atuais.
+# O resumo (com os pontos por confirmar) aparece na página da execução, em «Summary».
+name: Verificar o manual
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verificar fontes e site
+        run: python -X utf8 manual/verificar.py --site

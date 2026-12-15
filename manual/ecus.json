@@ -1,0 +1,20 @@
+{
+  "_leia": "Páginas de referência por família de ECU. 'linhas' são o início da primeira coluna das linhas da matriz do 6.10.2; 're' é a expressão (sem acentos, minúsculas) que encontra a família nas lições, na tabela do 6.10.1 e nos casos reais; 'exigir' (opcional) é uma expressão que o campo sistema do caso também tem de ter.",
+  "familias": [
+    {"id": "edc15", "nome": "Bosch EDC15", "fab": "Bosch", "tipo": "diesel", "linhas": ["EDC15"], "re": "edc ?15"},
+    {"id": "edc16", "nome": "Bosch EDC16", "fab": "Bosch", "tipo": "diesel", "linhas": ["EDC16"], "re": "edc ?16"},
+    {"id": "edc17", "nome": "Bosch EDC17 (C, CP, U)", "fab": "Bosch", "tipo": "diesel", "linhas": ["EDC17 C ", "EDC17 CP", "EDC17 U"], "re": "edc ?17"},
+    {"id": "me7", "nome": "Bosch ME7", "fab": "Bosch", "tipo": "gasolina", "linhas": ["ME7"], "re": "\\bme ?7(\\.[0-9.]+)?\\b"},
+    {"id": "med17", "nome": "Bosch MED17 e MEVD17", "fab": "Bosch", "tipo": "gasolina", "linhas": ["MED17", "MEVD17"], "re": "\\bme(d|vd) ?17"},
+    {"id": "mg1", "nome": "Bosch MG1 e MD1", "fab": "Bosch", "tipo": "diesel e gasolina", "linhas": ["MG1"], "re": "\\b(mg1|md1)[a-z0-9]*\\b"},
+    {"id": "sid803", "nome": "Siemens/Continental SID803 e SID803A", "fab": "Siemens/Continental", "tipo": "diesel", "linhas": ["SID803"], "re": "sid ?803"},
+    {"id": "sid807", "nome": "Siemens/Continental SID807", "fab": "Siemens/Continental", "tipo": "diesel", "linhas": ["SID807"], "re": "sid ?807"},
+    {"id": "pcr21", "nome": "Continental PCR2.1", "fab": "Siemens/Continental", "tipo": "diesel", "linhas": ["PCR2.1"], "re": "pcr ?2\\.?1"},
+    {"id": "simos", "nome": "Siemens/Continental SIMOS", "fab": "Siemens/Continental", "tipo": "gasolina", "linhas": ["SIMOS 8", "SIMOS 10", "SIMOS 12", "SIMOS 18"], "re": "simos"},
+    {"id": "mjd", "nome": "Magneti Marelli MJD", "fab": "Magneti Marelli", "tipo": "diesel", "linhas": ["MJD6", "MJD8"], "re": "\\bmjd ?[0-9]"},
+    {"id": "iaw", "nome": "Magneti Marelli IAW", "fab": "Magneti Marelli", "tipo": "gasolina", "linhas": ["IAW"], "re": "\\biaw\\b"},
+    {"id": "dcm3", "nome": "Delphi DCM3.x", "fab": "Delphi", "tipo": "diesel", "linhas": ["Delphi DCM3.4", "Delphi DCM3.5", "Delphi DCM3.7"], "re": "dcm ?3"},
+    {"id": "dcm6", "nome": "Delphi DCM6.2", "fab": "Delphi", "tipo": "diesel", "linhas": ["Delphi DCM6"], "re": "dcm ?6"},
+    {"id": "denso", "nome": "Denso", "fab": "Denso", "tipo": "diesel e gasolina", "linhas": ["Denso (gerações SH)", "Denso (gerações recentes)"], "re": "\\bdenso\\b", "exigir": "ecu|centralin|unidade de comando|calculador"}
+  ]
+}

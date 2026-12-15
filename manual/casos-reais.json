@@ -1,0 +1,4261 @@
+{
+ "_leia": "Gerado por casos_reais.py a partir de casos/todos.csv do repositório conhecimento-eletronica. Não editar à mão.",
+ "gerado": "2026-12-15",
+ "base": 4124,
+ "licoes": {
+  "6.1.1": {
+   "total": 37,
+   "causas": [
+    [
+     "pista / solda / mecânica da placa",
+     7
+    ],
+    [
+     "conector / cabo / chicote",
+     6
+    ],
+    [
+     "condensador",
+     5
+    ],
+    [
+     "módulo / centralina",
+     5
+    ],
+    [
+     "programação / software / codificação",
+     4
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Chevrolet Express G1500 1996 · 5.7",
+     "sistema": "PCM: circuitos de entrada (pull-up de 5 V do MAF e outros)",
+     "sintoma": "Muitos códigos: MAF (P0102), EGR, falhas de ignição, sondas, solenoide da caixa",
+     "medicoes": "MAF 0 g/s · sinal do MAF ~1,3 V sem frequência · com o MAF desligado o fio fica em 1,4 V em vez de 5 V · massa 0,02 V (transcrição automática, confirmar)",
+     "causa": "Parafusos de aço da caixa partidos, entrou humidade · placa corroída",
+     "solucao": "Trocar o PCM e reparar terminais da ficha",
+     "confirmado": "Abertura mostrou a corrosão · reparação final não mostrada",
+     "ok": true,
+     "canal": "ScannerDanner",
+     "video": "dCyPkbli6zs",
+     "t": 523
+    },
+    {
+     "aparelho": "Saab 9000 CSE Turbo 1993 · 2.3",
+     "sistema": "Centralina inundada: curto interno à massa na alimentação +30",
+     "sintoma": "Não pega · depois de limpa não acende a luz nem liga o relé",
+     "medicoes": "Pinos 1 e 48 sem tensão · fusível 23 de 5 A fundido · lâmpada de 5 A no lugar do fusível: curto, que some ao desligar a centralina (transcrição automática, confirmar)",
+     "causa": "Água na caixa (>1 chávena) e curto interno",
+     "solucao": "Centralina de substituição com o mesmo número",
+     "confirmado": "Arranca de imediato",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "uyteVQY2uZQ",
+     "t": 772
+    },
+    {
+     "aparelho": "Ford F-150 Lightning 1999",
+     "sistema": "PCM (motor e caixa)",
+     "sintoma": "Código P1747 solenoide EPC · caixa sem mudanças",
+     "medicoes": "Tensão EPC 0 V · luz do autodiagnóstico não pisca",
+     "causa": "Saída EPC da centralina com defeito · caixa já trocada sem efeito",
+     "solucao": "Reparação da centralina (passos não mostrados)",
+     "confirmado": "Tensão EPC 5 826 V e autodiagnóstico a piscar com código P1746 em vez de P1747",
+     "ok": true,
+     "canal": "Maic Salazar Diagnostics",
+     "video": "Kv6-kQhJoMw",
+     "t": 518
+    },
+    {
+     "aparelho": "Dongfeng/DFSK C37 minivan 2013-2014",
+     "sistema": "ECU Delphi MT22 · driver de injetor (2 injetores por componente)",
+     "sintoma": "Arranca mas um injetor deita combustível constantemente",
+     "medicoes": "Driver de um injetor sem curto a frio · outro com negativo constante na saída (ponta lógica) · 12 V nos pinos 61 a 68 e massa nos pinos 2 e 3",
+     "causa": "Driver de injetor partido e colado",
+     "solucao": "Substituir o driver (por pedir)",
+     "confirmado": "Não confirmado: o vídeo acaba antes da troca",
+     "ok": false,
+     "canal": "MALLMATRONIC AUTOMOTRIZ",
+     "video": "MMvs_DDm8LU",
+     "t": 558
+    },
+    {
+     "aparelho": "Range Rover Evoque",
+     "sistema": "Centralina de motor · condensador de 470 µF 35 V dobrado pela tampa",
+     "sintoma": "Centralina danificada num acidente · curto à massa",
+     "medicoes": "0 ohm entre os terminais do condensador e a massa · sem curto depois de o dessoldar",
+     "causa": "Condensador dobrado pela tampa da caixa no acidente, em curto",
+     "solucao": "Condensador trocado por outro igual (470 µF 35 V) de uma placa dadora, dessoldado com solda de baixo ponto de fusão",
+     "confirmado": "Sem curto à massa depois da montagem (não testada no carro)",
+     "ok": false,
+     "canal": "Autodiag OBD",
+     "video": "xQAAyID4VY0",
+     "t": 1
+    },
+    {
+     "aparelho": "Ford E350 2006 · 6.0 turbodiesel",
+     "sistema": "PCM (motor + caixa + carroçaria numa caixa): comunicação interna ECM↔TCM",
+     "sintoma": "Sem potência, caixa presa numa mudança · U0100 e U0101 · comunica só ~5 s após a chave",
+     "medicoes": "Rede 60 Ω · CAN normal · pinos sem corrosão (transcrição automática, confirmar)",
+     "causa": "Avaria interna do PCM (as duas partes não falam)",
+     "solucao": "PCM usado já programado com o VIN (~300 USD)",
+     "confirmado": "Comunicação estável, a caixa muda, o conta-rotações volta (parte 2: https://youtu.be/b5S9SPjdNxs?t=1085)",
+     "ok": true,
+     "canal": "ScannerDanner",
+     "video": "NzA4mJL69DU",
+     "t": 2334
+    }
+   ]
+  },
+  "6.1.2": {
+   "total": 102,
+   "causas": [
+    [
+     "programação / software / codificação",
+     26
+    ],
+    [
+     "módulo / centralina",
+     18
+    ],
+    [
+     "sensor / atuador / bobina",
+     12
+    ],
+    [
+     "pista / solda / mecânica da placa",
+     11
+    ],
+    [
+     "conector / cabo / chicote",
+     10
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Volkswagen Polo Bosch ME17.5.24",
+     "sistema": "Micro-pista de massa na placa",
+     "sintoma": "Centralina morta, o carro não faz nada",
+     "medicoes": "Sem curto + e massa · 30+15 a 12 V: ~30 mA (muito baixo) · depois do reparo 420 mA, relés e LED de 5 V, comunica, P0606 (transcrição automática, confirmar)",
+     "causa": "Micro-pista de massa interrompida (o autor supõe sobrecarga)",
+     "solucao": "Ponte com micro-fio soldado",
+     "confirmado": "Em bancada (consumo, relés, comunicação, resposta à rotação) · não confirmado no carro",
+     "ok": true,
+     "canal": "Rogério Leite",
+     "video": "hGhSQ7gmEpo",
+     "t": 570
+    },
+    {
+     "aparelho": "Dodge Ram 2500 1995 · V10 8.0",
+     "sistema": "PCM: regulador interno de 8 V (came, cambota, módulo de ignição, VSS)",
+     "sintoma": "Não pega a frio, sem comunicação, relés ASD e bomba a vibrar",
+     "medicoes": "Referência de 8 V a 5,4-6 V e ruidosa · com tudo desligado não volta · 12 V aplicados ao fio: pega e comunica · fio sem curto (infinito sem o PCM) (transcrição automática, confirmar)",
+     "causa": "Regulador de 8 V do PCM avariado (piorou até ~0,2 V)",
+     "solucao": "Provisória: resistência de 10 Ω da ignição ao pino 7 · final: PCM usado com o mesmo número",
+     "confirmado": "Com o PCM usado 8,9 V e pega (parte 3: https://youtu.be/HNmOldKeN50?t=1327)",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "ya4PsSWBaqc",
+     "t": 448
+    },
+    {
+     "aparelho": "Buick Riviera 1995 · 3.8 V6 sobrealimentado",
+     "sistema": "PCM: driver do injetor 4",
+     "sintoma": "Falha num cilindro · sem códigos",
+     "medicoes": "Pulso do injetor 4 só 1 em ~6 ciclos · 0,2 A contra 1 A no injetor 2 · fio sem curto · entradas do ICM boas (transcrição automática, confirmar)",
+     "causa": "Driver do injetor 4 no PCM",
+     "solucao": "PCM de substituição",
+     "confirmado": "Dono da oficina diz que trabalha 'suave'",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "GhlR8U5fzyQ",
+     "t": 1169
+    },
+    {
+     "aparelho": "Lexus GS400 1999 · 1UZ-FE V8",
+     "sistema": "ECM: driver em ponte H do motor da borboleta",
+     "sintoma": "Modo de emergência ao largar o acelerador · P1125",
+     "medicoes": "Duty de fecho salta a 100 % sem corrente · nos fios M+/M- os dois pulsam juntos e a corrente vai a zero (transcrição automática, confirmar)",
+     "causa": "Driver de fecho da ECM original · a remanufaturada falha no sentido de abertura",
+     "solucao": "ECM usada do eBay (imobilizador por serralheiro, passos não registados)",
+     "confirmado": "Email do dono: borboleta a funcionar e luz apagada",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "oysFoJEWATI",
+     "t": 1818
+    },
+    {
+     "aparelho": "Toyota Corolla 1.8 · geração não dita",
+     "sistema": "ECM: driver low-side da válvula de purga EVAP",
+     "sintoma": "Luz do motor EVAP durante 2 anos, muitas peças trocadas",
+     "medicoes": "Comando preso a 6,2 V sem pulsar · 0 V com a válvula desligada · válvula 0,5 A em bancada (transcrição automática, confirmar)",
+     "causa": "Driver da purga na ECM original (preso a meio)",
+     "solucao": "ECM remanufaturada + válvula de purga Toyota original",
+     "confirmado": "Monitor EVAP pronto, zero códigos",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "EBPDc2tMtoY",
+     "t": 774
+    },
+    {
+     "aparelho": "Chrysler PT Cruiser 2003 · turbo · 135 000 mi",
+     "sistema": "PCM: drivers low-side dos aquecedores das sondas B1S1 e B1S2",
+     "sintoma": "Sem potência, sem turbo, consumo alto · P0031 e P0037 (malha aberta)",
+     "medicoes": "Aquecedores 6,7 e 5,9 Ω · 0 V nos dois comandos com motor a trabalhar (transcrição automática, confirmar)",
+     "causa": "Drivers dos aquecedores mortos · sondas e cablagem bons",
+     "solucao": "Alimentação externa provisória dos aquecedores (contorno, não reparação · o correto é a PCM)",
+     "confirmado": "Malha fechada · na parte 2 os códigos voltaram e o contorno foi refeito (https://youtu.be/KF3-Jrx6wfM?t=565)",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "oKXu0k1hOjo",
+     "t": 617
+    }
+   ]
+  },
+  "6.1.3": {
+   "total": 142,
+   "causas": [
+    [
+     "pista / solda / mecânica da placa",
+     36
+    ],
+    [
+     "condensador",
+     35
+    ],
+    [
+     "conector / cabo / chicote",
+     33
+    ],
+    [
+     "sensor / atuador / bobina",
+     10
+    ],
+    [
+     "programação / software / codificação",
+     9
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Mercedes-Benz C230 · 2005",
+     "sistema": "Chave com comando (hardware da chave)",
+     "sintoma": "Chave não bloqueia, não desbloqueia e não abre a mala",
+     "medicoes": "Corrosão e condensador em falta na placa · bobina e emissores IR bons · depois da reparação 314,9 MHz e IR em todos os botões",
+     "causa": "Corrosão por líquido e condensador danificado na placa da chave",
+     "solucao": "Limpeza com isopropílico acima de 90 % e condensador de uma chave dadora (mais dois componentes trocados)",
+     "confirmado": "Testador de chaves: frequência 314,9 e infravermelho em todos os botões",
+     "ok": true,
+     "canal": "NorthridgeFix",
+     "video": "sH8R8WSdz6M",
+     "t": 33
+    },
+    {
+     "aparelho": "Nissan Rogue · 2010",
+     "sistema": "Comando de entrada sem fio (contactos de mola da pilha)",
+     "sintoma": "Comandos não funcionam com pilha boa (2,96 V) · LED só pisca com a placa encostada à pilha",
+     "medicoes": "Pilha 2,96 V · LED pisca com a placa solta",
+     "causa": "Contactos de mola da pilha oxidados e sem força · solda só dá funcionamento intermitente",
+     "solucao": "Placa de entrada sem fio nova registada com ferramenta de diagnóstico · transponder do imobilizador mantido na chave original",
+     "confirmado": "Comandos abrem e fecham e o carro arranca com a chave original",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "hN-tO0hi9qI",
+     "t": 106
+    },
+    {
+     "aparelho": "Honda Accord · 1999 · V6 · 280 000 mi (450 000 km)",
+     "sistema": "Relé principal PGM-FI",
+     "sintoma": "Arranca sem pegar · luz verde do imobilizador não acende",
+     "medicoes": "Bobina com tensão · injetores sem tensão · fusível 1 e fio de comando do relé com tensão · massa de comando boa",
+     "causa": "Soldaduras rachadas na placa do relé PGM-FI",
+     "solucao": "Reflow das soldaduras do relé com ferro a 400 °C",
+     "confirmado": "Luz verde acende · injetores e bobina com tensão · motor arranca",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "2Ztr8Abxrfc",
+     "t": 252
+    },
+    {
+     "aparelho": "Fiat Siena",
+     "sistema": "BCM (MC9S12DG256) · circuito da antena da chave (pinos 4 e 5)",
+     "sintoma": "Luz do cadeado/code acesa e código da chave, o carro não pega à primeira, sobretudo depois de parado muito tempo",
+     "medicoes": "Eletrolítico 220 µF/35 V mede 217-218 µF · dois de 100 µF/16 V medem 90-92 µF (cerca de 10 % abaixo)",
+     "causa": "Condensadores eletrolíticos SMD da BCM com capacidade baixa",
+     "solucao": "Condensadores trocados (470 µF no lugar de 220 µF e 100 µF de 35 V no lugar dos de 16 V)",
+     "confirmado": "BCM fria depois de muito tempo parada reconheceu as duas chaves e o cadeado apagou",
+     "ok": true,
+     "canal": "Thiago Leal - DiagMódulos",
+     "video": "sknt_tk_ZfQ",
+     "t": 310
+    },
+    {
+     "aparelho": "Ford Expedition ou Excursion (modelo antigo)",
+     "sistema": "Consola superior (display) · resistências de 68 Ω e 62 Ω",
+     "sintoma": "Sem alimentação",
+     "medicoes": "Consumo subiu de 17 para 24 com a alimentação ligada (unidade não dita) · resistências de 68 Ω e 62 Ω soltas",
+     "causa": "Resistências sobreaquecidas e dessoldadas ou com juntas fracas",
+     "solucao": "Refeita a solda de todas · as piores trocadas por 68 Ω novas · reflow do regulador",
+     "confirmado": "Módulo a funcionar na bancada (um modo com display apagado, possivelmente normal)",
+     "ok": true,
+     "canal": "Keyworks ECU Repair",
+     "video": "rKW9JqxkG64",
+     "t": 5
+    },
+    {
+     "aparelho": "Lexus ES 300 1996 · 323 000 mi",
+     "sistema": "ECM: condensador eletrolítico rebentado a corroer pistas",
+     "sintoma": "Pega e cala, perde a comunicação após segundos · sem códigos",
+     "medicoes": "Alimentações e massas boas · linha SDL sem sinal · 5 V a 4,9 V (transcrição automática, confirmar)",
+     "causa": "Condensador rebentado e eletrólito a comer pistas",
+     "solucao": "Não reparável se as pistas estiverem comidas (centralina de troca)",
+     "confirmado": "Só inspeção visual",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "s2ICiisdHQY",
+     "t": 842
+    }
+   ]
+  },
+  "6.1.4": {
+   "total": 36,
+   "causas": [
+    [
+     "conector / cabo / chicote",
+     12
+    ],
+    [
+     "módulo / centralina",
+     11
+    ],
+    [
+     "sensor / atuador / bobina",
+     5
+    ],
+    [
+     "condensador",
+     1
+    ],
+    [
+     "líquido / corrosão / sujidade",
+     1
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Volkswagen Jetta · Siemens Simos 12.2",
+     "sistema": "Comando dos injetores (simulação em bancada)",
+     "sintoma": "Pega com falhas e corta ao subir a rotação",
+     "medicoes": "Osciloscópio: picos de acionamento sem tempo de injeção com carga genérica · com carga real chega a ~5000 rpm e picos de 65 V (transcrição automática, confirmar)",
+     "causa": "Carga de injetor genérica no simulador (centralina boa)",
+     "solucao": "Selecionar a carga real do injetor do sistema",
+     "confirmado": "Simulação sem falhas",
+     "ok": true,
+     "canal": "Chiptronic",
+     "video": "yZR-hTuKgeQ",
+     "t": 130
+    },
+    {
+     "aparelho": "Moto Honda · PGM-FI",
+     "sistema": "Atuador de ralenti (simulação em bancada)",
+     "sintoma": "Luz de avaria a piscar código 29 durante a simulação",
+     "medicoes": "Resistência de 100 Ω entre pinos 20-21 e outra entre 31-32 (transcrição automática, confirmar)",
+     "causa": "Atuador de ralenti ausente na bancada",
+     "solucao": "Resistências no lugar do atuador · roda 12-3 no gerador · pino 29 (embraiagem) à massa",
+     "confirmado": "Injeção e ignição visíveis no osciloscópio",
+     "ok": true,
+     "canal": "Rogério Leite",
+     "video": "_tWr6GA27Cc",
+     "t": 650
+    },
+    {
+     "aparelho": "Ford Cargo (motor Cummins) · Bosch EDC7C1",
+     "sistema": "Injetores de alta tensão (bancada)",
+     "sintoma": "Teste de pulsar a centralina só com fonte, bobinas de injetor e gerador de rotação/fase",
+     "medicoes": "Fonte a 26 V com limite de 600 mA · clique de carga do amplificador ao alimentar · gerador até 3000 rpm (transcrição automática, confirmar)",
+     "causa": "Não é avaria (procedimento)",
+     "solucao": "Pulsar com rotação e fase reais e medir cada injetor no osciloscópio",
+     "confirmado": "Disparos e retornos de alta tensão nos seis injetores",
+     "ok": true,
+     "canal": "Chiptronic",
+     "video": "zOnVuUujHOc",
+     "t": 958
+    },
+    {
+     "aparelho": "MOPAR (motor de bancada) · ignição com balastro",
+     "sistema": "Módulo de ignição de 4 pinos e bobina",
+     "sintoma": "Montagem para fazer disparar a bobina fora do carro",
+     "medicoes": "Balastro 1,9 Ω · positivo da bobina 4,3 V e negativo 1,2 V com chave · sem massa no módulo o negativo sobe à tensão da bateria (transcrição automática, confirmar)",
+     "causa": "Não é avaria (montagem de bancada)",
+     "solucao": "Quatro fios · disparo pondo massa no pino de comando com lâmpada de teste",
+     "confirmado": "Bobina disparou na bancada",
+     "ok": true,
+     "canal": "ScannerDanner",
+     "video": "1hWiqXFb-XM",
+     "t": 402
+    },
+    {
+     "aparelho": "Mercury Marine 8.1 L 2004 (legenda)",
+     "sistema": "ECM em bancada",
+     "sintoma": "Centralina morta antes da reparação",
+     "medicoes": "12.3 V · injeção OK · duty cycle cerca de 40 % · injeção varia com a temperatura simulada",
+     "causa": "Condensadores e EEPROM (ver ecu-reparacao)",
+     "solucao": "Teste completo no simulador",
+     "confirmado": "Teste completo no simulador com injeção e leituras normais",
+     "ok": true,
+     "canal": "Maic Salazar Diagnostics",
+     "video": "4W8BI2DiA3E",
+     "t": 3283
+    },
+    {
+     "aparelho": "Mercedes-Benz C220 CDI 2004",
+     "sistema": "ECM CDI N3/9 (Bosch)",
+     "sintoma": "sem comunicação com o scanner",
+     "medicoes": "consumo cerca de 500 mA com VCI · CAN ativo no osciloscópio",
+     "causa": "não determinada (centralina já limpa e seca depois de ter tido água)",
+     "solucao": "nenhuma (apenas teste de bancada)",
+     "confirmado": "leitura da informação da centralina e dos códigos · CAN ativo no osciloscópio",
+     "ok": true,
+     "canal": "Maic Salazar Diagnostics",
+     "video": "H4lkfvzoBrc",
+     "t": 0
+    }
+   ]
+  },
+  "6.1.5": {
+   "total": 14,
+   "causas": [
+    [
+     "pista / solda / mecânica da placa",
+     7
+    ],
+    [
+     "conector / cabo / chicote",
+     2
+    ],
+    [
+     "programação / software / codificação",
+     1
+    ],
+    [
+     "módulo / centralina",
+     1
+    ],
+    [
+     "líquido / corrosão / sujidade",
+     1
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Mercedes-Benz (modelo não dito, comando com botão de pânico triangular) · (ano não dito)",
+     "sistema": "Comando (hardware: chip de firmware BGA)",
+     "sintoma": "Comando não funciona · avaria conhecida deste tipo",
+     "medicoes": "Chip retirado: 3 pads em falta junto ao pino 1 · refluxo na placa não resolveu",
+     "causa": "Pads arrancados no chip BGA de firmware do comando",
+     "solucao": "Pads refeitos com tiras de pads, reballing e chip soldado numa placa dadora boa",
+     "confirmado": "LED acende e testador de RF recebe sinal em abrir, mala e pânico",
+     "ok": true,
+     "canal": "NorthridgeFix",
+     "video": "Tc2JDqPkQKM",
+     "t": 35
+    },
+    {
+     "aparelho": "Mercedes-Benz C230 · 1998",
+     "sistema": "Comando à distância (placa com chip BGA)",
+     "sintoma": "Comando intermitente (às vezes liga e tranca, às vezes não) · sem frequência rádio no testador",
+     "medicoes": "Testador mostra infravermelho mas sem frequência (esperado ~314,9) · pads do chip em modo díodo ~1,7 V",
+     "causa": "Pads arrancadas do chip BGA do comando (falha conhecida neste modelo)",
+     "solucao": "Pads restauradas, reballing do chip e soldado numa placa dadora (dados de chave não registados)",
+     "confirmado": "Comando emite 314,9 MHz e infravermelho",
+     "ok": true,
+     "canal": "NorthridgeFix",
+     "video": "6Uh9NP8FzlU",
+     "t": 2320
+    },
+    {
+     "aparelho": "RAM 2500 2014 6.7 diesel",
+     "sistema": "PCM do motor",
+     "sintoma": "Camião a pegar com muitos códigos e sem carga (rail alto, ventoinha, aquecedor, válvula de desvio)",
+     "medicoes": "Diagnóstico de Pine Hollow: centralina não controla a pressão do rail · sem curtos externos · relé do aquecedor e ventoinha testados",
+     "causa": "Corrosão e humidade dentro da centralina sob componentes BGA",
+     "solucao": "Centralina não reparável economicamente · o cliente já tinha comprado outra",
+     "confirmado": "Microscópio mostra pontos pretos de corrosão por toda a placa",
+     "ok": true,
+     "canal": "Maic Salazar Diagnostics",
+     "video": "QLaeZtLKMzE",
+     "t": 122
+    },
+    {
+     "aparelho": "Ford F-150 Lightning 2004",
+     "sistema": "Centralina do motor (PCM)",
+     "sintoma": "Roda muito e não pega · sem comunicação e sem rotações no quadro",
+     "medicoes": "Simulador: sinal chega ao microprocessador com boa amplitude mas o motor não dispara · quilometragem visível no quadro",
+     "causa": "Duas pernas da memória flash dessoldadas · microprocessador de substituição não comunicou",
+     "solucao": "Ressoldar as pernas da memória flash",
+     "confirmado": "Centralina funciona a 400 rpm no simulador · scanner lê o VIN e a calibração mais recente · teste de duas horas",
+     "ok": true,
+     "canal": "Maic Salazar Diagnostics",
+     "video": "QUGGrwFq25I",
+     "t": 418
+    },
+    {
+     "aparelho": "Dodge Ram Cummins (CM551)",
+     "sistema": "ECM CM551 · microprocessador principal e secundário",
+     "sintoma": "Sem comunicação e sem luz de wait to start depois de reparação de outra empresa",
+     "medicoes": "Luz de espera para arrancar apagada ao ligar a ignição",
+     "causa": "Duas pontes de solda deixadas junto dos processadores por retrabalho desnecessário",
+     "solucao": "Pontes retiradas · reconstrução com troca de condensadores prevista",
+     "confirmado": "Luz de espera para arrancar voltou a acender na bancada",
+     "ok": true,
+     "canal": "Keyworks ECU Repair",
+     "video": "e08qEXvsTt4",
+     "t": 3
+    },
+    {
+     "aparelho": "Kia Sedona 2012 3.5 V6",
+     "sistema": "ECM · drivers de bobina e pré-driver",
+     "sintoma": "sem ativação das bobinas dos cilindros 4 e 6",
+     "medicoes": "cilindro 6 ~50-59 µs · cilindro 5 2,16 ms · cilindro 4 2,16 ms (após troca do driver · antes 1,5 ms)",
+     "causa": "driver IGBT da bobina 6 danificado após bobinas não originais · pré-driver BGA também em falha",
+     "solucao": "IGBT trocado sem resultado · pré-driver a encomendar (mínimo 100 unidades) ou centralina usada",
+     "confirmado": "Não confirmado (pré-driver ainda não substituído)",
+     "ok": false,
+     "canal": "Maic Salazar Diagnostics",
+     "video": "ndMct26-ADM",
+     "t": 1765
+    }
+   ]
+  },
+  "6.2.1": {
+   "total": 105,
+   "causas": [
+    [
+     "módulo / centralina",
+     27
+    ],
+    [
+     "conector / cabo / chicote",
+     14
+    ],
+    [
+     "condensador",
+     12
+    ],
+    [
+     "pista / solda / mecânica da placa",
+     10
+    ],
+    [
+     "sensor / atuador / bobina",
+     9
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Dodge Ram 2500 1995 · V10 8.0",
+     "sistema": "PCM: regulador interno de 8 V (came, cambota, módulo de ignição, VSS)",
+     "sintoma": "Não pega a frio, sem comunicação, relés ASD e bomba a vibrar",
+     "medicoes": "Referência de 8 V a 5,4-6 V e ruidosa · com tudo desligado não volta · 12 V aplicados ao fio: pega e comunica · fio sem curto (infinito sem o PCM) (transcrição automática, confirmar)",
+     "causa": "Regulador de 8 V do PCM avariado (piorou até ~0,2 V)",
+     "solucao": "Provisória: resistência de 10 Ω da ignição ao pino 7 · final: PCM usado com o mesmo número",
+     "confirmado": "Com o PCM usado 8,9 V e pega (parte 3: https://youtu.be/HNmOldKeN50?t=1327)",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "ya4PsSWBaqc",
+     "t": 448
+    },
+    {
+     "aparelho": "Mini Cooper 2012 · N16 · 113 000 mi",
+     "sistema": "DME: saída de alimentação das bobinas (terminal 15)",
+     "sintoma": "Não pega · água no piso junto à caixa de fusíveis",
+     "medicoes": "Fio verde das bobinas 0 V com chave e a arrancar · alimentado por lâmpada de 5 A o motor pega · cablagem íntegra (transcrição automática, confirmar)",
+     "causa": "A DME não alimenta as bobinas (saída interna)",
+     "solucao": "Proposta: alimentar as bobinas a partir do relé que alimenta a DME (contorno, não reparação)",
+     "confirmado": "Só o arranque com a lâmpada",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "eQfz-xGwG2E",
+     "t": 1069
+    },
+    {
+     "aparelho": "Nissan Xterra 2008",
+     "sistema": "ECM motor",
+     "sintoma": "sem comunicação · não pega (parte 1 fora deste vídeo)",
+     "medicoes": "CAN saudável ao osciloscópio · 5 V 12 V 3,3 V presentes · dados em direto a reagir ao simular temperatura",
+     "causa": "substituído regulador de tensão · um díodo · mais um componente (transcrição automática ambígua, confirmar)",
+     "solucao": "Não indicada (componentes da alimentação substituídos)",
+     "confirmado": "Scanner a comunicar e a ler dados em direto",
+     "ok": true,
+     "canal": "Maic Salazar Diagnostics",
+     "video": "-ShEKpp32zw",
+     "t": 45
+    },
+    {
+     "aparelho": "Aston Martin Rapide V12 2012",
+     "sistema": "Módulo da porta do condutor (CAN carroçaria 125 kbaud)",
+     "sintoma": "Sem comunicação CAN",
+     "medicoes": "Mensagens CAN decodificadas · CRC e stuffing válidos · ACK 1 sozinho e 0 com nó de teste",
+     "causa": "Condensadores com fuga que danificaram o regulador de tensão",
+     "solucao": "Condensadores e regulador substituídos",
+     "confirmado": "Mensagem CAN decodificada no osciloscópio e ACK a 0 com nó de teste",
+     "ok": true,
+     "canal": "Maic Salazar Diagnostics",
+     "video": "2Y6DGqK9OSU",
+     "t": 83
+    },
+    {
+     "aparelho": "RAM 2500 5.9 diesel 2006",
+     "sistema": "ECM (CMA49B transcrição automática, confirmar)",
+     "sintoma": "cablagem roída por rato · queima fusível ao arrancar · sem arranque e sem comunicação",
+     "medicoes": "1,5 A no limite da fonte com ignição · curto 0,15 Ω (transcrição automática, confirmar)",
+     "causa": "drivers de injetor em curto · regulador substituído (legenda ambígua)",
+     "solucao": "substituição dos componentes em curto · depois de comunicar vai trocar todos os drivers de injetor e condensadores",
+     "confirmado": "consumo 0,6 A · 5 V de referência · VIN lido igual ao papel · fluxo de dados normal",
+     "ok": true,
+     "canal": "Maic Salazar Diagnostics",
+     "video": "5stUwQ6IeK0",
+     "t": 76
+    },
+    {
+     "aparelho": "Nissan Xterra 2008 4.0",
+     "sistema": "ECM",
+     "sintoma": "Sem comunicação · referência de 5 V a 2,6 V · ventoinhas sempre ligadas",
+     "medicoes": "5 V ref 2,6 V · consumo 150 mA · 430 mA com 5 V injetados · 260 mA sem",
+     "causa": "Regulador interno de 5 V da centralina",
+     "solucao": "Reparação do regulador não mostrada no vídeo",
+     "confirmado": "Comunicação restabelecida com 5 V externo no lado do indutor",
+     "ok": true,
+     "canal": "Maic Salazar Diagnostics",
+     "video": "9q5ti9xHgXc",
+     "t": 591
+    }
+   ]
+  },
+  "6.2.2": {
+   "total": 73,
+   "causas": [
+    [
+     "programação / software / codificação",
+     26
+    ],
+    [
+     "sensor / atuador / bobina",
+     12
+    ],
+    [
+     "MOSFET / transístor",
+     11
+    ],
+    [
+     "conector / cabo / chicote",
+     5
+    ],
+    [
+     "módulo / centralina",
+     5
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Buick Riviera 1995 · 3.8 V6 sobrealimentado",
+     "sistema": "PCM: driver do injetor 4",
+     "sintoma": "Falha num cilindro · sem códigos",
+     "medicoes": "Pulso do injetor 4 só 1 em ~6 ciclos · 0,2 A contra 1 A no injetor 2 · fio sem curto · entradas do ICM boas (transcrição automática, confirmar)",
+     "causa": "Driver do injetor 4 no PCM",
+     "solucao": "PCM de substituição",
+     "confirmado": "Dono da oficina diz que trabalha 'suave'",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "GhlR8U5fzyQ",
+     "t": 1169
+    },
+    {
+     "aparelho": "Lexus GS400 1999 · 1UZ-FE V8",
+     "sistema": "ECM: driver em ponte H do motor da borboleta",
+     "sintoma": "Modo de emergência ao largar o acelerador · P1125",
+     "medicoes": "Duty de fecho salta a 100 % sem corrente · nos fios M+/M- os dois pulsam juntos e a corrente vai a zero (transcrição automática, confirmar)",
+     "causa": "Driver de fecho da ECM original · a remanufaturada falha no sentido de abertura",
+     "solucao": "ECM usada do eBay (imobilizador por serralheiro, passos não registados)",
+     "confirmado": "Email do dono: borboleta a funcionar e luz apagada",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "oysFoJEWATI",
+     "t": 1818
+    },
+    {
+     "aparelho": "Toyota Corolla 1.8 · geração não dita",
+     "sistema": "ECM: driver low-side da válvula de purga EVAP",
+     "sintoma": "Luz do motor EVAP durante 2 anos, muitas peças trocadas",
+     "medicoes": "Comando preso a 6,2 V sem pulsar · 0 V com a válvula desligada · válvula 0,5 A em bancada (transcrição automática, confirmar)",
+     "causa": "Driver da purga na ECM original (preso a meio)",
+     "solucao": "ECM remanufaturada + válvula de purga Toyota original",
+     "confirmado": "Monitor EVAP pronto, zero códigos",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "EBPDc2tMtoY",
+     "t": 774
+    },
+    {
+     "aparelho": "Chrysler PT Cruiser 2003 · turbo · 135 000 mi",
+     "sistema": "PCM: drivers low-side dos aquecedores das sondas B1S1 e B1S2",
+     "sintoma": "Sem potência, sem turbo, consumo alto · P0031 e P0037 (malha aberta)",
+     "medicoes": "Aquecedores 6,7 e 5,9 Ω · 0 V nos dois comandos com motor a trabalhar (transcrição automática, confirmar)",
+     "causa": "Drivers dos aquecedores mortos · sondas e cablagem bons",
+     "solucao": "Alimentação externa provisória dos aquecedores (contorno, não reparação · o correto é a PCM)",
+     "confirmado": "Malha fechada · na parte 2 os códigos voltaram e o contorno foi refeito (https://youtu.be/KF3-Jrx6wfM?t=565)",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "oKXu0k1hOjo",
+     "t": 617
+    },
+    {
+     "aparelho": "Ram 2500 Heavy Duty 2014 · Cummins · 60 000 mi",
+     "sistema": "ECM: drivers de lado alto (campo do alternador, válvula de combustível, outros)",
+     "sintoma": "Muitos códigos de uma vez e não carrega · P0254, pressão da rampa alta",
+     "medicoes": "Comando do campo a 0 V com motor · os dois fios da válvula de combustível a 0 V · sem curtos à massa (transcrição automática, confirmar)",
+     "causa": "Drivers de lado alto do ECM mortos (causa desconhecida)",
+     "solucao": "ECM recondicionado por especialista (~1000 USD) com VIN",
+     "confirmado": "De volta à estrada",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "rj4qNBPluH4",
+     "t": 1864
+    },
+    {
+     "aparelho": "Mercedes-Benz de 1998",
+     "sistema": "Centralina de motor Bosch (referência 0 261 204 328 na transcrição automática)",
+     "sintoma": "Sem pulso de injeção",
+     "medicoes": "593 mV de queda nos quatro injectores · ~2,9 A em cada transístor do driver",
+     "causa": "Driver de injeção descartado, avaria noutro ponto",
+     "solucao": "Não indicada no vídeo",
+     "confirmado": "Queda de tensão e corrente dos quatro transístores iguais e normais",
+     "ok": true,
+     "canal": "El Canal Del Profe Raul",
+     "video": "fKiNTXhuoJc",
+     "t": 292
+    }
+   ]
+  },
+  "6.2.3": {
+   "total": 49,
+   "causas": [
+    [
+     "módulo / centralina",
+     10
+    ],
+    [
+     "conector / cabo / chicote",
+     8
+    ],
+    [
+     "sensor / atuador / bobina",
+     7
+    ],
+    [
+     "pista / solda / mecânica da placa",
+     5
+    ],
+    [
+     "condensador",
+     4
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Chevrolet Silverado 2008 · 6.0 L",
+     "sistema": "Referência de 5 V n.º 2 da ECM (metade do APP, os dois TPS, sensor de cambota)",
+     "sintoma": "Potência reduzida intermitente · P0651 · sem RPM com o motor a trabalhar · borboleta, sensores de came e cambota e atuador já trocados",
+     "medicoes": "Com o fio à massa: potência reduzida, arranque longo, RPM 0, só P0651 e sinal de cambota perfeito no osciloscópio (transcrição automática, confirmar)",
+     "causa": "Fio violeta/branco (referência da cambota) furado por um perno dentro da cablagem",
+     "solucao": "Fita líquida, fita Tesa e proteção de borracha para afastar o fio do perno",
+     "confirmado": "Pôr o fio à massa reproduz tudo",
+     "ok": true,
+     "canal": "ScannerDanner",
+     "video": "RcQdITo_AOA",
+     "t": 1659
+    },
+    {
+     "aparelho": "Chevrolet Silverado 2001-2002 · 8.1 L",
+     "sistema": "TPS2 de um corpo de borboleta de outra geração (módulo TAC)",
+     "sintoma": "Potência reduzida · P1515 · TPS1 e TPS2 em desacordo",
+     "medicoes": "Corpo antigo 0,35-4,53 V · novo 0,57-4,27 V (transcrição automática, confirmar)",
+     "causa": "Corpo novo com referência e massa do TPS2 trocadas e gama diferente",
+     "solucao": "Cruzar referência e massa do TPS2 (parte 3: com o TAC e o pedal originais e batente no pedal)",
+     "confirmado": "Parte 3: sem códigos (IHkRPoH36Vc)",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "Ogu0F603hjA",
+     "t": 634
+    },
+    {
+     "aparelho": "Toyota 3S-FE (centralina ECT de três conectores)",
+     "sistema": "Regulador de 5 V (VC) · zener e condensadores do integrado de controlo · resistências do ISC",
+     "sintoma": "Sem 5 V nos sensores e sem pulso de ignição nem de injeção · cheiro a queimado",
+     "medicoes": "VC 1 a 2 mV com 12 V na alimentação · consumo cerca de 100 mA · 12,22 V na entrada do regulador e 12,22 V no controlo · 184 mV na saída · depois da reparação 5,12 V em VC e 0,17 A",
+     "causa": "Integrado de controlo do regulador sem comandar o transístor, com condensadores inchados e sulfatados e um zener em curto na pista dos 5 V · resistências do ISC queimadas por curto na bobina do ISC",
+     "solucao": "Condensadores e zener substituídos · resistências do ISC a repor",
+     "confirmado": "5 V recuperados · faísca e injeção simuladas na bancada · banco de testes a 7000 rpm",
+     "ok": true,
+     "canal": "MALLMATRONIC AUTOMOTRIZ",
+     "video": "vfhmY_2eoRU",
+     "t": 3503
+    },
+    {
+     "aparelho": "Volkswagen Passat 2006",
+     "sistema": "ECM: pista do pino de massa de sensores queimada",
+     "sintoma": "Não pega, sem sinal de came, sem comunicação",
+     "medicoes": "4,1 V no retorno de sensores na ECM · referência 3,7 V · com massa externa o came volta a dar sinal (transcrição automática, confirmar)",
+     "causa": "Massa de sensores queimada por tensão externa (erro humano em testes) + correia de distribuição desfasada",
+     "solucao": "Nenhuma (carro devolvido) · reparável com ponte e correia montada",
+     "confirmado": "Pista queimada vista com a ECM aberta",
+     "ok": true,
+     "canal": "ScannerDanner",
+     "video": "lVHQlpeFj5c",
+     "t": 968
+    },
+    {
+     "aparelho": "Nissan Xterra 2008 4.0",
+     "sistema": "ECM",
+     "sintoma": "Sem comunicação · referência de 5 V a 2,6 V · ventoinhas sempre ligadas",
+     "medicoes": "5 V ref 2,6 V · consumo 150 mA · 430 mA com 5 V injetados · 260 mA sem",
+     "causa": "Regulador interno de 5 V da centralina",
+     "solucao": "Reparação do regulador não mostrada no vídeo",
+     "confirmado": "Comunicação restabelecida com 5 V externo no lado do indutor",
+     "ok": true,
+     "canal": "Maic Salazar Diagnostics",
+     "video": "9q5ti9xHgXc",
+     "t": 591
+    },
+    {
+     "aparelho": "Nissan Titan 2010",
+     "sistema": "Centralina do motor MEC75-090",
+     "sintoma": "Sem comunicação · sem injeção · sem faísca",
+     "medicoes": "Referência de 5 V a 1,6 V no carro e 1,9 V na bancada (transcrição automática, confirmar)",
+     "causa": "Falta da referência de 5 V na centralina",
+     "solucao": "Reparação não mostrada em detalhe",
+     "confirmado": "Referência de 5 V presente e leitura automática no scanner depois da reparação",
+     "ok": true,
+     "canal": "Maic Salazar Diagnostics",
+     "video": "QDJ3ytRsvyE",
+     "t": 117
+    }
+   ]
+  },
+  "6.2.4": {
+   "total": 70,
+   "causas": [
+    [
+     "líquido / corrosão / sujidade",
+     24
+    ],
+    [
+     "conector / cabo / chicote",
+     23
+    ],
+    [
+     "pista / solda / mecânica da placa",
+     10
+    ],
+    [
+     "condensador",
+     3
+    ],
+    [
+     "programação / software / codificação",
+     3
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Volkswagen EuroVan 1999",
+     "sistema": "Ficha do módulo ABS (sensor TD)",
+     "sintoma": "Luz ABS · 00287 sensor TD aberto/curto a B+",
+     "medicoes": "Sensores 1,6 e 1,69 kΩ · pino 3 do módulo 1,4 MΩ à massa contra 5,8 MΩ nos outros sinais (transcrição automática, confirmar)",
+     "causa": "Água e verdete na ficha do módulo",
+     "solucao": "DeoxIT, silicone no vedante, proteção de plástico",
+     "confirmado": "Luz apaga e sem códigos",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "B35ouOnoH2o",
+     "t": 1705
+    },
+    {
+     "aparelho": "Mercedes-Benz (modelo não dito) · (ano não dito)",
+     "sistema": "Comando de chave (placa)",
+     "sintoma": "Comando não liga o carro nem abre ou fecha as portas",
+     "medicoes": "Componente de infravermelhos em falta · pista na zona da bobina sem continuidade · bobina boa · pilhas 6,5 V",
+     "causa": "Pista cortada e infravermelhos em falta (possível dano por líquido) · caixa partida",
+     "solucao": "Pista refeita com fio e máscara UV · infravermelhos de placa dadora · caixa e suporte de pilhas novos",
+     "confirmado": "314,9 MHz e IR em todos os botões no testador",
+     "ok": true,
+     "canal": "NorthridgeFix",
+     "video": "Ii7-8VTMM7I",
+     "t": 250
+    },
+    {
+     "aparelho": "Mercedes-Benz C230 · 2005",
+     "sistema": "Chave com comando (hardware da chave)",
+     "sintoma": "Chave não bloqueia, não desbloqueia e não abre a mala",
+     "medicoes": "Corrosão e condensador em falta na placa · bobina e emissores IR bons · depois da reparação 314,9 MHz e IR em todos os botões",
+     "causa": "Corrosão por líquido e condensador danificado na placa da chave",
+     "solucao": "Limpeza com isopropílico acima de 90 % e condensador de uma chave dadora (mais dois componentes trocados)",
+     "confirmado": "Testador de chaves: frequência 314,9 e infravermelho em todos os botões",
+     "ok": true,
+     "canal": "NorthridgeFix",
+     "video": "sH8R8WSdz6M",
+     "t": 33
+    },
+    {
+     "aparelho": "GMC Acadia · 2013",
+     "sistema": "Bloco de fusíveis do painel (conector X2)",
+     "sintoma": "Não arranca · P0606 · potência reduzida · P2534",
+     "medicoes": "Pinos 15 e 16 do conector X2 em curto por corrosão · caixa de décadas reproduz 2,4 V e P2534 e 1682 · fusível de 2 A retirado dá B1380 e sem antirroubo",
+     "causa": "Água no bloco de fusíveis do painel com curto por corrosão entre alimentação constante e ignição",
+     "solucao": "Conectores limpos e bloco pendurado · recomendado secar, selar a fuga e trocar o bloco",
+     "confirmado": "Falha reproduzida com resistência controlada (P0606 não) · fuga por tratar",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "Yqsbk9tVzhc",
+     "t": 1355
+    },
+    {
+     "aparelho": "Dodge Caravan · 2002 · 3.3 V6 · 214 000 mi (345 000 km)",
+     "sistema": "Caixa de fusíveis integrada (IPM) conector C9 pino 6 · BCM · quadrante",
+     "sintoma": "Ao ligar os piscas o quadrante fica a zero · piscas fracos · aviso sonoro enfraquece",
+     "medicoes": "Pino 2 do C1 do BCM sem tensão com lâmpada de teste · pinça no osciloscópio pouco mais de 10 A num dos dois fios · ponte com fusível de 10 A para o pino defeituoso resolve",
+     "causa": "Terminal verde e oxidado no pino 6 do conector C9 da caixa de fusíveis (resistência de contacto)",
+     "solucao": "Limpar com desoxidante e raspar o pino",
+     "confirmado": "Piscas e quadrante funcionam · códigos limpos no fim",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "S8tEQbISPXc",
+     "t": 813
+    },
+    {
+     "aparelho": "Nissan Rogue · 2010",
+     "sistema": "Comando de entrada sem fio (contactos de mola da pilha)",
+     "sintoma": "Comandos não funcionam com pilha boa (2,96 V) · LED só pisca com a placa encostada à pilha",
+     "medicoes": "Pilha 2,96 V · LED pisca com a placa solta",
+     "causa": "Contactos de mola da pilha oxidados e sem força · solda só dá funcionamento intermitente",
+     "solucao": "Placa de entrada sem fio nova registada com ferramenta de diagnóstico · transponder do imobilizador mantido na chave original",
+     "confirmado": "Comandos abrem e fecham e o carro arranca com a chave original",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "hN-tO0hi9qI",
+     "t": 106
+    }
+   ]
+  },
+  "6.2.5": {
+   "total": 43,
+   "causas": [
+    [
+     "módulo / centralina",
+     11
+    ],
+    [
+     "sensor / atuador / bobina",
+     10
+    ],
+    [
+     "conector / cabo / chicote",
+     7
+    ],
+    [
+     "programação / software / codificação",
+     4
+    ],
+    [
+     "pista / solda / mecânica da placa",
+     3
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Volkswagen Polo Bosch ME17.5.24",
+     "sistema": "Micro-pista de massa na placa",
+     "sintoma": "Centralina morta, o carro não faz nada",
+     "medicoes": "Sem curto + e massa · 30+15 a 12 V: ~30 mA (muito baixo) · depois do reparo 420 mA, relés e LED de 5 V, comunica, P0606 (transcrição automática, confirmar)",
+     "causa": "Micro-pista de massa interrompida (o autor supõe sobrecarga)",
+     "solucao": "Ponte com micro-fio soldado",
+     "confirmado": "Em bancada (consumo, relés, comunicação, resposta à rotação) · não confirmado no carro",
+     "ok": true,
+     "canal": "Rogério Leite",
+     "video": "hGhSQ7gmEpo",
+     "t": 570
+    },
+    {
+     "aparelho": "Mercedes-Benz de 1998",
+     "sistema": "Centralina de motor Bosch (referência 0 261 204 328 na transcrição automática)",
+     "sintoma": "Sem pulso de injeção",
+     "medicoes": "593 mV de queda nos quatro injectores · ~2,9 A em cada transístor do driver",
+     "causa": "Driver de injeção descartado, avaria noutro ponto",
+     "solucao": "Não indicada no vídeo",
+     "confirmado": "Queda de tensão e corrente dos quatro transístores iguais e normais",
+     "ok": true,
+     "canal": "El Canal Del Profe Raul",
+     "video": "fKiNTXhuoJc",
+     "t": 292
+    },
+    {
+     "aparelho": "Jeep Patriot 2010",
+     "sistema": "ECU Siemens SIM90E (transcrição automática, confirmar) · saídas das bobinas de ignição",
+     "sintoma": "Bobinas de ignição não funcionam",
+     "medicoes": "Fonte 5 V OK · sinal injetado nos pads das resistências de 1 kΩ chega às saídas dos 4 transístores · relé da bomba atua e LED azul acende",
+     "causa": "Nenhuma avaria de hardware na centralina",
+     "solucao": "Não reparada · problema no veículo ou no software",
+     "confirmado": "Sinal injetado nos pads atua os 4 transístores e o relé da bomba liga",
+     "ok": true,
+     "canal": "El Canal Del Profe Raul",
+     "video": "iro9qnNVFCw",
+     "t": 48
+    },
+    {
+     "aparelho": "Volvo Penta 5.7 GXi (marítimo)",
+     "sistema": "ECM MEFI 4 12569494 (Delphi)",
+     "sintoma": "corta ao acaso · código intermitente de came · injetores sem disparar · não passa de 3000 rpm",
+     "medicoes": "consumo 320-330 mA · injetores e bobine limpos no osciloscópio · 5 V de referência",
+     "causa": "não reproduzido (suspeita de cablagem do barco)",
+     "solucao": "nenhuma",
+     "confirmado": "cerca de 1 hora em bancada sem códigos nem falhas",
+     "ok": true,
+     "canal": "Maic Salazar Diagnostics",
+     "video": "HgrzRLKWWI0",
+     "t": 963
+    },
+    {
+     "aparelho": "Hyundai/Kia · ECU Bosch ME17.9.12 (motor e caixa automática)",
+     "sistema": "ECU ME17.9.12 · MOSFET regulador de 5 V comandado pelo CI de potência 40048",
+     "sintoma": "ECU sem funcionar depois de reparadas as pistas corroídas por eletrólito dos condensadores · relé principal fecha mas não fica preso",
+     "medicoes": "IG presente no pino 19 do CI · comando do relé principal cerca de -11 V · 12 V nos pinos 42 e 18 do CI e no dreno do MOSFET · 4,2 V no pino 14 do CI mas só 1,5 V na gate · 10 V com a gate levantada · depois da troca 6,7 V na gate e 5 V na saída",
+     "causa": "MOSFET de 5 V em curto (gate com fuga para os outros pinos)",
+     "solucao": "MOSFET substituído por um retirado de outra ECU · dreno bem soldado à placa para dissipar calor",
+     "confirmado": "Relé principal fica preso ao desligar o IG · CAN com 1,6 V e 3,3 V (só a parte do motor alimentada) e 2,2 V e 2,7 V com motor e caixa ativos",
+     "ok": true,
+     "canal": "ECU Repair Academy (Autocar Star)",
+     "video": "g4HKad7bOGE",
+     "t": 1314
+    },
+    {
+     "aparelho": "Volkswagen Gol com centralina Bosch ME17.5.24",
+     "sistema": "ME17.5.24 · pista fina de massa do processador",
+     "sintoma": "Não funciona · luz de injeção/EPC a piscar · às vezes sem comunicar · tensão de alimentação baixa no scanner",
+     "medicoes": "Alimentações 30, pós-chave e relé principal presentes · massas dão continuidade nos pontos grossos mas a pista fina para o processador não",
+     "causa": "Pista fina de massa rompida na placa, depois de descarga da bateria e ajuda com cabos (instalação de um som)",
+     "solucao": "Pista refeita (dica do autor após abrir a centralina)",
+     "confirmado": "Com negativo ligado à lata da centralina o carro funcionou normalmente",
+     "ok": true,
+     "canal": "Thiago Leal - DiagMódulos",
+     "video": "g-hsmNPYHKE",
+     "t": 79
+    }
+   ]
+  },
+  "6.2.6": {
+   "total": 33,
+   "causas": [
+    [
+     "sensor / atuador / bobina",
+     19
+    ],
+    [
+     "módulo / centralina",
+     4
+    ],
+    [
+     "conector / cabo / chicote",
+     4
+    ],
+    [
+     "programação / software / codificação",
+     3
+    ],
+    [
+     "líquido / corrosão / sujidade",
+     1
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Subaru Forester · 2005",
+     "sistema": "APP (pedal)",
+     "sintoma": "Motor sobe a 3000-4000 rpm em andamento e ralenti 1200-1300 · já tinham trocado ECM e corpo de borboleta",
+     "medicoes": "Ângulo do acelerador 0,4 % com o pedal solto em vez de 0,0 % · tensões 1,2 V (principal) e 1,26 V (sub) presas contra 1,18 e 1,24 V · rodado até 1,10 V",
+     "causa": "Posição de repouso do sensor do pedal fora do limite (Denso, conector sujo)",
+     "solucao": "DeOxit no conector e ajustar o sensor para ≈ 1,10 V",
+     "confirmado": "Teste de estrada: conduz bem com 1,12 V no sensor",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "ejaU4mrWCWw",
+     "t": 895
+    },
+    {
+     "aparelho": "Volvo Penta 5.7 GXi (marítimo)",
+     "sistema": "ECM MEFI 4 12569494 (Delphi)",
+     "sintoma": "corta ao acaso · código intermitente de came · injetores sem disparar · não passa de 3000 rpm",
+     "medicoes": "consumo 320-330 mA · injetores e bobine limpos no osciloscópio · 5 V de referência",
+     "causa": "não reproduzido (suspeita de cablagem do barco)",
+     "solucao": "nenhuma",
+     "confirmado": "cerca de 1 hora em bancada sem códigos nem falhas",
+     "ok": true,
+     "canal": "Maic Salazar Diagnostics",
+     "video": "HgrzRLKWWI0",
+     "t": 963
+    },
+    {
+     "aparelho": "Fiat com centralina IAW 7GF (Doblo 1.8 / Uno / Siena, modelo não confirmado)",
+     "sistema": "ECM IAW 7GF · comunicação",
+     "sintoma": "Sem comunicação no carro nem no simulador, módulo como morto",
+     "medicoes": "Comunicava com a DC706 na bancada via CAN · alimentação 14,3 a 14,4 V",
+     "causa": "Módulo danificado por água (lavagem do carro) e dados copiados para um segundo módulo que passaram o defeito",
+     "solucao": "Módulo carregado com outro ficheiro de outra versão através do programador de bancada",
+     "confirmado": "Voltou a comunicar com o scanner e a ler falhas",
+     "ok": true,
+     "canal": "Thiago Leal - DiagMódulos",
+     "video": "xZ7psZJqs8I",
+     "t": 1216
+    },
+    {
+     "aparelho": "Dongfeng Delphi MT22.1",
+     "sistema": "ECU · díodos zener de proteção da alimentação (pinos 67 e 68)",
+     "sintoma": "Ao pôr a chave em ON fundem-se os fusíveis de alimentação e de ignição",
+     "medicoes": "Curto entre pinos 67/68 e massa · dois zener SMD em curto nos dois sentidos · depois da remoção 113 mA · 5 V no regulador · CAN H e CAN L a 2,591 V cada",
+     "causa": "Zener de proteção em curto, por sobretensão no sistema elétrico",
+     "solucao": "Substituir os dois zener e investigar a causa da sobretensão",
+     "confirmado": "Centralina sem os zener liga sem fundir o fusível, com 113 mA",
+     "ok": true,
+     "canal": "MALLMATRONIC AUTOMOTRIZ",
+     "video": "ZQzo_cyUdhw",
+     "t": 370
+    },
+    {
+     "aparelho": "GM Silverado (camião pesado) · 2003",
+     "sistema": "Aquecedor da sonda lambda",
+     "sintoma": "P0154 B2S1 sonda lenta · demora em malha aberta",
+     "medicoes": "Scanner a frio: aquecedores a montante a 0 A · B2 parada ~0,5 V · B1 sem descer abaixo de 0,4 V · sonda nova 1,2 A e resposta imediata · correções normais",
+     "causa": "Sonda B2 e aquecedor mortos · aquecedor B1 também morto, sem código (camião pesado sem monitor do aquecedor)",
+     "solucao": "Sonda B2 nova Denso · B1 também precisa",
+     "confirmado": "Sonda nova oscila bem e aquece · B1 ainda por trocar",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "zn3cFnugJNo",
+     "t": 60
+    },
+    {
+     "aparelho": "Audi A6 Avant · 2004",
+     "sistema": "Caudalímetro (MAF)",
+     "sintoma": "Falha de ignição · códigos de MAF sinal baixo · correções dos bancos 1 e 2 ricas · cilindro 3 · 110000 mi",
+     "medicoes": "Freeze frame do P0175: longo -16/-20 % e curto -14/-30 % · após reparação MAF 3,5 g/s em ralenti e 104 g/s máximo num 3.0 L · trims a poucos %",
+     "causa": "Bobina de ignição má (cilindro 3): o cilindro sem faísca recebe combustível e a sonda lê rico",
+     "solucao": "Trocar as três bobinas originais por Denso",
+     "confirmado": "Teste de estrada sem códigos · trims dentro de poucos % · MAF coerente",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "3LfKiUUE9P4",
+     "t": 1427
+    }
+   ]
+  },
+  "6.2.7": {
+   "total": 90,
+   "causas": [
+    [
+     "pista / solda / mecânica da placa",
+     20
+    ],
+    [
+     "conector / cabo / chicote",
+     16
+    ],
+    [
+     "condensador",
+     13
+    ],
+    [
+     "sensor / atuador / bobina",
+     9
+    ],
+    [
+     "fusível / proteção",
+     6
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Mercedes-Benz (modelo não dito) · (ano não dito)",
+     "sistema": "Comando de chave (placa)",
+     "sintoma": "Comando não liga o carro nem abre ou fecha as portas",
+     "medicoes": "Componente de infravermelhos em falta · pista na zona da bobina sem continuidade · bobina boa · pilhas 6,5 V",
+     "causa": "Pista cortada e infravermelhos em falta (possível dano por líquido) · caixa partida",
+     "solucao": "Pista refeita com fio e máscara UV · infravermelhos de placa dadora · caixa e suporte de pilhas novos",
+     "confirmado": "314,9 MHz e IR em todos os botões no testador",
+     "ok": true,
+     "canal": "NorthridgeFix",
+     "video": "Ii7-8VTMM7I",
+     "t": 250
+    },
+    {
+     "aparelho": "Nissan Rogue · 2012",
+     "sistema": "Fusível 1 (10 A, alimentação de ignição) do IPDM e relé de ignição",
+     "sintoma": "Sem arranque · sem limpa-vidros nem vidros elétricos · buzzer a apitar · só falam airbag, BCM, IPDM, quadrante e TPMS",
+     "medicoes": "U1000 · interruptor de ignição 'on' não muda nos dados do BCM · fusível 1 sem tensão de um lado · com fusível novo e pinça em ponte 0,02 A em ralenti e cerca de 0,5 A",
+     "causa": "Fusível 1 de 10 A queimado (provavelmente depois da intervenção na resistência do ventilador)",
+     "solucao": "Fusível novo de 10 A",
+     "confirmado": "Limpa-vidros e vidros funcionam e o dado do interruptor passa a 'on'",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "QCfAIgMCFV0",
+     "t": 334
+    },
+    {
+     "aparelho": "Jeep Wrangler · 2011 · 3.8",
+     "sistema": "Fusível M1 (15 A, luz de travão central)",
+     "sintoma": "Luz de travão central sem acender · travões principais bons",
+     "medicoes": "Positivo no pino 6 do C200 acende a luz · sem tensão com o pedal pisado",
+     "causa": "Fusível M1 de 15 A queimado (causa desconhecida)",
+     "solucao": "Fusível novo",
+     "confirmado": "Teste prévio com lâmpada de 5 A no lugar do fusível sem curto · luz acende com o pedal",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "TUJLw6qOKqM",
+     "t": 1447
+    },
+    {
+     "aparelho": "Acura MDX · 2003 ou 2006 (o vídeo diz as duas) · água salgada",
+     "sistema": "Fusível do quadro de instrumentos (10 A, partilhado com luzes de marcha-atrás)",
+     "sintoma": "Quadro sem avisos · sem vidros, navegação nem teto de abrir · campainha da chave a soar",
+     "medicoes": "Fusível queimado com a chave ligada · lâmpada de teste de 5 A em vez do fusível não acende (sem curto)",
+     "causa": "Fusível de 10 A queimado quando a água salgada entrou, depois secou",
+     "solucao": "Fusível novo de 10 A",
+     "confirmado": "Quadro, teto e outras funções voltaram",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "mkaAQ5mUFPQ",
+     "t": 419
+    },
+    {
+     "aparelho": "Acura MDX · 2003 · água salgada",
+     "sistema": "ECM/PCM (saída do sinal de velocidade)",
+     "sintoma": "Velocímetro e conta-quilómetros parados · sem luz de motor · cruise control funciona",
+     "medicoes": "Sinal de velocidade no fio azul e branco (E93, C205 pino 4) fixo a 3,5 V sem impulsos · com ECM de substituição 5 V (4,8 V chave ligada)",
+     "causa": "Driver da saída de velocidade do ECM queimado (possível 12 V no sinal por avaria sob o banco do condutor)",
+     "solucao": "ECM de substituição do eBay com o mesmo número de peça, registado com ferramenta de diagnóstico (passos não registados)",
+     "confirmado": "Velocímetro e conta-quilómetros a funcionar na estrada",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "ug4DKfZ8djY",
+     "t": 443
+    },
+    {
+     "aparelho": "BMW 328Ci cabrio (E93) · 2007",
+     "sistema": "Módulo da capota (alimentação 30g) e caixa de fusíveis",
+     "sintoma": "Capota não fecha nem abre e fica imobilizada, vidros e mala bloqueados, sem códigos",
+     "medicoes": "Terminal 30g do módulo da capota a 0 V · fusível F12 de 7,5 A queimado em vez de 20 A · 27 de 88 fusíveis com valor errado",
+     "causa": "Fusível F12 queimado e de calibre errado (outra oficina mexeu na caixa) · antes: lingueta do sensor de Hall torta e pino de centragem desalinhado",
+     "solucao": "Fusível F12 de 20 A, caixa de fusíveis reposta ao original, lingueta endireitada no torno e pino alinhado com ferramenta BMW 54103",
+     "confirmado": "Capota fecha e trava, vidros e mala funcionam, teste na estrada",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "pS5aDCE0sR8",
+     "t": 504
+    }
+   ]
+  },
+  "6.2.8": {
+   "total": 13,
+   "causas": [
+    [
+     "módulo / centralina",
+     5
+    ],
+    [
+     "sensor / atuador / bobina",
+     3
+    ],
+    [
+     "conector / cabo / chicote",
+     2
+    ],
+    [
+     "pista / solda / mecânica da placa",
+     1
+    ],
+    [
+     "programação / software / codificação",
+     1
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Moto Honda · PGM-FI",
+     "sistema": "Atuador de ralenti (simulação em bancada)",
+     "sintoma": "Luz de avaria a piscar código 29 durante a simulação",
+     "medicoes": "Resistência de 100 Ω entre pinos 20-21 e outra entre 31-32 (transcrição automática, confirmar)",
+     "causa": "Atuador de ralenti ausente na bancada",
+     "solucao": "Resistências no lugar do atuador · roda 12-3 no gerador · pino 29 (embraiagem) à massa",
+     "confirmado": "Injeção e ignição visíveis no osciloscópio",
+     "ok": true,
+     "canal": "Rogério Leite",
+     "video": "_tWr6GA27Cc",
+     "t": 650
+    },
+    {
+     "aparelho": "Chevrolet Corvette 2005 6.0L",
+     "sistema": "PCM E40 (TPS2 e APP2)",
+     "sintoma": "valores estranhos do TPS2 e do pedal",
+     "medicoes": "bancada: leituras iguais ao simulador (1,41 V · 1,43 V) · fio aberto dá quedas",
+     "causa": "centralina sem falha na bancada · a causa na viatura aponta para circuito aberto (transcrição automática, confirmar)",
+     "solucao": "verificar alimentações e massas e a cablagem na viatura",
+     "confirmado": "leitura do scanner igual à tensão injetada",
+     "ok": true,
+     "canal": "Maic Salazar Diagnostics",
+     "video": "v7fn1UjuqMo",
+     "t": 1760
+    },
+    {
+     "aparelho": "Ford F-350 7.3 diesel 1999",
+     "sistema": "PCM·IDM",
+     "sintoma": "P1316 e ralenti irregular a frio (IDM, injetores e cablagens das tampas novos segundo o cliente)",
+     "medicoes": "no banco códigos P0237 e P1391 (sem P1316)·sem P1668/P1670·comunicação PCM–IDM boa",
+     "causa": "não reproduzido na bancada",
+     "solucao": "PCM devolvido",
+     "confirmado": "pedir capturas do scanner (óleo, IPR)",
+     "ok": true,
+     "canal": "Maic Salazar Diagnostics",
+     "video": "qndyTOKNLD0",
+     "t": 1956
+    },
+    {
+     "aparelho": "Toyota RAV4 4x4 motor 3S-FE",
+     "sistema": "Centralina · microcontrolador, drivers e reguladores",
+     "sintoma": "No carro a centralina aquece muito e não dá 5 V aos sensores",
+     "medicoes": "12 V em +B e BATT · 5 V em VC na bancada e sem aquecer",
+     "causa": "Centralina boa na bancada · sensor ou atuador em curto no carro (suspeita, não identificado)",
+     "solucao": "Procurar o sensor em curto no carro",
+     "confirmado": "Não confirmado: o sensor causador não foi encontrado no vídeo",
+     "ok": false,
+     "canal": "MALLMATRONIC AUTOMOTRIZ",
+     "video": "nna2oGZHlzU",
+     "t": 49
+    },
+    {
+     "aparelho": "Dodge RAM 3500 2004 5.9 automática",
+     "sistema": "Centralina (CM A48 na legenda, transcrição automática, confirmar)",
+     "sintoma": "Não passa de 1600 rpm · P2121 P2122",
+     "medicoes": "5 V 4,949 V · 3,27 V injetado lido 3,33 V · sinal acompanhado sem quedas",
+     "causa": "Centralina sem avaria na bancada · pedal errado ou cablagem como hipótese",
+     "solucao": "Não indicada no vídeo",
+     "confirmado": "Não confirmado",
+     "ok": false,
+     "canal": "Maic Salazar Diagnostics",
+     "video": "NA3DtINNDhg",
+     "t": 469
+    },
+    {
+     "aparelho": "Ford F-150 Lightning 2004",
+     "sistema": "PCM (centralina motor)",
+     "sintoma": "Sem comunicação após reparação anterior com troca de microprocessador (painel com traços)",
+     "medicoes": "Painel com traços · após retrabalho: VIN lido · RPM 399 com 400 simulados · injetores e bobinas a disparar",
+     "causa": "Provável solda fraca perto da memória flash (causa não confirmada)",
+     "solucao": "Nova soldadura dos pinos da memória flash",
+     "confirmado": "Comunicação, injetores e bobinas OK em ciclos ligar/desligar e teste de 2 h no dia seguinte",
+     "ok": true,
+     "canal": "Maic Salazar Diagnostics",
+     "video": "DzsZb9tMZH8",
+     "t": 122
+    }
+   ]
+  },
+  "6.3.1": {
+   "total": 28,
+   "causas": [
+    [
+     "módulo / centralina",
+     10
+    ],
+    [
+     "mecânica do motor / distribuição",
+     6
+    ],
+    [
+     "conector / cabo / chicote",
+     5
+    ],
+    [
+     "sensor / atuador / bobina",
+     4
+    ],
+    [
+     "alimentação / bateria / carregador / massa",
+     1
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Audi A4 SE",
+     "sistema": "Sensor de pressão do servofreio e bomba ABS",
+     "sintoma": "Luz de travões · C11EC04 e C123EF0 · dados inválidos do ABS no motor",
+     "medicoes": "Pressão do travão nos dados salta 2, 1, 0, ~40 sem estabilizar (transcrição automática, confirmar)",
+     "causa": "Sensor de pressão do servofreio e bomba ABS",
+     "solucao": "Sensor novo (um código sai) e bomba recondicionada (293 £)",
+     "confirmado": "Luz de travões apaga",
+     "ok": true,
+     "canal": "Aki's Garage",
+     "video": "y0YvEvqjYd0",
+     "t": 768
+    },
+    {
+     "aparelho": "Volkswagen EuroVan 1999",
+     "sistema": "Ficha do módulo ABS (sensor TD)",
+     "sintoma": "Luz ABS · 00287 sensor TD aberto/curto a B+",
+     "medicoes": "Sensores 1,6 e 1,69 kΩ · pino 3 do módulo 1,4 MΩ à massa contra 5,8 MΩ nos outros sinais (transcrição automática, confirmar)",
+     "causa": "Água e verdete na ficha do módulo",
+     "solucao": "DeoxIT, silicone no vedante, proteção de plástico",
+     "confirmado": "Luz apaga e sem códigos",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "B35ouOnoH2o",
+     "t": 1705
+    },
+    {
+     "aparelho": "Toyota Prius 2010 (160 000 mi)",
+     "sistema": "Módulo ABS e fio do interruptor dos piscas de emergência",
+     "sintoma": "Piscas sempre ligados a variar com a velocidade · 4 códigos de sensores traseiros sem luz ABS",
+     "medicoes": "Fio do interruptor 10,3 V e 0 V ao premir · com o fio desligado do módulo, estável · lado do módulo 6-10 V a pulsar com a roda (transcrição automática, confirmar)",
+     "causa": "Curto interno no módulo ABS",
+     "solucao": "Módulo novo (> 2000 USD) · fio desligado como medida provisória",
+     "confirmado": "Códigos de roda não voltam com o fio desligado",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "lVLnW9VJemk",
+     "t": 1191
+    },
+    {
+     "aparelho": "Ram 1500 2016",
+     "sistema": "Sensor de pressão do cilindro mestre (interno à unidade hidráulica)",
+     "sintoma": "Luz motor e ABS · P0572 · C2249 · C2202",
+     "medicoes": "Pressão primária fixa em 218 bar (circuito aberto) · curso do pedal 4,5 → 1,5 V ok (transcrição automática, confirmar)",
+     "causa": "Unidade/módulo ABS avariados (os dois que havia)",
+     "solucao": "Unidade usada (parte 2) e inicialização",
+     "confirmado": "Ver partes 2 e 3",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "7sreBDCSBs8",
+     "t": 1013
+    },
+    {
+     "aparelho": "Mazda 3 2006",
+     "sistema": "Unidade hidráulica ABS",
+     "sintoma": "Pedal afunda a meio, sem códigos",
+     "medicoes": "2 das 8 válvulas não clicam · TE não bloqueia (transcrição automática, confirmar)",
+     "causa": "Válvula de saída TE presa aberta",
+     "solucao": "Unidade ABS (parte 2)",
+     "confirmado": "Teste de atuação",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "ver-6c1QUzg",
+     "t": 437
+    },
+    {
+     "aparelho": "Ford Expedition 2009 (< 50 000 mi)",
+     "sistema": "Módulo ABS",
+     "sintoma": "Luzes travão/ABS/tração · B1342",
+     "medicoes": "Alimentações 60 A e massa boas com lâmpada de 5 A · atuação sem resposta (transcrição automática, confirmar)",
+     "causa": "Falha interna do módulo",
+     "solucao": "Módulo novo com PMI · sangria · linha em NiCopp",
+     "confirmado": "Teste de estrada sem avisos",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "d7TnOOuLqOk",
+     "t": 444
+    }
+   ]
+  },
+  "6.3.2": {
+   "total": 20,
+   "causas": [
+    [
+     "conector / cabo / chicote",
+     10
+    ],
+    [
+     "mecânica do motor / distribuição",
+     6
+    ],
+    [
+     "sensor / atuador / bobina",
+     2
+    ],
+    [
+     "pista / solda / mecânica da placa",
+     1
+    ],
+    [
+     "líquido / corrosão / sujidade",
+     1
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Audi A4 SE",
+     "sistema": "Sensor de pressão do servofreio e bomba ABS",
+     "sintoma": "Luz de travões · C11EC04 e C123EF0 · dados inválidos do ABS no motor",
+     "medicoes": "Pressão do travão nos dados salta 2, 1, 0, ~40 sem estabilizar (transcrição automática, confirmar)",
+     "causa": "Sensor de pressão do servofreio e bomba ABS",
+     "solucao": "Sensor novo (um código sai) e bomba recondicionada (293 £)",
+     "confirmado": "Luz de travões apaga",
+     "ok": true,
+     "canal": "Aki's Garage",
+     "video": "y0YvEvqjYd0",
+     "t": 768
+    },
+    {
+     "aparelho": "Mazda 3 2006",
+     "sistema": "Unidade hidráulica ABS",
+     "sintoma": "Pedal afunda a meio, sem códigos",
+     "medicoes": "2 das 8 válvulas não clicam · TE não bloqueia (transcrição automática, confirmar)",
+     "causa": "Válvula de saída TE presa aberta",
+     "solucao": "Unidade ABS (parte 2)",
+     "confirmado": "Teste de atuação",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "ver-6c1QUzg",
+     "t": 437
+    },
+    {
+     "aparelho": "Jaguar XJ8 L 1998 4.0 V8",
+     "sistema": "Sensor DE VR",
+     "sintoma": "Luzes estabilidade, tração e ABS · DE a 0",
+     "medicoes": "Sensor DE aberto · DD 1,2 kΩ · fio 0,5 Ω (transcrição automática, confirmar)",
+     "causa": "Bobina do sensor DE aberta",
+     "solucao": "Sensor novo",
+     "confirmado": "Sensor DD no chicote DE: chicote e módulo bons",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "FiS9c3voXbM",
+     "t": 433
+    },
+    {
+     "aparelho": "Nissan Maxima 2004",
+     "sistema": "Módulo ABS e CAN",
+     "sintoma": "Em andamento perde-se a comunicação (AC, conta-rotações)",
+     "medicoes": "CAN 2,5-3,5/2,5-1,5 V boas · U1000/U1001 ao ligar o ABS · linha K ~10 V (transcrição automática, confirmar)",
+     "causa": "Não encontrada (suspeita de pino)",
+     "solucao": "Nenhuma",
+     "confirmado": "Avaria desapareceu sozinha",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "OX6P3qEccaM",
+     "t": 1077
+    },
+    {
+     "aparelho": "Cadillac ATS 2015 2.0 turbo (~60 000 mi)",
+     "sistema": "Servofreio de vácuo com bomba de vácuo mecânica na ponta da árvore de cames",
+     "sintoma": "Pedal duro com o motor a trabalhar · 'Service brake assist' · C0299 (fuga grande de vácuo no servofreio)",
+     "medicoes": "Sem vácuo na mangueira do servofreio nem no tubo da bomba · MAP 6-7 psi absolutos (coletor com vácuo) · fusível 30 A e relé da bomba elétrica em falta · sem continuidade à massa no lado da carga (transcrição automática, confirmar)",
+     "causa": "Bomba de vácuo mecânica avariada",
+     "solucao": "Bomba nova (ref. 12654111 substituída por 12662773) · tempo de tabela 2 h",
+     "confirmado": "Não mostrado (diagnóstico)",
+     "ok": false,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "cNEdWUZklPY",
+     "t": 1329
+    },
+    {
+     "aparelho": "Ram 1500 2021 V8 (50 000 mi)",
+     "sistema": "Chicote do sensor DE",
+     "sintoma": "C0031 volta um dia depois de trocar o cubo · DE a 1490 mph",
+     "medicoes": "Pinos 8-9 no módulo: 0,3 Ω e ~3,4 kΩ · abanar 2,3 kΩ → 1 kΩ → 0 Ω · por troços 0 Ω e ~3 kΩ (transcrição automática, confirmar)",
+     "causa": "Fio verde/verde-escuro partido e corroído numa curva do chicote solto",
+     "solucao": "Emenda soldada e selada · chicote fixado",
+     "confirmado": "As duas rodas a 0 mph e a acompanhar",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "f3k3nV5817s",
+     "t": 767
+    }
+   ]
+  },
+  "6.3.3": {
+   "total": 50,
+   "causas": [
+    [
+     "sensor / atuador / bobina",
+     24
+    ],
+    [
+     "conector / cabo / chicote",
+     16
+    ],
+    [
+     "módulo / centralina",
+     5
+    ],
+    [
+     "pista / solda / mecânica da placa",
+     2
+    ],
+    [
+     "mecânica do motor / distribuição",
+     1
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Chevrolet Colorado 2006",
+     "sistema": "Sensor de roda DE digital magnetorresistivo (sinal em fio à parte)",
+     "sintoma": "Sem sinal DE depois de trocar o retentor do semieixo",
+     "medicoes": "Lado bom: 11,2 V alimentação e 1,8 V sinal (0 V com o sensor desligado) · lado mau: 11,3 V e 0,2 V sem onda · contorno com lâmpada LED: 1,23 V e o scanner mostra mph (transcrição automática, confirmar)",
+     "causa": "Sensor DE avariado",
+     "solucao": "Sensor novo",
+     "confirmado": "Teste de contorno prova chicote e módulo bons",
+     "ok": true,
+     "canal": "ScannerDanner",
+     "video": "UBNo_yg2gFI",
+     "t": 1236
+    },
+    {
+     "aparelho": "Chrysler 300 2003",
+     "sistema": "Sensor de roda DD digital (Hall segundo o Snap-on)",
+     "sintoma": "Luzes ABS e tração · códigos 12 e 13 (sensor DD)",
+     "medicoes": "DE bom: 10,67 V e sinal 1,6 V parado / onda 0,8-1,6 V · DD: 10,6 V e 1,6 V sem onda ao rodar · contorno à massa dá mph (transcrição automática, confirmar)",
+     "causa": "Sensor DD sem sinal · entreferro maior e sensor solto por ferrugem no cubo",
+     "solucao": "Limpar e apertar antes de trocar o sensor (~200 USD)",
+     "confirmado": "Contorno confirma cablagem · reparação final não mostrada",
+     "ok": true,
+     "canal": "ScannerDanner",
+     "video": "Sd-duZ2RCKA",
+     "t": 628
+    },
+    {
+     "aparelho": "Jeep Commander 2008",
+     "sistema": "Sensor de roda TE digital com sinal em corrente no fio de alimentação",
+     "sintoma": "C1020 circuito do sensor TE",
+     "medicoes": "Lado mau: 10,5 V e 0 V sem mudar · lado bom: alimentação 10,4-10,8 V a oscilar e outro fio 0 V · corrente 7 a 14 mA (10,02-10,3 V) (transcrição automática, confirmar)",
+     "causa": "Sensor TE avariado",
+     "solucao": "Sensor novo",
+     "confirmado": "Comparação com a roda TD boa",
+     "ok": true,
+     "canal": "ScannerDanner",
+     "video": "LKJWkAGMOfQ",
+     "t": 146
+    },
+    {
+     "aparelho": "Ram 2500 2017 diesel",
+     "sistema": "Sensor DD integrado no cubo (digital)",
+     "sintoma": "Corrente do circuito do sensor DD fora de gama uma semana após cubo novo",
+     "medicoes": "Lado bom: sinal 0,54-1,1 V · lado mau: 11,3 V e sinal 0,14 V a flutuar · ohm 40 Ω a 500 kΩ inconclusivo (transcrição automática, confirmar)",
+     "causa": "Sensor do cubo novo aberto (peça nova defeituosa)",
+     "solucao": "Cubo novo em garantia",
+     "confirmado": "Injeção com LED entre alimentação e sinal dá mph no scanner",
+     "ok": true,
+     "canal": "ScannerDanner",
+     "video": "L1R8vGHxMG8",
+     "t": 991
+    },
+    {
+     "aparelho": "Audi A4 SE",
+     "sistema": "Sensor de pressão do servofreio e bomba ABS",
+     "sintoma": "Luz de travões · C11EC04 e C123EF0 · dados inválidos do ABS no motor",
+     "medicoes": "Pressão do travão nos dados salta 2, 1, 0, ~40 sem estabilizar (transcrição automática, confirmar)",
+     "causa": "Sensor de pressão do servofreio e bomba ABS",
+     "solucao": "Sensor novo (um código sai) e bomba recondicionada (293 £)",
+     "confirmado": "Luz de travões apaga",
+     "ok": true,
+     "canal": "Aki's Garage",
+     "video": "y0YvEvqjYd0",
+     "t": 768
+    },
+    {
+     "aparelho": "Autocaravana Ford F53/F550 2006",
+     "sistema": "Sensor DE (ABS de 3 canais)",
+     "sintoma": "ABS a atuar abaixo de 10 mph depois de discos e pastilhas · módulo já trocado",
+     "medicoes": "Sinal DE ~100 mV contra ~500 mV DD · sensores 2,6 e 2,67 kΩ · massas ~3 Ω, sinais sem curto (transcrição automática, confirmar)",
+     "causa": "Sensor DE corroído com entreferro grande",
+     "solucao": "Sensor novo (recomendado os dois)",
+     "confirmado": "Endoscópio · módulo original igual",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "ii_xh6abwes",
+     "t": 1198
+    }
+   ]
+  },
+  "6.3.4": {
+   "total": 23,
+   "causas": [
+    [
+     "módulo / centralina",
+     9
+    ],
+    [
+     "conector / cabo / chicote",
+     5
+    ],
+    [
+     "sensor / atuador / bobina",
+     4
+    ],
+    [
+     "mecânica do motor / distribuição",
+     3
+    ],
+    [
+     "alimentação / bateria / carregador / massa",
+     1
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Volkswagen EuroVan 1999",
+     "sistema": "Ficha do módulo ABS (sensor TD)",
+     "sintoma": "Luz ABS · 00287 sensor TD aberto/curto a B+",
+     "medicoes": "Sensores 1,6 e 1,69 kΩ · pino 3 do módulo 1,4 MΩ à massa contra 5,8 MΩ nos outros sinais (transcrição automática, confirmar)",
+     "causa": "Água e verdete na ficha do módulo",
+     "solucao": "DeoxIT, silicone no vedante, proteção de plástico",
+     "confirmado": "Luz apaga e sem códigos",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "B35ouOnoH2o",
+     "t": 1705
+    },
+    {
+     "aparelho": "Toyota Prius 2010 (160 000 mi)",
+     "sistema": "Módulo ABS e fio do interruptor dos piscas de emergência",
+     "sintoma": "Piscas sempre ligados a variar com a velocidade · 4 códigos de sensores traseiros sem luz ABS",
+     "medicoes": "Fio do interruptor 10,3 V e 0 V ao premir · com o fio desligado do módulo, estável · lado do módulo 6-10 V a pulsar com a roda (transcrição automática, confirmar)",
+     "causa": "Curto interno no módulo ABS",
+     "solucao": "Módulo novo (> 2000 USD) · fio desligado como medida provisória",
+     "confirmado": "Códigos de roda não voltam com o fio desligado",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "lVLnW9VJemk",
+     "t": 1191
+    },
+    {
+     "aparelho": "Ram 1500 2016",
+     "sistema": "Sensor de pressão do cilindro mestre (interno à unidade hidráulica)",
+     "sintoma": "Luz motor e ABS · P0572 · C2249 · C2202",
+     "medicoes": "Pressão primária fixa em 218 bar (circuito aberto) · curso do pedal 4,5 → 1,5 V ok (transcrição automática, confirmar)",
+     "causa": "Unidade/módulo ABS avariados (os dois que havia)",
+     "solucao": "Unidade usada (parte 2) e inicialização",
+     "confirmado": "Ver partes 2 e 3",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "7sreBDCSBs8",
+     "t": 1013
+    },
+    {
+     "aparelho": "Ford Expedition 2009 (< 50 000 mi)",
+     "sistema": "Módulo ABS",
+     "sintoma": "Luzes travão/ABS/tração · B1342",
+     "medicoes": "Alimentações 60 A e massa boas com lâmpada de 5 A · atuação sem resposta (transcrição automática, confirmar)",
+     "causa": "Falha interna do módulo",
+     "solucao": "Módulo novo com PMI · sangria · linha em NiCopp",
+     "confirmado": "Teste de estrada sem avisos",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "d7TnOOuLqOk",
+     "t": 444
+    },
+    {
+     "aparelho": "Honda Ridgeline 2010",
+     "sistema": "Módulo VSA (ABS) e sensor de ângulo",
+     "sintoma": "Luz VSA a ~30 mph · código 134",
+     "medicoes": "Ângulo 0 centrado · alinhamento ok (transcrição automática, confirmar)",
+     "causa": "Módulo VSA segundo o fluxograma",
+     "solucao": "Módulo no concessionário",
+     "confirmado": "O código volta após reposições",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "CHjvS4uknpY",
+     "t": 628
+    },
+    {
+     "aparelho": "2015 Dodge Durango 3.6L",
+     "sistema": "ABS · arranque por botão",
+     "sintoma": "sem arranque · módulos a indicar ABS sem comunicação",
+     "medicoes": "Sem medições neste vídeo (diagnóstico na parte 1)",
+     "causa": "módulo ABS",
+     "solucao": "Módulo ABS substituído",
+     "confirmado": "Motor a trabalhar com rpm visíveis e sem luzes de avaria",
+     "ok": true,
+     "canal": "Maic Salazar Diagnostics",
+     "video": "yjILe86a3NM",
+     "t": 1491
+    }
+   ]
+  },
+  "6.4.1": {
+   "total": 61,
+   "causas": [
+    [
+     "conector / cabo / chicote",
+     13
+    ],
+    [
+     "pista / solda / mecânica da placa",
+     10
+    ],
+    [
+     "programação / software / codificação",
+     4
+    ],
+    [
+     "sensor / atuador / bobina",
+     4
+    ],
+    [
+     "condensador",
+     4
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Toyota Avalon 2004 V6 1MZ-FE",
+     "sistema": "Quadrante (combination meter) e multi-display com CPU · massa EB partilhada com a centralina",
+     "sintoma": "Painel e ecrã a piscar · relé da bomba aos cliques acima de ~1200 rpm · luz de avaria a piscar · ponteiro da temperatura instável · o carro cala · P2725",
+     "medicoes": "14,3 V com o alternador · 12,2 V sem ele e sem sintomas · osciloscópio na massa (fio castanho da IAC) contra o negativo da bateria: 2 V ao arrancar · coletor a 0 V (transcrição automática, confirmar)",
+     "causa": "Porca da massa EB no coletor de admissão solta",
+     "solucao": "Apertar com chave de 12 mm",
+     "confirmado": "Massa a 0 V no osciloscópio · sem cliques · P2725 apagado e luz de avaria apagada",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "KmdvM6uByio",
+     "t": 1091
+    },
+    {
+     "aparelho": "Toyota Avalon 2004 V6 1MZ-FE",
+     "sistema": "Ponteiro da temperatura (sensor de 1 fio lido pelo multi-display)",
+     "sintoma": "Depois de reparada a massa o ponteiro fica no fundo com o motor a 185 °F",
+     "medicoes": "Sensor 56 Ω e 5 V no sinal · caixa de décadas: 50-60 Ω → 1,1 V · 30 Ω → 0,6 V · 20 Ω → ~0,5 V · lâmpada de teste deixa o ponteiro errático (transcrição automática, confirmar)",
+     "causa": "Circuito de comando do ponteiro no multi-display danificado pela massa má (dedução do autor)",
+     "solucao": "⚠ Contorno aprovado pelo cliente: 75 Ω (2 × 150 Ω) em paralelo com o sensor",
+     "confirmado": "Em estrada 208 °F = 2.ª marca · o ponteiro nunca chega ao vermelho",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "SbWV1oAcZaA",
+     "t": 526
+    },
+    {
+     "aparelho": "Toyota Avalon 2002 V6 1MZ-FE (126 000 mi)",
+     "sistema": "Multi-display (quadrante com ecrã) · fusível do rádio",
+     "sintoma": "Bateria descarrega em 1-2 semanas",
+     "medicoes": "189-190 mA (normal 10-20 mA) · 226 mA depois de um ciclo de ignição · queda de 0,6 mV só no fusível do rádio · 17 mA sem esse fusível (transcrição automática, confirmar)",
+     "causa": "Multi-display não adormece depois de ligar a ignição (~200 mA)",
+     "solucao": "⚠ Contorno: fusível do rádio passa a ser alimentado pela linha de acessório (porta-fusível soldado à perna do fusível do isqueiro)",
+     "confirmado": "Consumo final 17 mA",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "bS6xak6Xmyo",
+     "t": 598
+    },
+    {
+     "aparelho": "Volkswagen Jetta 1997 TDI (AHU)",
+     "sistema": "Massa do quadrante (pino 5) via G15 → G132 no bloco",
+     "sintoma": "Com a chave ligada o conta-quilómetros desaparece e o relógio reinicia · conta-rotações morto",
+     "medicoes": "Pinos 5 e 14 sem massa com lâmpada ao positivo · ponte do pino 5 à massa repõe tudo · G15 má · lâmpada pequena acende forte com carga de 1 A (transcrição automática, confirmar)",
+     "causa": "Terminal cravado corroído no fio castanho/branco da massa G132 no bloco",
+     "solucao": "Olhal novo cravado e soldado",
+     "confirmado": "Prova com 4 A · quadrante OK",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "FzSVyM8aYjQ",
+     "t": 1733
+    },
+    {
+     "aparelho": "Ford F-150 1995 5.0",
+     "sistema": "Quadrante usado · luz de carga como excitação do alternador",
+     "sintoma": "Bateria a 8 V · sem arranque · luz de carga não acende desde a troca do quadrante",
+     "medicoes": "Lâmpada de teste do positivo ao fio de excitação: fraca com 9,8 V · arranca e carrega a 13,6 V (transcrição automática, confirmar)",
+     "causa": "Lâmpada de carga do quadrante usado sem contacto: o alternador não era excitado",
+     "solucao": "Reassentar a lâmpada no quadrante",
+     "confirmado": "Carrega · luz da bateria acende",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "buZLrgqXG5U",
+     "t": 219
+    },
+    {
+     "aparelho": "Oldsmobile Silhouette (ano não dito)",
+     "sistema": "Quadrante na bancada: velocímetro, voltímetro, parcial",
+     "sintoma": "Parcial salta números e fica ~10 % atrás · voltímetro marca 15 V com 13 V · velocímetro descalibrado",
+     "medicoes": "4000 impulsos/milha 0-5 V da centralina · 66 Hz → 63 mph · 88 Hz → 82 mph · a 132 Hz o parcial faz 9/10 em vez de 2 milhas/min (transcrição automática, confirmar)",
+     "causa": "Engrenagem preta rachada e engrenagem intermédia mal engrenada no parcial · agulhas descalibradas",
+     "solucao": "Plástico fundido e furo alargado · elástico a puxar o veio · agulhas reposicionadas",
+     "confirmado": "Bancada: 60 e 80 mph certos e voltímetro a 13 V · estrada: +3 % contra o GPS",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "xBCv2IIXirQ",
+     "t": 622
+    }
+   ]
+  },
+  "6.4.2": {
+   "total": 187,
+   "causas": [
+    [
+     "módulo / centralina",
+     44
+    ],
+    [
+     "conector / cabo / chicote",
+     40
+    ],
+    [
+     "pista / solda / mecânica da placa",
+     23
+    ],
+    [
+     "programação / software / codificação",
+     18
+    ],
+    [
+     "sensor / atuador / bobina",
+     16
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Saturn SW1 (wagon) · 1998 · quase 300 000 mi (480 000 km)",
+     "sistema": "Interruptor do fecho central (porta do condutor) e relés de fechos",
+     "sintoma": "Bateria descarrega se o carro fica parado mais de uns dias · ruído do motor do fecho",
+     "medicoes": "Queda de 0,6 mV no fusível IP BAT de 30 A (cerca de 0,3 A) · retirar os fusíveis de corpo e de fechos leva a 0 A · interruptor a meio faz o consumo desaparecer",
+     "causa": "Interruptor do fecho central preso numa posição (peça de plástico com mola partida) a alimentar os relés",
+     "solucao": "Usar o botão do passageiro na posição do condutor e trocar o interruptor",
+     "confirmado": "Consumo final cerca de 0,1 A (relógio) e fechos a funcionar",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "AQhJecNUhNg",
+     "t": 825
+    },
+    {
+     "aparelho": "Chevrolet Trailblazer · 2005",
+     "sistema": "Módulo de lógica do motor do limpa-vidros (relés e sensor de repouso)",
+     "sintoma": "Limpa-vidros ficam em baixa velocidade com o interruptor em zero · alta e lavador funcionam",
+     "medicoes": "Resistências do interruptor iguais ao esquema (off infinito · intermitentes 1 k a 10 k · baixa 390 Ω · lavagem 0 Ω) · módulo antigo a 0 V ou 12 V constantes em baixa",
+     "causa": "Módulo de lógica do motor (remanufaturado) com relés presos e sensor de posição a falhar",
+     "solucao": "Módulo AC Delco original novo",
+     "confirmado": "Todos os modos funcionam e não ficam ligados",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "IZtlq9iTpIw",
+     "t": 1304
+    },
+    {
+     "aparelho": "Mercedes-Benz C240 · 2001",
+     "sistema": "Módulo de telefone (fusível 40) e SAM traseira",
+     "sintoma": "Bateria descarrega durante a noite · quadrante não adormece ao bloquear o carro",
+     "medicoes": "1,3 A com a pinça no cabo de massa e 12,3 V externos · queda no fusível 1 de 125 A de 0,4 mV · caixa interior com 2,7 mV (assento e telefone) · bateria própria aceitava só 5 A em vez de cerca de 40 A",
+     "causa": "Módulo de telefone na bagageira a impedir o quadrante de adormecer",
+     "solucao": "Deixar o módulo de telefone desligado e trocar a bateria",
+     "confirmado": "Consumo cai a 0 A e o quadrante adormece",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "GaR56pBFP7E",
+     "t": 2569
+    },
+    {
+     "aparelho": "Chevrolet Malibu · 2011",
+     "sistema": "BCM (fusível de 2 A de sensor de ignição)",
+     "sintoma": "Sem arranque intermitente",
+     "medicoes": "Dado ignição/acessório off na posição acessório · sem 12 V no fio castanho (BCM X4 pino C8) · fusível de 2 A descontínuo · 0,03 A de consumo do circuito",
+     "causa": "Fusível de 2 A do BCM partido",
+     "solucao": "Fusível novo (interruptor de ignição trocado e reposto o original)",
+     "confirmado": "Dado ativo na posição acessório e arranque normal",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "cv3p6HDBk8o",
+     "t": 777
+    },
+    {
+     "aparelho": "Honda Accord · 1999 · V6 · 280 000 mi (450 000 km)",
+     "sistema": "Relé principal PGM-FI",
+     "sintoma": "Arranca sem pegar · luz verde do imobilizador não acende",
+     "medicoes": "Bobina com tensão · injetores sem tensão · fusível 1 e fio de comando do relé com tensão · massa de comando boa",
+     "causa": "Soldaduras rachadas na placa do relé PGM-FI",
+     "solucao": "Reflow das soldaduras do relé com ferro a 400 °C",
+     "confirmado": "Luz verde acende · injetores e bobina com tensão · motor arranca",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "2Ztr8Abxrfc",
+     "t": 252
+    },
+    {
+     "aparelho": "Lincoln MKC · (ano não dito)",
+     "sistema": "Módulo transceptor de rádio (RTM, comando à distância) e redes CAN",
+     "sintoma": "Consumo parasita 4,8-5 A · as 4 redes não adormecem · código U2100 no RTM",
+     "medicoes": "Osciloscópio de 4 canais: redes sempre ativas · gateway desligado: 0,7 A · com o fusível 32 (RTM) fora todas dormem em ~10 s · RTM desligado: 52 mA e depois ~9-10 mA",
+     "causa": "Módulo RTM avariado mantém as redes acordadas (U2100 sem limpar)",
+     "solucao": "RTM novo (também faz TPMS) e programação com scanner",
+     "confirmado": "Com RTM novo as redes dormem (MS-CAN primeiro, HS-CAN 3 por último) · 12 mA após ~25 min",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "SetizTTEC-0",
+     "t": 1355
+    }
+   ]
+  },
+  "6.4.3": {
+   "total": 4,
+   "causas": [
+    [
+     "líquido / corrosão / sujidade",
+     1
+    ],
+    [
+     "fusível / proteção",
+     1
+    ],
+    [
+     "programação / software / codificação",
+     1
+    ],
+    [
+     "conector / cabo / chicote",
+     1
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Land Rover Discovery · 2018 · 22 000 mi (35 000 km)",
+     "sistema": "Amplificador de áudio (fusível de 40 A link 16R na caixa traseira)",
+     "sintoma": "Rádio sem volume e módulo do amplificador sem comunicação",
+     "medicoes": "Amplificador cinzento na topologia · link de 40 A em falta na caixa traseira",
+     "causa": "Fusível de 40 A em falta (alguém tirou)",
+     "solucao": "Fusível temporário",
+     "confirmado": "Amplificador volta online sem códigos",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "GqKYszMd-Fk",
+     "t": 1310
+    },
+    {
+     "aparelho": "Lincoln MKS · 2013 · 3.7 V6 · 98 000 mi (157 000 km)",
+     "sistema": "BCM (configuração dos módulos)",
+     "sintoma": "Depois de o concessionário tentar 3 BCM usados: luzes de ABS e airbag acesas · piscas rápidos · U3002 · U2300 64 · P160A",
+     "medicoes": "BCM sem códigos · 13,55 V no carregador e 13,25 V mais à frente (cabos do carregador) · 13,5 V no DLC depois de mudar a pinça",
+     "causa": "Configuração corrompida do BCM depois das tentativas de troca",
+     "solucao": "Reconfiguração do BCM com dados as-built do site de serviço Ford",
+     "confirmado": "Luzes de airbag e ABS apagam e piscas deixam de ser rápidos",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "k71N5gckQrM",
+     "t": 1308
+    },
+    {
+     "aparelho": "BMW 328Ci cabrio (E93) · 2007",
+     "sistema": "Módulo da capota (alimentação 30g) e caixa de fusíveis",
+     "sintoma": "Capota não fecha nem abre e fica imobilizada, vidros e mala bloqueados, sem códigos",
+     "medicoes": "Terminal 30g do módulo da capota a 0 V · fusível F12 de 7,5 A queimado em vez de 20 A · 27 de 88 fusíveis com valor errado",
+     "causa": "Fusível F12 queimado e de calibre errado (outra oficina mexeu na caixa) · antes: lingueta do sensor de Hall torta e pino de centragem desalinhado",
+     "solucao": "Fusível F12 de 20 A, caixa de fusíveis reposta ao original, lingueta endireitada no torno e pino alinhado com ferramenta BMW 54103",
+     "confirmado": "Capota fecha e trava, vidros e mala funcionam, teste na estrada",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "pS5aDCE0sR8",
+     "t": 504
+    },
+    {
+     "aparelho": "Ford Focus · 2017 · carro inundado",
+     "sistema": "Sync (APIM) e módulos de áudio · fusível 67 da BCM",
+     "sintoma": "Rádio, ecrã e botões sem funcionar · APIM, FCIM e FCDIM offline · só o leitor de CD online",
+     "medicoes": "Fusível 67 de 7,5 A fundido · lâmpada de teste forte acesa (curto à massa) · apaga ao desligar C2280E pino 6 e depois C237 pino 15 · ecrã volta ao desligar o conector do módulo",
+     "causa": "Curto à massa num módulo com água/corrosão (linha de água visível)",
+     "solucao": "Módulo em curto desligado (reparação não mostrada)",
+     "confirmado": "Não confirmado: ecrã voltou ao desligar o módulo, fusível não trocado",
+     "ok": false,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "ZC4e4XAXLOM",
+     "t": 878
+    }
+   ]
+  },
+  "6.4.4": {
+   "total": 64,
+   "causas": [
+    [
+     "conector / cabo / chicote",
+     28
+    ],
+    [
+     "sensor / atuador / bobina",
+     6
+    ],
+    [
+     "fusível / proteção",
+     6
+    ],
+    [
+     "alimentação / bateria / carregador / massa",
+     4
+    ],
+    [
+     "pista / solda / mecânica da placa",
+     4
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Triumph GT6 · 1967",
+     "sistema": "Reparação anterior mal feita · ficha do farol direito (massa no pino errado)",
+     "sintoma": "Farol direito sem médios nem máximos · luz fraca com o indicador de máximos a variar",
+     "medicoes": "Sealed beam novo em bancada: 4 Ω, 5 Ω e 3 Ω entre pinos (a maior passa pelos dois filamentos) · ficha antiga com a massa no pino do meio",
+     "causa": "Ficha do farol refeita e crimpada com os fios trocados (massa no terminal do meio) e sealed beam antigo montado ao contrário",
+     "solucao": "Pinos extraídos com ferramenta de dentista e reordenados (massa, médios, máximos) · sealed beam novo",
+     "confirmado": "Médios e máximos funcionam com luz forte",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "pCud3aR9hGc",
+     "t": 782
+    },
+    {
+     "aparelho": "Jeep Patriot · 2011",
+     "sistema": "Massa de módulo · G104 (massa dianteira corroída, vários fios)",
+     "sintoma": "Modo de emergência (não passa de 10 mi/h) · cinco códigos no PCM (aquecedor da sonda, A/C, came banco 1, válvula de coletor)",
+     "medicoes": "Esquema de distribuição de massa: sonda, cames, A/C e válvula de coletor partilham a massa G104 sob o farol direito · inspeção visual: fio partido e fios finos soltos do olhal",
+     "causa": "Fios de massa corroídos e soltos do olhal G104 (uma massa já contornada só no farol)",
+     "solucao": "Todos os fios limpos com DeoxIT, soldados em dois olhais (três do outro lado) com termorretrátil e massa dielétrica",
+     "confirmado": "Luzes a funcionar e BCM sem códigos de faróis (teste de estrada não mostrado) · ABS com códigos fora do tema",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "D5uxypVWGzk",
+     "t": 195
+    },
+    {
+     "aparelho": "Audi TT 3.2 V6 · 2008",
+     "sistema": "Fio partido · motor do obturador do farol de xénon",
+     "sintoma": "Máximo do farol esquerdo não acende · códigos do motor do refletor",
+     "medicoes": "Pinça: motor direito 0,6 A e esquerdo 0 A · massas castanhas com lâmpada de teste OK · resistência pinos 11-14: infinita no esquerdo e cerca de 20 ohm no direito",
+     "causa": "Dois fios (preto/branco e roxo/preto) soltos da placa do motor dentro do farol",
+     "solucao": "Fios soldados com folga",
+     "confirmado": "Resistência 20 ohm · máximo e médio funcionam · sem códigos",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "tBcdXGlA4k8",
+     "t": 717
+    },
+    {
+     "aparelho": "Jaguar XJS V12 descapotável · 1990",
+     "sistema": "Reparação anterior mal feita · fio de alarme aftermarket emendado com fita",
+     "sintoma": "Luzes de presença sempre acesas (~4 A)",
+     "medicoes": "Esquema: positivo pelo interruptor para todas as luzes sem relés · sobre um fio um corte aftermarket com fita e corrente de ~4 A",
+     "causa": "Fio de origem desconhecida (provável alarme aftermarket) emendado no circuito das luzes de presença",
+     "solucao": "Fio cortado com consentimento do dono",
+     "confirmado": "Luzes apagam e o interruptor normal funciona",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "RIVa-oz_l6s",
+     "t": 1214
+    },
+    {
+     "aparelho": "Dodge Ram · 2012",
+     "sistema": "Ficha/terminal (alargado) · farol esquerdo (HID)",
+     "sintoma": "Médios e máximos do lado esquerdo sem funcionar · nevoeiro esquerdo sem luz",
+     "medicoes": "Na ficha testada (a errada) 0,18 V no fio de médios e na massa e fio de máximos sempre a ~11,9 V · depois de reparar a massa deixa de dar 0,18 V e passa a 0 V",
+     "causa": "Terminais alargados com plástico derretido na ficha do farol (esquema mostrava só uma ficha, havia duas)",
+     "solucao": "Terminais fechados e ficha reposta · nevoeiro só precisava de lâmpada",
+     "confirmado": "Médios e máximos comutam com o interruptor",
+     "ok": true,
+     "canal": "ScannerDanner",
+     "video": "cLvg1aec16M",
+     "t": 1391
+    },
+    {
+     "aparelho": "Chevrolet Silverado 1500 · 2014",
+     "sistema": "Fusível / caixa de fusíveis · alimentação do BCM (luzes)",
+     "sintoma": "Sem pisca e luz de stop direitos · B395104 (circuito aberto) · BCM e caixa já trocados",
+     "medicoes": "Lâmpada de teste de massa: um de três fusíveis sem tensão do lado de saída (F45 de 15 A) · lâmpada de 5 A no lugar: luzes fracas · disjuntor de 20 A: cerca de 4 A com travão e menos de 1 A com presença",
+     "causa": "Fusível F45 de 15 A do BCM fundido (luzes LED pós-venda antigas)",
+     "solucao": "Fusível novo de 15 A · BCM original pode ser reposto",
+     "confirmado": "Luzes de travão e presença a funcionar e pisca sem mensagens",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "Emdd3MRwjaE",
+     "t": 314
+    }
+   ]
+  },
+  "6.5.1": {
+   "total": 42,
+   "causas": [
+    [
+     "sensor / atuador / bobina",
+     6
+    ],
+    [
+     "conector / cabo / chicote",
+     6
+    ],
+    [
+     "módulo / centralina",
+     5
+    ],
+    [
+     "mecânica do motor / distribuição",
+     4
+    ],
+    [
+     "pista / solda / mecânica da placa",
+     4
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Lexus ES 300 1994 · 3.0 V6 1MZ · A541E · ~180 000 mi",
+     "sistema": "Caixa automática",
+     "sintoma": "Só anda em marcha-atrás · D · 2 e L como neutro · intermitente · só código de sonda lambda",
+     "medicoes": "Óleo preto · solenoides 1 e 2 com bossa no osciloscópio · ~1 A cada, ~2 A os dois (transcrição automática, confirmar)",
+     "causa": "Óleo velho e válvula ou esfera de retenção a colar (não provado)",
+     "solucao": "Rotação alta em D para soltar e troca de óleo por drenagem (~4 qt saídos · 3,5 qt postos)",
+     "confirmado": "Ensaio a mudar bem · autor admite que pode voltar",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "1DwC_gJLIB0",
+     "t": 1731
+    },
+    {
+     "aparelho": "Toyota Corolla 2009 · ~190 000 mi",
+     "sistema": "Caixa automática / solenoide de mudança S2",
+     "sintoma": "Rotação alta na autoestrada · não passa para sobremarcha · P0977",
+     "medicoes": "S2 2,4 kΩ com a ficha desligada (6 kΩ ligada · 5,4 kΩ no cárter) · S1 12,2 Ω · especificação 11-15 Ω · lâmpada acende ao comandar S2 (transcrição automática, confirmar)",
+     "causa": "Solenoide S2 aberto por dentro",
+     "solucao": "S2 OEM novo (11,7 Ω montado)",
+     "confirmado": "Teste ativo com clique · 60 mph a ~2000 rpm em top · sem códigos",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "LATGQcUkOcc",
+     "t": 473
+    },
+    {
+     "aparelho": "Nissan Rogue 2010 · AWD · CVT remanufaturada",
+     "sistema": "CVT / TCM (reposição depois da troca)",
+     "sintoma": "Depois da troca engrena mas mal anda · não subiria rampas",
+     "medicoes": "Temperatura ATF (contagem) 52 · valores de calibração antigos (transcrição automática, confirmar)",
+     "causa": "Falta de reposição do TCM",
+     "solucao": "Apagar a degradação do óleo e a EEPROM do TCM (pattern B) com scanner Launch",
+     "confirmado": "Valores a zero · rampa de ~8 % · 60 mph a ~2000 rpm",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "boLUDoq6GNI",
+     "t": 1661
+    },
+    {
+     "aparelho": "Subaru Outback 2013 · CVT · ~110 000 mi",
+     "sistema": "TCM / sensor de velocidade secundário",
+     "sintoma": "Modo de emergência · quase não anda · P2750 no TCM e P0700 no ECM · sensor, corpo de válvulas e caixa já trocados",
+     "medicoes": "Secundário 0 rpm no scanner e no osciloscópio · sem 5 V com o sensor desligado · sinal à massa 4,2 a 4,4 kΩ bom e 470 kΩ a saltar ao mexer na ficha (transcrição automática, confirmar)",
+     "causa": "Terminal fêmea alargado na ficha do TCM (fio de sinal do secundário aberto)",
+     "solucao": "Mola do terminal fechada sem esmagar · depois 4 qt de fluido CVT",
+     "confirmado": "Sai do modo de emergência · teste de estrada bom (Pt 2)",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "iCVofgtl8HU",
+     "t": 1043
+    },
+    {
+     "aparelho": "Chevrolet Cobalt 2010",
+     "sistema": "TCM / solenoide de mudança 1-2",
+     "sintoma": "Falta a 1.ª · arranca em 2.ª · P0974 (circuito alto) · luz do motor",
+     "medicoes": "Ficha desligada: lâmpada acende e apaga com o comando · bias ≈2,5 V · ligado: 4,4 a 4,7 A em impulsos e comando só desce a ≈4 V · 2-3 bom 0,53 A (transcrição automática, confirmar)",
+     "causa": "Solenoide 1-2 ou fio interno em curto · óleo na ficha",
+     "solucao": "Reparação interna à caixa (não feita no vídeo)",
+     "confirmado": "Medição com pinça de corrente",
+     "ok": true,
+     "canal": "ScannerDanner",
+     "video": "Sr7woeza8to",
+     "t": 1540
+    },
+    {
+     "aparelho": "Volkswagen Jetta 2012",
+     "sistema": "TCM / alimentação",
+     "sintoma": "Não sai de P · U0101 · CAN distorcida",
+     "medicoes": "Rede 61,7 Ω com e sem TCM (≈1 Ω de diferença) · 0 V nos pinos 27 e 28 (transcrição automática, confirmar)",
+     "causa": "Fusível do TCM colocado no lugar ao lado (SC29 em vez de SC30)",
+     "solucao": "Fusível no sítio certo",
+     "confirmado": "Comunica · CAN normal · sai de P",
+     "ok": true,
+     "canal": "ScannerDanner",
+     "video": "GPQ8EKtvM_g",
+     "t": 421
+    }
+   ]
+  },
+  "6.5.2": {
+   "total": 131,
+   "causas": [
+    [
+     "mecânica do motor / distribuição",
+     33
+    ],
+    [
+     "sensor / atuador / bobina",
+     29
+    ],
+    [
+     "conector / cabo / chicote",
+     24
+    ],
+    [
+     "líquido / corrosão / sujidade",
+     14
+    ],
+    [
+     "pista / solda / mecânica da placa",
+     8
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Chevrolet Malibu 2011",
+     "sistema": "acelerador eletrónico / TPS duplo",
+     "sintoma": "Potência reduzida intermitente, pior a frio, P2135",
+     "medicoes": "Ruído nos dois TPS a cerca de 30 % de abertura, corpo a zumbir, ralenti a 2 % com corpo novo, motor consome cerca de 0,25 A a 12 V",
+     "causa": "Corpo de borboleta (motor ou pistas TPS, causa exata não encontrada na desmontagem)",
+     "solucao": "Corpo de borboleta novo AC Delco",
+     "confirmado": "Cliente sem falhas alguns dias depois",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "amrS9F5ydoQ",
+     "t": 410
+    },
+    {
+     "aparelho": "Chevrolet 3500 2004 8.1",
+     "sistema": "acelerador eletrónico",
+     "sintoma": "Depois de trocar a bateria arranca e cala",
+     "medicoes": "Ângulo 17,3 % a 640 rpm (desejado 16 %) → 9 % depois de limpar",
+     "causa": "Borboleta suja e valor aprendido perdido com a bateria",
+     "solucao": "Limpar a borboleta",
+     "confirmado": "Ângulo 8 a 9 % a 640 rpm",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "2gR7SJ0uDZQ",
+     "t": 618
+    },
+    {
+     "aparelho": "Buick LaCrosse 2005 3800 V6",
+     "sistema": "acelerador eletrónico / sonda lambda",
+     "sintoma": "Arranca e cala a quente, hesitação, códigos do aquecedor da sonda B1S1 e P0128",
+     "medicoes": "TPS 19 % com chave ligada, 8 % ao arrancar, 13 % para segurar 700 rpm, aquecedor da sonda em aberto (infinito)",
+     "causa": "Borboleta suja e aquecedor da sonda queimado",
+     "solucao": "Sonda nova (16,7 ohm no aquecedor) e limpeza da borboleta",
+     "confirmado": "TPS 3 a 6 %, correções voltam a cerca de zero, sem códigos",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "uboSWAWXeBk",
+     "t": 623
+    },
+    {
+     "aparelho": "Dodge 2005/2006 4.7 (com cabo)",
+     "sistema": "IAC PWM 2 fios",
+     "sintoma": "Cala ao parar e ao virar o volante (mais código do aquecedor da sonda traseira)",
+     "medicoes": "IAC 52 % e 635 mA sem cargas, só +2 % (661 mA) com todas e rotação a cair para 590-600",
+     "causa": "Borboleta suja: IAC no limite da compensação",
+     "solucao": "Limpar a borboleta",
+     "confirmado": "IAC 25 % sem cargas e 43 % com todas (531 mA)",
+     "ok": true,
+     "canal": "ScannerDanner",
+     "video": "F2gi5hRV3kg",
+     "t": 750
+    },
+    {
+     "aparelho": "Chevrolet Trailblazer 2005 4.2",
+     "sistema": "acelerador eletrónico",
+     "sintoma": "Luz de avaria a cada cerca de 90 milhas, P0106 (MAP)",
+     "medicoes": "MAP 98 kPa com motor parado, 1,24 V em ralenti, ângulo 20-22 % a 600-620 rpm",
+     "causa": "Borboleta suja: centralina abre mais e o MAP previsto não bate",
+     "solucao": "Limpar a borboleta com pano",
+     "confirmado": "Ângulo 5 a 6 %, MAP igual, acompanhamento",
+     "ok": true,
+     "canal": "ScannerDanner",
+     "video": "4C075DS2Ud4",
+     "t": 1130
+    },
+    {
+     "aparelho": "Pontiac Torrent 2006",
+     "sistema": "acelerador eletrónico",
+     "sintoma": "Arranca e cala (mais códigos de EGR, mistura pobre e EVAP)",
+     "medicoes": "Ângulo 14-15 % em ralenti quente sem cargas",
+     "causa": "Borboleta suja (os códigos eram outros problemas: EGR, servofreio)",
+     "solucao": "Limpar a borboleta",
+     "confirmado": "Ângulo 2 a 3 %, deixou de calar",
+     "ok": true,
+     "canal": "ScannerDanner",
+     "video": "zIZCbn7aaME",
+     "t": 826
+    }
+   ]
+  },
+  "6.5.3": {
+   "total": 34,
+   "causas": [
+    [
+     "sensor / atuador / bobina",
+     7
+    ],
+    [
+     "arrefecimento / ventoinha",
+     7
+    ],
+    [
+     "módulo / centralina",
+     6
+    ],
+    [
+     "mecânica do motor / distribuição",
+     5
+    ],
+    [
+     "pista / solda / mecânica da placa",
+     4
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Chevrolet Tahoe 2005 (173 000 mi), clima automático",
+     "sistema": "Processador de controlo do motor do ventilador (PWM, 3 fios)",
+     "sintoma": "Ventilador sempre no máximo, mesmo com a chave fora",
+     "medicoes": "Comando 5,5 V desligado · 5,2 V baixa · ~1,5 V alta · PWM ~40 Hz de 5 % a 78 % · motor ~18 A (transcrição automática, confirmar)",
+     "causa": "Módulo do ventilador avariado",
+     "solucao": "Módulo novo (Standard Motor Products), pinos passados para a ficha original",
+     "confirmado": "Ventilador desliga quando deve",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "gv7xeB8YBAA",
+     "t": 450
+    },
+    {
+     "aparelho": "Chevrolet Silverado 1500 HD 2003",
+     "sistema": "Processador de controlo do motor do ventilador (PWM)",
+     "sintoma": "Ventilador intermitente e depois sempre ligado",
+     "medicoes": "Alimentação 13,8 V · massa 0,08 V · comando 5,9 V desligado e PWM 6,4 % a 78 % (passos 58·43·32·25·19·12·6 %) (transcrição automática, confirmar)",
+     "causa": "Processador do ventilador avariado (não reparável)",
+     "solucao": "Processador AC Delco emendado com solda e termorretrátil",
+     "confirmado": "Velocidades OK · motor a 13,5 A",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "YazidEw9VMs",
+     "t": 1348
+    },
+    {
+     "aparelho": "Chrysler Town & Country 2001",
+     "sistema": "Módulo de potência do ventilador da frente (PWM, lado da massa)",
+     "sintoma": "Ventilador da frente parado (o de trás funciona)",
+     "medicoes": "Alimentação e massa boas · comando PWM 2 a 12 V · 27 % a 90 % de ciclo · motor roda com massa direta a ~25 A · bateria a 10,7 V (transcrição automática, confirmar)",
+     "causa": "Módulo de potência do ventilador",
+     "solucao": "Módulo novo (recomendado também o motor)",
+     "confirmado": "Ver parte 2",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "Q-pFz7Tx5w4",
+     "t": 814
+    },
+    {
+     "aparelho": "Volvo S60 2.5T 2007",
+     "sistema": "Motor do ventilador (módulo de estado sólido com 2 fios analógicos ao CCM)",
+     "sintoma": "Ventilador parado · CCM 00A1 sinal do ventilador alto",
+     "medicoes": "Alimentação e massa boas · fios de comando com 'lixo' 0 a 2,6 V · motor 0 A e sem continuidade · continuidade volta ao mexer nas escovas · sistema bom: 9,1 V parado · 6,8 V e 1 V na velocidade 1 (transcrição automática, confirmar)",
+     "causa": "Motor do ventilador (escovas)",
+     "solucao": "Motor novo",
+     "confirmado": "Ventilador e sinais normais",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "xX3qrdBEn-I",
+     "t": 744
+    },
+    {
+     "aparelho": "Honda CR-V 2015 (R134a, TXV)",
+     "sistema": "Motor do ventilador (transístor de potência do lado da massa)",
+     "sintoma": "AC 'não arrefece' · ventilador em alta quase parado",
+     "medicoes": "Pressão de repouso ~83 psi a 80-85 °F · compressor em ciclos curtos · 12,1 V e 0,14 V no motor · até 26 A e quase 2 V na massa · motor novo 16 A de média e 0,7 V na massa (transcrição automática, confirmar)",
+     "causa": "Motor do ventilador a consumir de mais",
+     "solucao": "Motor novo NAPA",
+     "confirmado": "Velocidades e ar frio",
+     "ok": true,
+     "canal": "ScannerDanner",
+     "video": "5PmFBWVc6pk",
+     "t": 796
+    },
+    {
+     "aparelho": "GMC Yukon Denali (ano não dito)",
+     "sistema": "Módulo PWM do ventilador (lado da massa)",
+     "sintoma": "Ventilador totalmente inoperante",
+     "medicoes": "Botões ativos no scanner · bidirecional não liga · 11,3-11,6 V nos dois fios do motor · módulo 11,5 V e ~0 V · comando PWM varia · a funcionar: massa do motor desce até 0,24 V na alta (transcrição automática, confirmar)",
+     "causa": "Módulo do ventilador com falha interna intermitente",
+     "solucao": "Trocar o módulo (indicado)",
+     "confirmado": "Voltou a funcionar ao desligar e ligar a ficha",
+     "ok": true,
+     "canal": "ScannerDanner",
+     "video": "8NXjUlDwZs0",
+     "t": 1044
+    }
+   ]
+  },
+  "6.5.4": {
+   "total": 43,
+   "causas": [
+    [
+     "conector / cabo / chicote",
+     14
+    ],
+    [
+     "módulo / centralina",
+     12
+    ],
+    [
+     "pista / solda / mecânica da placa",
+     5
+    ],
+    [
+     "líquido / corrosão / sujidade",
+     2
+    ],
+    [
+     "programação / software / codificação",
+     2
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Jeep Grand Cherokee 2005 V8 (150 000 mi)",
+     "sistema": "Pré-tensor do cinto do condutor (ficha amarela debaixo do banco)",
+     "sintoma": "Luz de airbag · código de circuito aberto do pré-tensor do condutor",
+     "medicoes": "Scanner: condutor quase 6 Ω contra ~2,5 Ω esperado · 7,8 Ω com a ficha desligada · 2,7 Ω depois de limpar (transcrição automática, confirmar)",
+     "causa": "Pinos da ficha oxidados",
+     "solucao": "Desoxidante na ficha",
+     "confirmado": "Valor estável abaixo de 3 Ω a mexer · sem códigos",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "B-qOSt-vxJ4",
+     "t": 60
+    },
+    {
+     "aparelho": "Ford Explorer 2012 V6",
+     "sistema": "Pré-tensor da fivela do condutor (RCM)",
+     "sintoma": "Luz de airbag · B1212 circuito de disparo aberto · já trocados pigtail · fivela · banco",
+     "medicoes": "Scanner: 3,3 Ω contra 2,3/2,6/2,3 Ω nos outros · 65 Ω (máximo) com C311 desligada · baixa a 2,5 Ω ao mexer na C211 (transcrição automática, confirmar)",
+     "causa": "Resistência na ficha intermédia C211 (corrosão/fretting)",
+     "solucao": "DeoxIT na C211",
+     "confirmado": "2,55 Ω · varrimento sem códigos",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "JHvvohNsulM",
+     "t": 455
+    },
+    {
+     "aparelho": "Chevrolet Silverado Classic 2007 5.3 V8 4x4 (53 000 mi)",
+     "sistema": "SDM · airbag do condutor fase 2",
+     "sintoma": "Luz e 'service airbag' · B0044 permanente",
+     "medicoes": "Fase boa ~2,4 V e má ~0,4 V no lado alto em back-probe · gama do circuito 1,3-4,8 Ω (AllData) · fios ~0,4 Ω com as duas pontas desligadas (transcrição automática, confirmar)",
+     "causa": "Mau contacto nos terminais da ficha do SDM debaixo do banco",
+     "solucao": "Mexer na ficha e apertar o terminal",
+     "confirmado": "Testes de código previstos no manual voltaram a dar B0042 e aberto",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "XuXEnTg8kWQ",
+     "t": 2229
+    },
+    {
+     "aparelho": "Saturn Astra",
+     "sistema": "Módulo do airbag (ficha de encaixe)",
+     "sintoma": "5 códigos: 4 circuitos frontais com resistência baixa + indicador do cinto",
+     "medicoes": "Scanner ~0,1 Ω nos 4 circuitos (transcrição automática, confirmar)",
+     "causa": "Ficha do módulo mal encaixada: barras de curto a tocar",
+     "solucao": "Encaixar a ficha",
+     "confirmado": "Luz apagada · 0 códigos",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "1N89eTHrNBM",
+     "t": 1021
+    },
+    {
+     "aparelho": "Suzuki Equator 2011 (gémeo Nissan Frontier)",
+     "sistema": "Mola de relógio · botões do cruzeiro (escada de resistências)",
+     "sintoma": "Cruzeiro morto P1564 · buzina também",
+     "medicoes": "Sinal 4,98 V sem mudar com os botões · massa 4,8 mV · falha numa posição do volante (transcrição automática, confirmar)",
+     "causa": "Mola de relógio gasta",
+     "solucao": "Mola de relógio de origem com SAS transferido · calibração do SAS",
+     "confirmado": "Cruzeiro e buzina a funcionar · códigos de airbag e VDC apagados",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "ehhL5nWDpsk",
+     "t": 474
+    },
+    {
+     "aparelho": "Chevrolet Silverado 2500 HD 2009",
+     "sistema": "SDM · caixa de fusíveis do motor",
+     "sintoma": "Luz e service airbag há anos · sem comunicação · scanner diz SIR não equipado",
+     "medicoes": "Fusível 45 com tensão só de um lado · fusível de 15 A queimado · terminais corroídos",
+     "causa": "Corrosão na caixa de fusíveis (fusível e terminal destruídos)",
+     "solucao": "Provisório com outro terminal · recomendado substituir a caixa",
+     "confirmado": "Comunica e luz apagada",
+     "ok": true,
+     "canal": "ScannerDanner",
+     "video": "EzHMaJqB80c",
+     "t": 248
+    }
+   ]
+  },
+  "6.5.5": {
+   "total": 27,
+   "causas": [
+    [
+     "conector / cabo / chicote",
+     6
+    ],
+    [
+     "fusível / proteção",
+     4
+    ],
+    [
+     "módulo / centralina",
+     3
+    ],
+    [
+     "programação / software / codificação",
+     2
+    ],
+    [
+     "pista / solda / mecânica da placa",
+     2
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Jeep Wrangler · 2012 · 197 000 mi (317 000 km)",
+     "sistema": "CAN interior IHS (TIPM · quadrante · rádio)",
+     "sintoma": "Limpa-vidros disparam sozinhos · quadrante acende tudo · conta-rotações cai",
+     "medicoes": "Códigos de comunicação perdida com rádio quadrante HVAC coluna e sensor de ângulo · fusível M12 (30 A) alimenta só rádio e amplificador",
+     "causa": "Rádio a perturbar a CAN IHS (por exclusão · sem osciloscópio)",
+     "solucao": "Fusível M12 retirado até instalar rádio novo",
+     "confirmado": "No dia seguinte tudo bem · limpa-vidros normais",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "CA2O8FD7geI",
+     "t": 617
+    },
+    {
+     "aparelho": "Chevrolet Traverse 2016",
+     "sistema": "Painel de instrumentos · ecrã do conta-quilómetros e PRNDL",
+     "sintoma": "Ecrã em branco, retroiluminação e ponteiros a funcionar",
+     "medicoes": "Consumo 320 mA para 140 mA com B+ · 380 mA com run · 12 V no indutor do ecrã",
+     "causa": "Junta de soldadura fendida nas resistências do circuito do ecrã",
+     "solucao": "Refluxo das juntas e módulo do ecrã soldado de novo",
+     "confirmado": "Ecrã voltou a acender na bancada",
+     "ok": true,
+     "canal": "Keyworks ECU Repair",
+     "video": "2_QJGui5glE",
+     "t": 718
+    },
+    {
+     "aparelho": "Cadillac XLR · 2009 · Northstar 4.6 V8",
+     "sistema": "Cruise adaptativo (DSCC) e amplificador Bose na rede Class 2",
+     "sintoma": "Cruise convencional e adaptativo não engatam · altifalantes dos bancos sem som",
+     "medicoes": "Entradas de cruise no BCM boas (set 3,2 V · gap 1,0 e 1,8 V · cancelar 2,86 V) · DSCC alerta sonoro não pronto · com amplificador ligado passa a pronto",
+     "causa": "Rádio de mercado contornou o amplificador Bose original e o cruise inibe-se sem ele",
+     "solucao": "Amplificador religado para prova · instalação correta com kit Metra (interface de acesso) prevista",
+     "confirmado": "Cruise e ecrã no pára-brisas funcionam com o amplificador ligado",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "t61ZYrFdIfE",
+     "t": 762
+    },
+    {
+     "aparelho": "Ford Focus 2008-2010",
+     "sistema": "Quadro de instrumentos · ecrã LCD",
+     "sintoma": "Ecrã vermelho e sem números",
+     "medicoes": "Tensão do ecrã original lida na etiqueta: 14,13 V (legenda automática, por confirmar) · intervalo exigido 14 a 14,30 V",
+     "causa": "Ecrã LCD avariado",
+     "solucao": "Ecrã substituído e filtro de luz do ecrã antigo reaproveitado",
+     "confirmado": "Ecrã funciona ao ligar o quadro no carro",
+     "ok": true,
+     "canal": "ElectrónicaCar",
+     "video": "vOQKqqaVO1k",
+     "t": 7
+    },
+    {
+     "aparelho": "Land Rover Discovery · 2018",
+     "sistema": "TCU (telemática) e caixa de fusíveis traseira",
+     "sintoma": "Não arranca de forma intermitente · TCU offline · SOS funcionalidade limitada · sem volume",
+     "medicoes": "Fusível do amplificador (40 A) em falta na posição 16, estava na 15 · bateria auxiliar do TCU 3,0 V (manual pede > 3,3 V) · célula nova 3,6 V",
+     "causa": "Fusível fora de sítio (som) · bateria auxiliar do TCU fraca (suspeita para o arranque)",
+     "solucao": "Fusível mudado para a posição 16 · tentativa de soldar a célula original",
+     "confirmado": "Não confirmado: o carro voltou a não arrancar com o TCU offline",
+     "ok": false,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "oRKhKq4BBQY",
+     "t": 1216
+    },
+    {
+     "aparelho": "Mercedes-Benz (quadro ~2000-2003)",
+     "sistema": "Quadro de instrumentos · ecrã",
+     "sintoma": "Ecrã quase sem iluminação e sem funcionar",
+     "medicoes": "Alimentação a 11,7 V · consumo 0,25 A (normal)",
+     "causa": "Ficha flexível do ecrã com patilhas partidas por manuseamento do cliente",
+     "solucao": "Ecrã novo a pagar pelo cliente (recusado)",
+     "confirmado": "Não confirmado: o cliente não aceitou reparar",
+     "ok": false,
+     "canal": "ElectrónicaCar",
+     "video": "3s7shrWlgj0",
+     "t": 603
+    }
+   ]
+  },
+  "6.5.6": {
+   "total": 6,
+   "causas": [
+    [
+     "programação / software / codificação",
+     2
+    ],
+    [
+     "condensador",
+     1
+    ],
+    [
+     "módulo / centralina",
+     1
+    ],
+    [
+     "sensor / atuador / bobina",
+     1
+    ],
+    [
+     "mecânica do motor / distribuição",
+     1
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Jeep Wrangler Liberty e Dodge Nitro 3.8",
+     "sistema": "PCM Chrysler · chip driver de lado alto do controlo do alternador (pino 19)",
+     "sintoma": "Sem carga da bateria",
+     "medicoes": "Lâmpada de teste sem luz com ativação a 50 % · entrada lógica do chip com sinal · saída sem sinal · depois cerca de 14 V na saída",
+     "causa": "Chip driver de saídas de lado alto avariado",
+     "solucao": "Chip substituído com ar quente dirigido e pré-aquecimento",
+     "confirmado": "Lâmpada e osciloscópio a mostrar o controlo do campo do alternador a funcionar",
+     "ok": true,
+     "canal": "Keyworks ECU Repair",
+     "video": "dgBZTtq2KDU",
+     "t": 50
+    },
+    {
+     "aparelho": "SsangYong (modelo não indicado)",
+     "sistema": "Módulo de pré-aquecimento das velas · driver de saída (matriz darlington de 7 canais)",
+     "sintoma": "Não ativa o relé de pré-aquecimento",
+     "medicoes": "Alimentação de 12 V com díodo, resistência de 100 ohm e regulador 78xx em bom estado · integrado do driver carbonizado · fora da placa uma saída não respondia",
+     "causa": "Circuito integrado driver queimado (a troca do condensador feita antes não resolvia)",
+     "solucao": "Integrado do mesmo código em encapsulamento DIP soldado à mão",
+     "confirmado": "Teste na bancada das saídas com LED",
+     "ok": true,
+     "canal": "MALLMATRONIC AUTOMOTRIZ",
+     "video": "RoANP2Ute8U",
+     "t": 281
+    },
+    {
+     "aparelho": "Ford F-250 7.3 Power Stroke · 1996",
+     "sistema": "Velas de incandescência (aquecedores)",
+     "sintoma": "Só arranca a frio com éter · códigos sem relação com as velas",
+     "medicoes": "Resistência por vela na ficha: 146-195 kohm · MΩ · abertas (3,5,6,8) · 0,7 Ω nas boas · nova da Ford 0,8 Ω · depois da troca 0,8-0,9 Ω",
+     "causa": "6 de 8 velas abertas, velas aftermarket recentes defeituosas",
+     "solucao": "8 velas Ford/OEM novas, binário 14 lb-pé (~19 N·m)",
+     "confirmado": "Todas as velas medem 0,8-0,9 Ω · arranca bem a frio",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "MZEfdnYBNiM",
+     "t": 330
+    },
+    {
+     "aparelho": "Volkswagen Golf 6",
+     "sistema": "ECU MED17.5.5 · chip Bosch 30651 (injeção)",
+     "sintoma": "Não comunica no diagnóstico e o motor não arranca",
+     "medicoes": "Cerca de 1 A na bancada, 4x o normal · chip a aquecer · curto de 0,009 V",
+     "causa": "Chip de injeção em curto",
+     "solucao": "Chip retirado com pré-aquecimento a 250 °C e a encomendar",
+     "confirmado": "Não confirmado: depois de retirar o chip já não havia curto mas o chip novo não foi montado no vídeo",
+     "ok": false,
+     "canal": "Autodiag OBD",
+     "video": "6prfzdUqTP4",
+     "t": 359
+    },
+    {
+     "aparelho": "Volkswagen Jetta TDI · 2005",
+     "sistema": "Correlação cambota/came",
+     "sintoma": "Não arranca após troca de motor (motor 1.9 TDI de um Jetta 2006 num de 2005) · P0341 (desempenho do CMP) e glow plugs abertos · sensor de came e cablagem já trocados",
+     "medicoes": "Osciloscópio: sinais do CMP no sensor e no PCM (pino 28) idênticos 0-5 V · cambota com 2 entalhes de sincronismo por rotação · pulsos do came longe dos entalhes quando comparado com forma de onda boa de outro Jetta · mover o came muda entre P3008 e P0341 sem arranque · pressão de baixa 15-20 PSI",
+     "causa": "Retentor traseiro (com anel magnético lido pelo sensor de cambota) montado sem a ferramenta de sincronismo: fase da cambota errada",
+     "solucao": "Refazer o retentor traseiro com a ferramenta (retirar a caixa)",
+     "confirmado": "Não confirmado: o vídeo termina com a causa encontrada",
+     "ok": false,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "sDBjxG_BjM8",
+     "t": 1794
+    }
+   ]
+  },
+  "6.6.1": {
+   "total": 46,
+   "causas": [
+    [
+     "módulo / centralina",
+     19
+    ],
+    [
+     "sensor / atuador / bobina",
+     9
+    ],
+    [
+     "programação / software / codificação",
+     3
+    ],
+    [
+     "líquido / corrosão / sujidade",
+     3
+    ],
+    [
+     "conector / cabo / chicote",
+     2
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Mini Cooper R56 2010 · 1.6 gasolina",
+     "sistema": "FRM (módulo da zona dos pés) · MCU 9S12XEQ384 (acesso BDM) · D-flash",
+     "sintoma": "Faróis sempre acesos · piscas, quatro piscas e vidros parados · FRM sem comunicação ('comunicação impossível') · buzina funciona",
+     "medicoes": "Bateria 12,3 V (transcrição automática, confirmar)",
+     "causa": "Dados do FRM corrompidos",
+     "solucao": "Leitura da D-flash com cópia de segurança e reparação dos dados por BDM",
+     "confirmado": "Piscas, vidros e faróis normais · novo varrimento sem erros (só um do AC)",
+     "ok": true,
+     "canal": "Aki's Garage",
+     "video": "YV30cyRlT9E",
+     "t": 238
+    },
+    {
+     "aparelho": "Peugeot 207 Ano não dito",
+     "sistema": "BSI · EEPROM 24C128 + flash",
+     "sintoma": "BSI novo de concessionário montado e 'codificado' por terceiros · o carro não arrancava",
+     "medicoes": "Flash igual à do original · EEPROM muito diferente, com zonas a 00 e a FF",
+     "causa": "Segundo o autor, só parte dos dados tinha sido escrita no BSI novo",
+     "solucao": "dados transferidos para módulo igual · passos não registados (imobilizador)",
+     "confirmado": "O carro arranca com o BSI novo",
+     "ok": true,
+     "canal": "Aki's Garage",
+     "video": "Ztwy4glQFaQ",
+     "t": 629
+    },
+    {
+     "aparelho": "Ford Ranger Ano não dito",
+     "sistema": "BCM (o mesmo do Focus) · leitura da D-flash por boot (cabo MC9S12)",
+     "sintoma": "Farol baixo de um lado não acende, muitas vezes depois de montar lâmpadas LED ou de outra potência · U1000 e U3000",
+     "medicoes": "Sem medições · cablagem dada como boa antes de abrir",
+     "causa": "Ficheiro do BCM corrompido / saída bloqueada pelo módulo",
+     "solucao": "Ler a D-flash, guardar, corrigir o ficheiro e regravar",
+     "confirmado": "O autor dá o BCM como reparado · teste no carro não mostrado",
+     "ok": true,
+     "canal": "Moser – Reparo em Módulos",
+     "video": "so4V40p3_ok",
+     "t": 140
+    },
+    {
+     "aparelho": "Chevrolet Celta 2009 · imobilizador Opel 2R",
+     "sistema": "Imobilizador Opel 2R + centralina (a centralina só fala com o imobilizador, sem linha K própria)",
+     "sintoma": "Imobilizador avariado · centralina sem comunicação com o scanner",
+     "medicoes": "A centralina precisa também de massa na carcaça para comunicar",
+     "causa": "Imobilizador avariado · a tentativa de o ler com programador corrompeu-o e pôs o processador em curto",
+     "solucao": "Imobilizador novo programado com o scanner no carro · passos não registados (imobilizador)",
+     "confirmado": "Luz da injeção fica acesa fixa (não pisca) com a ignição ligada",
+     "ok": true,
+     "canal": "Ferrão Chaveiro",
+     "video": "hA-IrVmzqX0",
+     "t": 140
+    },
+    {
+     "aparelho": "Honda CB 600 2013 (mota)",
+     "sistema": "Módulo do motor (EEPROM 93A66 (?), lida com pinça) e antena do imobilizador",
+     "sintoma": "Mota não liberta o arranque com uma chave que perdeu a programação",
+     "medicoes": "Osciloscópio nos dois fios de comunicação da antena: pacotes pergunta-resposta ao ligar a ignição",
+     "causa": "Chave sem programação (antena boa)",
+     "solucao": "Chave nova programada · passos não registados (imobilizador)",
+     "confirmado": "A bomba de combustível arranca ao ligar a ignição com a chave nova",
+     "ok": true,
+     "canal": "Chiptronic",
+     "video": "arNjtdf4WxI",
+     "t": 1197
+    },
+    {
+     "aparelho": "Chevrolet Onix 2017",
+     "sistema": "BCM com o imobilizador",
+     "sintoma": "Chave cópia não funcionava",
+     "medicoes": "Sem medições",
+     "causa": "Transponder inadequado · um transponder não dedicado pode corromper o ficheiro da BCM",
+     "solucao": "Programação de chaves pela tomada de diagnóstico · passos não registados (imobilizador)",
+     "confirmado": "As duas chaves e o telecomando funcionam",
+     "ok": true,
+     "canal": "Chiptronic",
+     "video": "MijNo2U69_Q",
+     "t": 38
+    }
+   ]
+  },
+  "6.6.2": {
+   "total": 56,
+   "causas": [
+    [
+     "módulo / centralina",
+     17
+    ],
+    [
+     "sensor / atuador / bobina",
+     9
+    ],
+    [
+     "programação / software / codificação",
+     5
+    ],
+    [
+     "líquido / corrosão / sujidade",
+     4
+    ],
+    [
+     "conector / cabo / chicote",
+     2
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Fiat Strada 2021",
+     "sistema": "BCM · imobilizador CAN com gateway",
+     "sintoma": "Roda mas não pega · muitas luzes acesas no quadro · cadeado aceso",
+     "medicoes": "Sem comunicação pela ficha OBD2 até ligar o cabo de gateway",
+     "causa": "Chave perdida ou sem sistema de chave válido",
+     "solucao": "Chave nova adaptada com o cabo de gateway ligado",
+     "confirmado": "Carro deu partida e a luz do imobilizador apagou",
+     "ok": true,
+     "canal": "Thiago Leal - DiagMódulos",
+     "video": "Y97eumadGwA",
+     "t": 326
+    },
+    {
+     "aparelho": "Citroën C3 2023-2024",
+     "sistema": "BCM integrado com o quadro (Magneti Marelli)",
+     "sintoma": "Sem chave válida",
+     "medicoes": "IM608 e KM100 sem comunicação com o BCM",
+     "causa": "Chave em falta",
+     "solucao": "Adaptação com Lexia e Diagbox com código confidencial do concessionário",
+     "confirmado": "Carro arranca com a chave e o telecomando funciona",
+     "ok": true,
+     "canal": "Thiago Leal - DiagMódulos",
+     "video": "Zoga3jUfzu4",
+     "t": 206
+    },
+    {
+     "aparelho": "Mercedes-Benz ML W164",
+     "sistema": "Chave eletrónica · bobinas do transponder",
+     "sintoma": "Ficha de ignição não roda com nenhuma das duas chaves e o leitor não deteta o transponder",
+     "medicoes": "Bobina 39,8 Ω a 1,47 kΩ e depois megaohms ao mexer (legenda automática, por confirmar) · interruptor de ignição já testado e bom",
+     "causa": "Bobinas das duas chaves com defeito (e uma placa mal encaixada na caixa)",
+     "solucao": "Bobinas trocadas com solda de baixo ponto de fusão e sem ar quente · placa reencaixada",
+     "confirmado": "Chaves lidas, ignição roda e comando funciona (t=627 a 807)",
+     "ok": true,
+     "canal": "Autodiag OBD",
+     "video": "A5sXT-w7owk",
+     "t": 170
+    },
+    {
+     "aparelho": "Ford Fiesta · 2002-2012",
+     "sistema": "Imobilizador · chave com chip T32 (4D60) (?)",
+     "sintoma": "A ferramenta deu mensagem de erro duas vezes ao adicionar uma chave",
+     "medicoes": "Luz do imobilizador apagou e o contador de chaves passou de 3 para 4 (t=144 a t=165)",
+     "causa": "Mensagem de erro enganadora: a chave tinha sido aceite",
+     "solucao": "Nenhuma: verificar o desfecho antes de repetir",
+     "confirmado": "Contador de chaves passou a 4 e o carro arrancou (t=144)",
+     "ok": true,
+     "canal": "ferrao-chaveiro",
+     "video": "3T1eIRYiwq0",
+     "t": 84
+    },
+    {
+     "aparelho": "Volkswagen Combi, Santana, Gol",
+     "sistema": "Chave de ignição mecânica · lâmina gasta",
+     "sintoma": "Chave muito gasta a escapar do cilindro da ignição",
+     "medicoes": "Copiar diretamente a chave gasta reproduz o desgaste (t=2)",
+     "causa": "Desgaste da chave",
+     "solucao": "Nova lâmina feita com outra chave do mesmo modelo como referência (passos omitidos) · pesada, ajustada com lima",
+     "confirmado": "Testada na viatura e rodou bem (t=229 a t=300)",
+     "ok": true,
+     "canal": "ferrao-chaveiro",
+     "video": "0mOK2p_gV04",
+     "t": 2
+    },
+    {
+     "aparelho": "Chevrolet Spark (chave telecomando GM com transponder ID46)",
+     "sistema": "Placa da chave · bobine da antena do transponder",
+     "sintoma": "Chave deixou de funcionar depois de ter sido passada para uma carcaça nova",
+     "medicoes": "Leitor não detetava o chip ID46 · frequência do telecomando sem leitura (o testador de frequência estava avariado, com um segundo testador deu 314 MHz nos três botões)",
+     "causa": "Bobine da antena do transponder em falta na placa",
+     "solucao": "Bobine SMD de uma chave usada soldada no sítio (solda sem chumbo)",
+     "confirmado": "O leitor voltou a detetar o ID46 e a frequência deu 314 MHz",
+     "ok": true,
+     "canal": "Keyworks ECU Repair",
+     "video": "F4p6lO66zB0",
+     "t": 195
+    }
+   ]
+  },
+  "6.6.3": {
+   "total": 101,
+   "causas": [
+    [
+     "módulo / centralina",
+     22
+    ],
+    [
+     "programação / software / codificação",
+     13
+    ],
+    [
+     "sensor / atuador / bobina",
+     11
+    ],
+    [
+     "condensador",
+     10
+    ],
+    [
+     "MOSFET / transístor",
+     9
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Nissan Xterra 2008",
+     "sistema": "ECM motor",
+     "sintoma": "sem comunicação · não pega (parte 1 fora deste vídeo)",
+     "medicoes": "CAN saudável ao osciloscópio · 5 V 12 V 3,3 V presentes · dados em direto a reagir ao simular temperatura",
+     "causa": "substituído regulador de tensão · um díodo · mais um componente (transcrição automática ambígua, confirmar)",
+     "solucao": "Não indicada (componentes da alimentação substituídos)",
+     "confirmado": "Scanner a comunicar e a ler dados em direto",
+     "ok": true,
+     "canal": "Maic Salazar Diagnostics",
+     "video": "-ShEKpp32zw",
+     "t": 45
+    },
+    {
+     "aparelho": "RAM 2500 5.9 diesel 2006",
+     "sistema": "ECM (CMA49B transcrição automática, confirmar)",
+     "sintoma": "cablagem roída por rato · queima fusível ao arrancar · sem arranque e sem comunicação",
+     "medicoes": "1,5 A no limite da fonte com ignição · curto 0,15 Ω (transcrição automática, confirmar)",
+     "causa": "drivers de injetor em curto · regulador substituído (legenda ambígua)",
+     "solucao": "substituição dos componentes em curto · depois de comunicar vai trocar todos os drivers de injetor e condensadores",
+     "confirmado": "consumo 0,6 A · 5 V de referência · VIN lido igual ao papel · fluxo de dados normal",
+     "ok": true,
+     "canal": "Maic Salazar Diagnostics",
+     "video": "5stUwQ6IeK0",
+     "t": 76
+    },
+    {
+     "aparelho": "Mercedes-Benz C240 2002",
+     "sistema": "Centralina motor (ME)",
+     "sintoma": "Sem arranque (parte 3 de uma reparação)",
+     "medicoes": "Sem pontos quentes na placa com ignição desligada · 7 A com ignição · motor arrancou sem códigos",
+     "causa": "Reparação à centralina (detalhe não mostrado nesta parte · condensadores substituídos segundo o vídeo)",
+     "solucao": "Reparação da centralina concluída (método não detalhado)",
+     "confirmado": "Motor a funcionar sem códigos e teste de condução 25 min sem avarias",
+     "ok": true,
+     "canal": "Maic Salazar Diagnostics",
+     "video": "Dtqp8PpSvLQ",
+     "t": 1617
+    },
+    {
+     "aparelho": "Renault Sandero",
+     "sistema": "UCH (unidade de habitáculo) · memória ST 9540",
+     "sintoma": "Sem comunicação por diagnóstico no carro",
+     "medicoes": "Sem medições",
+     "causa": "Impossível adaptar a chave no carro",
+     "solucao": "UCH retirada e chave feita à bancada, memória dessoldada e soldada de novo",
+     "confirmado": "Chip testado e carro funciona",
+     "ok": true,
+     "canal": "Thiago Leal - DiagMódulos",
+     "video": "U-rVIw18De0",
+     "t": 2
+    },
+    {
+     "aparelho": "Chevrolet Silverado 2004 6.6 LLY",
+     "sistema": "FICM",
+     "sintoma": "Sem arranque · P2146 · falhas de controlo cilindros 1 4 6 7",
+     "medicoes": "Cablagem já verificada pelo cliente · sem fios danificados",
+     "causa": "Placa danificada por reparação anterior (condensadores mal substituídos e furos sem estanho)",
+     "solucao": "Limpeza da placa · condensadores novos · proteção de 4 camadas",
+     "confirmado": "Teste em bancada: sem códigos · ambos os bancos a disparar · cerca de 1 h a funcionar",
+     "ok": true,
+     "canal": "Maic Salazar Diagnostics",
+     "video": "L_ffGZVUSDA",
+     "t": 66
+    },
+    {
+     "aparelho": "Ford F-150 Lightning 2004",
+     "sistema": "Centralina do motor (PCM)",
+     "sintoma": "Roda muito e não pega · sem comunicação e sem rotações no quadro",
+     "medicoes": "Simulador: sinal chega ao microprocessador com boa amplitude mas o motor não dispara · quilometragem visível no quadro",
+     "causa": "Duas pernas da memória flash dessoldadas · microprocessador de substituição não comunicou",
+     "solucao": "Ressoldar as pernas da memória flash",
+     "confirmado": "Centralina funciona a 400 rpm no simulador · scanner lê o VIN e a calibração mais recente · teste de duas horas",
+     "ok": true,
+     "canal": "Maic Salazar Diagnostics",
+     "video": "QUGGrwFq25I",
+     "t": 418
+    }
+   ]
+  },
+  "6.7.1": {
+   "total": 32,
+   "causas": [
+    [
+     "sensor / atuador / bobina",
+     11
+    ],
+    [
+     "programação / software / codificação",
+     8
+    ],
+    [
+     "módulo / centralina",
+     8
+    ],
+    [
+     "mecânica do motor / distribuição",
+     3
+    ],
+    [
+     "pista / solda / mecânica da placa",
+     1
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Mini Cooper R56 · 2010 · 1.6",
+     "sistema": "Códigos (full scan) · sem comunicação com o módulo FRM",
+     "sintoma": "Faróis sempre ligados · piscas e vidros sem funcionar",
+     "medicoes": "S0114 comunicação impossível com o FRM · outros módulos com erro de mensagem do FRM · bateria 12,3 V",
+     "causa": "Software do módulo FRM corrompido",
+     "solucao": "FRM retirado e software reparado em bancada",
+     "confirmado": "Piscas · vidros e faróis normais · novo scan sem falhas",
+     "ok": true,
+     "canal": "Aki's Garage",
+     "video": "YV30cyRlT9E",
+     "t": 238
+    },
+    {
+     "aparelho": "Toyota Prius · 2016",
+     "sistema": "Códigos · sem comunicação com módulo de ocupante (airbag)",
+     "sintoma": "Luz de airbag acesa depois de reparação de chapa",
+     "medicoes": "Código B1765 (calibração do ponto zero do sensor de ocupante incompleta) · scanners Varus, Autel e Launch sem módulo OCS (no comm) · alimentação e massa com lâmpada de teste OK · CAN H 2,5-3,5 V e CAN L 2,5-1,5 V · ao desligar o módulo gravou perda de comunicação",
+     "causa": "Scanner de pós-venda não via o módulo OCS · calibração do sensor de ocupante em falta",
+     "solucao": "Calibração feita com o software OEM Toyota",
+     "confirmado": "Códigos apagados, luz de airbag apagada e banco do passageiro reconhece peso",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "FEhcAHlPMZQ",
+     "t": 198
+    },
+    {
+     "aparelho": "Chevrolet Malibu · 2020",
+     "sistema": "Programação de módulo · BCM com calibração errada",
+     "sintoma": "Luzes de travão e piscas traseiros sem funcionar",
+     "medicoes": "BCM com 29 códigos, vários de LIN perdida com módulos que o carro base não tem · comando bidirecional: driver dá 2,6 V sem carga e não muda · calibração 13532704 não reconhecida",
+     "causa": "BCM com calibração errada para o equipamento",
+     "solucao": "Reprogramado por VIN com SPS2, sem peças",
+     "confirmado": "Luzes funcionam e varrimento final sem códigos",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "5y4p50B-9mk",
+     "t": 620
+    },
+    {
+     "aparelho": "Chevrolet Suburban · 2010",
+     "sistema": "Reaprendizagem/calibração · ALC trim set do módulo de suspensão",
+     "sintoma": "Código de calibração C0558 do módulo da suspensão (dados não programados) que não apaga",
+     "medicoes": "Módulo velho: PID de tensão 16,1 V contra 14,5 V reais e posições a 0,6 e 1,0 V · módulo novo: 11,8 V e posições 2,5 / 1,5 / 2,1 / 1,3 V · depois da programação online o C0558 continuou guardado, sem luz no painel",
+     "causa": "Módulo da suspensão (ESCM) avariado e calibração por fazer",
+     "solucao": "Módulo OEM novo, programação online (SPS 2) e ALC trim set no Tech 2 (emulador)",
+     "confirmado": "Teste passou e sem DTC",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "xHuZQF2_Do0",
+     "t": 1112
+    },
+    {
+     "aparelho": "Chevrolet Volt · 2012 · 90 000 mi",
+     "sistema": "Freeze frame · isolamento da bateria de alta tensão",
+     "sintoma": "Bateria HV não carrega · P0AA6 e P1FFF",
+     "medicoes": "Freeze frame: resistência de isolamento 225 kΩ (mínimo 325 kΩ) · em tempo real o teste passa com 3000 kΩ · nível do líquido de refrigeração certo e nada no bujão de drenagem · reset de motivos de abertura dos contactores sem efeito",
+     "causa": "Falha de isolamento intermitente sem causa física encontrada · P1FFF só sai com reprogramação",
+     "solucao": "Módulos HPCM2 e BECM reprogramados (SPS2 com J2534)",
+     "confirmado": "Scanner sem códigos · carro anda e carrega da tomada · Não confirmado a longo prazo",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "2Deq-ukpttM",
+     "t": 295
+    },
+    {
+     "aparelho": "Nissan Rogue · 2010 · CVT",
+     "sistema": "Reaprendizagem · calibração do TCM após troca de caixa",
+     "sintoma": "Caixa nova anda mal e sem força em subida",
+     "medicoes": "Sem códigos no motor e na caixa · PID do sensor hidráulico primário a 0 · scanner Launch · função de apagar calibração do TCM (padrão B com fluido a 52 °C) executada duas vezes · valores de calibração a zero",
+     "causa": "Calibração do TCM por repor após troca da caixa",
+     "solucao": "Reposição da calibração do TCM com scanner pós-venda e contador de degradação do fluido",
+     "confirmado": "Conduz como novo em rampa de 8 % e cruzeiro",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "boLUDoq6GNI",
+     "t": 2422
+    }
+   ]
+  },
+  "6.7.2": {
+   "total": 20,
+   "causas": [
+    [
+     "sensor / atuador / bobina",
+     5
+    ],
+    [
+     "módulo / centralina",
+     5
+    ],
+    [
+     "conector / cabo / chicote",
+     3
+    ],
+    [
+     "condensador",
+     1
+    ],
+    [
+     "líquido / corrosão / sujidade",
+     1
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Volkswagen Jetta · Siemens Simos 12.2",
+     "sistema": "Comando dos injetores (simulação em bancada)",
+     "sintoma": "Pega com falhas e corta ao subir a rotação",
+     "medicoes": "Osciloscópio: picos de acionamento sem tempo de injeção com carga genérica · com carga real chega a ~5000 rpm e picos de 65 V (transcrição automática, confirmar)",
+     "causa": "Carga de injetor genérica no simulador (centralina boa)",
+     "solucao": "Selecionar a carga real do injetor do sistema",
+     "confirmado": "Simulação sem falhas",
+     "ok": true,
+     "canal": "Chiptronic",
+     "video": "yZR-hTuKgeQ",
+     "t": 130
+    },
+    {
+     "aparelho": "Moto Honda · PGM-FI",
+     "sistema": "Atuador de ralenti (simulação em bancada)",
+     "sintoma": "Luz de avaria a piscar código 29 durante a simulação",
+     "medicoes": "Resistência de 100 Ω entre pinos 20-21 e outra entre 31-32 (transcrição automática, confirmar)",
+     "causa": "Atuador de ralenti ausente na bancada",
+     "solucao": "Resistências no lugar do atuador · roda 12-3 no gerador · pino 29 (embraiagem) à massa",
+     "confirmado": "Injeção e ignição visíveis no osciloscópio",
+     "ok": true,
+     "canal": "Rogério Leite",
+     "video": "_tWr6GA27Cc",
+     "t": 650
+    },
+    {
+     "aparelho": "MOPAR (motor de bancada) · ignição com balastro",
+     "sistema": "Módulo de ignição de 4 pinos e bobina",
+     "sintoma": "Montagem para fazer disparar a bobina fora do carro",
+     "medicoes": "Balastro 1,9 Ω · positivo da bobina 4,3 V e negativo 1,2 V com chave · sem massa no módulo o negativo sobe à tensão da bateria (transcrição automática, confirmar)",
+     "causa": "Não é avaria (montagem de bancada)",
+     "solucao": "Quatro fios · disparo pondo massa no pino de comando com lâmpada de teste",
+     "confirmado": "Bobina disparou na bancada",
+     "ok": true,
+     "canal": "ScannerDanner",
+     "video": "1hWiqXFb-XM",
+     "t": 402
+    },
+    {
+     "aparelho": "Chevrolet Corvette 2005 6.0L",
+     "sistema": "PCM E40 (TPS2 e APP2)",
+     "sintoma": "valores estranhos do TPS2 e do pedal",
+     "medicoes": "bancada: leituras iguais ao simulador (1,41 V · 1,43 V) · fio aberto dá quedas",
+     "causa": "centralina sem falha na bancada · a causa na viatura aponta para circuito aberto (transcrição automática, confirmar)",
+     "solucao": "verificar alimentações e massas e a cablagem na viatura",
+     "confirmado": "leitura do scanner igual à tensão injetada",
+     "ok": true,
+     "canal": "Maic Salazar Diagnostics",
+     "video": "v7fn1UjuqMo",
+     "t": 1760
+    },
+    {
+     "aparelho": "Dodge RAM 3500 2004 5.9 automática",
+     "sistema": "Centralina (CM A48 na legenda, transcrição automática, confirmar)",
+     "sintoma": "Não passa de 1600 rpm · P2121 P2122",
+     "medicoes": "5 V 4,949 V · 3,27 V injetado lido 3,33 V · sinal acompanhado sem quedas",
+     "causa": "Centralina sem avaria na bancada · pedal errado ou cablagem como hipótese",
+     "solucao": "Não indicada no vídeo",
+     "confirmado": "Não confirmado",
+     "ok": false,
+     "canal": "Maic Salazar Diagnostics",
+     "video": "NA3DtINNDhg",
+     "t": 469
+    },
+    {
+     "aparelho": "Ford Cargo (motor Cummins) · Bosch EDC7C1",
+     "sistema": "Injetores de alta tensão (bancada)",
+     "sintoma": "Teste de pulsar a centralina só com fonte, bobinas de injetor e gerador de rotação/fase",
+     "medicoes": "Fonte a 26 V com limite de 600 mA · clique de carga do amplificador ao alimentar · gerador até 3000 rpm (transcrição automática, confirmar)",
+     "causa": "Não é avaria (procedimento)",
+     "solucao": "Pulsar com rotação e fase reais e medir cada injetor no osciloscópio",
+     "confirmado": "Disparos e retornos de alta tensão nos seis injetores",
+     "ok": true,
+     "canal": "Chiptronic",
+     "video": "zOnVuUujHOc",
+     "t": 958
+    }
+   ]
+  },
+  "6.7.3": {
+   "total": 8,
+   "causas": [
+    [
+     "módulo / centralina",
+     4
+    ],
+    [
+     "programação / software / codificação",
+     1
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Mini Cooper R56 2010 · 1.6 gasolina",
+     "sistema": "FRM (módulo da zona dos pés) · MCU 9S12XEQ384 (acesso BDM) · D-flash",
+     "sintoma": "Faróis sempre acesos · piscas, quatro piscas e vidros parados · FRM sem comunicação ('comunicação impossível') · buzina funciona",
+     "medicoes": "Bateria 12,3 V (transcrição automática, confirmar)",
+     "causa": "Dados do FRM corrompidos",
+     "solucao": "Leitura da D-flash com cópia de segurança e reparação dos dados por BDM",
+     "confirmado": "Piscas, vidros e faróis normais · novo varrimento sem erros (só um do AC)",
+     "ok": true,
+     "canal": "Aki's Garage",
+     "video": "YV30cyRlT9E",
+     "t": 238
+    },
+    {
+     "aparelho": "Ford Ranger Ano não dito",
+     "sistema": "BCM (o mesmo do Focus) · leitura da D-flash por boot (cabo MC9S12)",
+     "sintoma": "Farol baixo de um lado não acende, muitas vezes depois de montar lâmpadas LED ou de outra potência · U1000 e U3000",
+     "medicoes": "Sem medições · cablagem dada como boa antes de abrir",
+     "causa": "Ficheiro do BCM corrompido / saída bloqueada pelo módulo",
+     "solucao": "Ler a D-flash, guardar, corrigir o ficheiro e regravar",
+     "confirmado": "O autor dá o BCM como reparado · teste no carro não mostrado",
+     "ok": true,
+     "canal": "Moser – Reparo em Módulos",
+     "video": "so4V40p3_ok",
+     "t": 140
+    },
+    {
+     "aparelho": "Chevrolet Celta 2009 · imobilizador Opel 2R",
+     "sistema": "Imobilizador Opel 2R + centralina (a centralina só fala com o imobilizador, sem linha K própria)",
+     "sintoma": "Imobilizador avariado · centralina sem comunicação com o scanner",
+     "medicoes": "A centralina precisa também de massa na carcaça para comunicar",
+     "causa": "Imobilizador avariado · a tentativa de o ler com programador corrompeu-o e pôs o processador em curto",
+     "solucao": "Imobilizador novo programado com o scanner no carro · passos não registados (imobilizador)",
+     "confirmado": "Luz da injeção fica acesa fixa (não pisca) com a ignição ligada",
+     "ok": true,
+     "canal": "Ferrão Chaveiro",
+     "video": "hA-IrVmzqX0",
+     "t": 140
+    },
+    {
+     "aparelho": "Chevrolet Onix 2017",
+     "sistema": "BCM com o imobilizador",
+     "sintoma": "Chave cópia não funcionava",
+     "medicoes": "Sem medições",
+     "causa": "Transponder inadequado · um transponder não dedicado pode corromper o ficheiro da BCM",
+     "solucao": "Programação de chaves pela tomada de diagnóstico · passos não registados (imobilizador)",
+     "confirmado": "As duas chaves e o telecomando funcionam",
+     "ok": true,
+     "canal": "Chiptronic",
+     "video": "MijNo2U69_Q",
+     "t": 38
+    },
+    {
+     "aparelho": "BMW Série 1 (E82) Ano não dito",
+     "sistema": "FRM · MCU não identificado",
+     "sintoma": "Carro pega e buzina funciona · sem luzes, piscas, quatro piscas e vidro do condutor",
+     "medicoes": "Sem medições",
+     "causa": "Dados do FRM corrompidos",
+     "solucao": "Cópia de segurança e reparação dos dados em bancada",
+     "confirmado": "Luzes, piscas e vidro voltam a funcionar",
+     "ok": true,
+     "canal": "Aki's Garage",
+     "video": "Ply_pY8TSP0",
+     "t": 37
+    },
+    {
+     "aparelho": "Volkswagen Amarok 2013 · painel VDO",
+     "sistema": "Painel VDO: processador + EEPROM 24C64 (dados cifrados)",
+     "sintoma": "Depois de tentar adicionar uma chave por OBD o painel ficou preso e nem a chave original funcionava",
+     "medicoes": "Ficheiro do painel com chassis em branco e somas de controlo a vermelho (transcrição automática, confirmar)",
+     "causa": "Dados do painel corrompidos durante a adição de chave",
+     "solucao": "Reparação do ficheiro e programação de chaves · passos não registados (imobilizador)",
+     "confirmado": "O painel aceita as duas chaves",
+     "ok": true,
+     "canal": "Ferrão Chaveiro",
+     "video": "ryuoFX9R2ZA",
+     "t": 186
+    }
+   ]
+  },
+  "6.8.1": {
+   "total": 24,
+   "causas": [
+    [
+     "conector / cabo / chicote",
+     11
+    ],
+    [
+     "alimentação / bateria / carregador / massa",
+     4
+    ],
+    [
+     "sensor / atuador / bobina",
+     3
+    ],
+    [
+     "mecânica do motor / distribuição",
+     2
+    ],
+    [
+     "fusível / proteção",
+     1
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Toyota Camry híbrido 2012 (106 000 mi)",
+     "sistema": "Módulo de sensores da bateria HV (battery smart unit) e fios de medição dos blocos",
+     "sintoma": "Imobilizado (não anda nem pega) · bateria de 12 V a 2,2 V · P0B42 (sensor de tensão da bateria B, circuito baixo) · ABS a acusar o sistema híbrido",
+     "medicoes": "Blocos 3-5 estáveis a 14,7 V · restantes a saltar de 0 a 14 V · blocos 1 e 2 mortos · 6 fios partidos, 3 quase, 9 inteiros · pino em falta (transcrição automática, confirmar)",
+     "causa": "Água na mala depois de um toque traseiro: corrosão, fios partidos e derretidos e pinos em falta na ficha do módulo (placa do módulo boa)",
+     "solucao": "Módulo de sensores usado e chicote de medição refeito com peças de um chicote de Prius 2010-2015 (ver parte 3)",
+     "confirmado": "Inspeção com a ficha de serviço retirada",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "TdR6Hju5B2Y",
+     "t": 805
+    },
+    {
+     "aparelho": "Toyota Camry híbrido 2012 (106 000 mi)",
+     "sistema": "Bateria HV (módulos NiMH dos blocos 1 e 2)",
+     "sintoma": "Depois de achada a avaria dos fios, dúvida se os módulos estão bons",
+     "medicoes": "VB1 0,857 V · VB2 1,36 V · restantes ~15 V por bloco · máximo 227,6 V no 17.º · não aceitam carga de fonte de 30 V/5 A · em bancada (parte 3) caem de 8,2 V para <6 V em ~3 min com carga de 5 A contra 21 min até 7,3 V num módulo bom (transcrição automática, confirmar)",
+     "causa": "Fio derretido em curto à massa esgotou os módulos dos dois primeiros blocos",
+     "solucao": "4 módulos recondicionados Panasonic de origem (8,2 V) · chicote refeito pela posição dos pinos",
+     "confirmado": "P0A80 pendente (blocos novos 0,2-0,3 V acima) desaparece depois de um ciclo de carga: blocos entre 16,3 e 16,4 V · ~1600 USD contra 7000 de bateria nova",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "kTL2rr_Vyao",
+     "t": 390
+    },
+    {
+     "aparelho": "Toyota Camry híbrido 2017 (carro de leilão)",
+     "sistema": "Alimentação da ECM do motor",
+     "sintoma": "Scanner não identifica o carro · ECM sem comunicação · ventoinhas a trabalhar",
+     "medicoes": "Fusível EFI MAIN de 30 A em falta (EFI 1 de 7,5 A presente)",
+     "causa": "Fusível EFI MAIN em falta",
+     "solucao": "Recolocar o fusível",
+     "confirmado": "Comunicação com a ECM restabelecida",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "3_fbsLRsWt8",
+     "t": 52
+    },
+    {
+     "aparelho": "Toyota Prius 2007 (202 000 mi)",
+     "sistema": "Ventoinha de arrefecimento da bateria HV: fusível BAT FAN 10 A, relé, controlador PWM",
+     "sintoma": "Pega 10 s e cala desde a troca de motor · READY a piscar · só engrena N · P3000 · P0A84 (comando da ventoinha baixo) · P0AFA",
+     "medicoes": "Teste de atuação sem ventoinha · tensão do motor da ventoinha 0 V · sem tensão na alimentação do motor · fusível bom dos dois lados (lâmpada de teste) · lâmpada no fio de comando do relé sem efeito (transcrição automática, confirmar)",
+     "causa": "Ficha BM1 corroída (verdete) no fio castanho do comando do relé da ventoinha",
+     "solucao": "Provisório com sondas perfurantes · depois terminais cravados (macho/fêmea) nos fios castanhos",
+     "confirmado": "Ventoinha a trabalhar · P0A84 não volta",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "2st-bnBNbB4",
+     "t": 898
+    },
+    {
+     "aparelho": "Toyota Prius 2007 (202 000 mi)",
+     "sistema": "Centralina da bateria HV (battery ECU) e ficha laranja dos fios de medição",
+     "sintoma": "P0AFA (tensão da bateria HV baixa) que não apaga",
+     "medicoes": "Blocos 2-5 a saltar entre −15 e +15 V · blocos 1 e 6-14 estáveis · na ficha, contra GBB0 (pino 22): 15,8 · 31,7 · 47,5 V … 221,5 V no 14.º (transcrição automática, confirmar)",
+     "causa": "Pinos 20 e 21 partidos, presos na ficha e em curto · pinos vizinhos da centralina também em curto",
+     "solucao": "Centralina da bateria de reserva com o mesmo número de peça · pinos partidos retirados da ficha",
+     "confirmado": "READY · sem códigos · motor a carregar a bateria",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "FfBLrezxC9E",
+     "t": 512
+    },
+    {
+     "aparelho": "Toyota Prius 2011 (220 000 mi)",
+     "sistema": "Motor a gasolina (não o sistema híbrido): sensor de detonação, vácuo, junta da cabeça",
+     "sintoma": "Pega e cala aos 20 s · bateria HV com uma barra · P3190 'potência do motor fraca' · duas oficinas trocaram velas, bobinas e bomba de combustível",
+     "medicoes": "Impulsos de injeção e ignição presentes · ~500 rpm ao arrancar · compressão 125 psi (cil. 1) e 120 psi (cil. 2) · combustível 47 psi, retém 45 · ~1300 rpm e 10 g/s com tudo ligado (transcrição automática, confirmar)",
+     "causa": "Ficha do sensor de detonação solta e mangueira grande de vácuo (purga) desligada pelas oficinas · junta da cabeça a meter líquido no cilindro 1 (avaria original)",
+     "solucao": "Ligar ficha e mangueira e deixar o motor carregar a bateria HV · como paliativo, tampa do depósito de expansão meia volta solta",
+     "confirmado": "Pega, recarrega e responde ao acelerador · ainda falha ao arrancar nos semáforos (junta)",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "zUH9xvOc8BU",
+     "t": 807
+    }
+   ]
+  },
+  "6.10.1": {
+   "total": 2,
+   "causas": [
+    [
+     "alimentação / bateria / carregador / massa",
+     1
+    ],
+    [
+     "módulo / centralina",
+     1
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Camião Detroit",
+     "sistema": "Centralina PLD",
+     "sintoma": "Ventoinha do refrigerante não funciona",
+     "medicoes": "Sensor de temperatura OK · continuidade 41 e 43 ao CI OK · impedância saídas 500 mV OK · alimentação pino 8 72 mV (esperado 400 mV) · consumo 500 mA em vazio",
+     "causa": "Fuga na linha de alimentação 5 V do CI TLE6232 (componente em fuga por localizar)",
+     "solucao": "Localização por injeção de tensão e câmara térmica (no vídeo seguinte)",
+     "confirmado": "Não confirmado",
+     "ok": false,
+     "canal": "El Canal Del Profe Raul",
+     "video": "SLTfQ_SP-3k",
+     "t": 1031
+    },
+    {
+     "aparelho": "Volkswagen Golf 6",
+     "sistema": "ECU MED17.5.5 · chip Bosch 30651 (injeção)",
+     "sintoma": "Não comunica no diagnóstico e o motor não arranca",
+     "medicoes": "Cerca de 1 A na bancada, 4x o normal · chip a aquecer · curto de 0,009 V",
+     "causa": "Chip de injeção em curto",
+     "solucao": "Chip retirado com pré-aquecimento a 250 °C e a encomendar",
+     "confirmado": "Não confirmado: depois de retirar o chip já não havia curto mas o chip novo não foi montado no vídeo",
+     "ok": false,
+     "canal": "Autodiag OBD",
+     "video": "6prfzdUqTP4",
+     "t": 359
+    }
+   ]
+  },
+  "6.10.2": {
+   "total": 4,
+   "causas": [
+    [
+     "módulo / centralina",
+     2
+    ],
+    [
+     "programação / software / codificação",
+     1
+    ],
+    [
+     "sensor / atuador / bobina",
+     1
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Mini Cooper R56 2010 · 1.6 gasolina",
+     "sistema": "FRM (módulo da zona dos pés) · MCU 9S12XEQ384 (acesso BDM) · D-flash",
+     "sintoma": "Faróis sempre acesos · piscas, quatro piscas e vidros parados · FRM sem comunicação ('comunicação impossível') · buzina funciona",
+     "medicoes": "Bateria 12,3 V (transcrição automática, confirmar)",
+     "causa": "Dados do FRM corrompidos",
+     "solucao": "Leitura da D-flash com cópia de segurança e reparação dos dados por BDM",
+     "confirmado": "Piscas, vidros e faróis normais · novo varrimento sem erros (só um do AC)",
+     "ok": true,
+     "canal": "Aki's Garage",
+     "video": "YV30cyRlT9E",
+     "t": 238
+    },
+    {
+     "aparelho": "Ford Ranger Ano não dito",
+     "sistema": "BCM (o mesmo do Focus) · leitura da D-flash por boot (cabo MC9S12)",
+     "sintoma": "Farol baixo de um lado não acende, muitas vezes depois de montar lâmpadas LED ou de outra potência · U1000 e U3000",
+     "medicoes": "Sem medições · cablagem dada como boa antes de abrir",
+     "causa": "Ficheiro do BCM corrompido / saída bloqueada pelo módulo",
+     "solucao": "Ler a D-flash, guardar, corrigir o ficheiro e regravar",
+     "confirmado": "O autor dá o BCM como reparado · teste no carro não mostrado",
+     "ok": true,
+     "canal": "Moser – Reparo em Módulos",
+     "video": "so4V40p3_ok",
+     "t": 140
+    },
+    {
+     "aparelho": "GM com centralina E83 (Tracker / Onix)",
+     "sistema": "ECM E83 · flash",
+     "sintoma": "Sem comunicação com o scanner e luz de injeção apagada depois da gravação de flash com software antigo",
+     "medicoes": "Sem resposta à leitura de informação da centralina",
+     "causa": "Gravação de flash com software antigo que corrompeu a centralina",
+     "solucao": "Recuperação por modo de boot com ligações por fios e resistência de 200 ohm e software de recuperação (mostrado no vídeo seguinte)",
+     "confirmado": "Não confirmado: o vídeo só mostra a centralina morta",
+     "ok": false,
+     "canal": "Thiago Leal - DiagMódulos",
+     "video": "rO9AxAlshL4",
+     "t": 978
+    },
+    {
+     "aparelho": "Ford Transit Custom Continental SID208",
+     "sistema": "Centralina do motor · EEPROM e flash (bancada em vez de boot)",
+     "sintoma": "Motivo da troca não dito",
+     "medicoes": "Sem medições",
+     "causa": "Não dita",
+     "solucao": "dados transferidos para módulo igual · passos não registados (imobilizador)",
+     "confirmado": "Sem teste no carro no vídeo",
+     "ok": false,
+     "canal": "Aki's Garage",
+     "video": "Nns-SxfBETI",
+     "t": 80
+    }
+   ]
+  }
+ },
+ "ecus": {
+  "edc16": {
+   "total": 4,
+   "causas": [
+    [
+     "pista / solda / mecânica da placa",
+     1
+    ],
+    [
+     "MOSFET / transístor",
+     1
+    ],
+    [
+     "conector / cabo / chicote",
+     1
+    ],
+    [
+     "módulo / centralina",
+     1
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Hyundai Santa Fe 2.2 diesel 2008",
+     "sistema": "ECU EDC16C39 · MOSFET dos injetores",
+     "sintoma": "Motor arranca e corta, código de injetores",
+     "medicoes": "MOSFET bons a cerca de 0,5 V · dois em curto (0,08 V e 0 Ω)",
+     "causa": "MOSFET dos injetores em curto na centralina de sucata",
+     "solucao": "MOSFET substituído por um da centralina original queimada",
+     "confirmado": "Leituras iguais (cerca de 0,40 V) · não testado no carro",
+     "ok": true,
+     "canal": "Autodiag OBD",
+     "video": "LsmTd4Qmczw",
+     "t": 171
+    },
+    {
+     "aparelho": "Chevrolet S10 diesel · Bosch EDC16C9",
+     "sistema": "Entrada do sensor de rotação (simulação em bancada)",
+     "sintoma": "Não arranca com sinal genérico 60-2 de 5 V",
+     "medicoes": "Sinal real copiado do veículo com ~12 V de pico na falha da roda (transcrição automática, confirmar)",
+     "causa": "Sinal de rotação genérico (centralina boa)",
+     "solucao": "Usar o sinal real do sistema",
+     "confirmado": "Arranca e o scanner não mostra códigos",
+     "ok": true,
+     "canal": "Chiptronic",
+     "video": "yZR-hTuKgeQ",
+     "t": 657
+    },
+    {
+     "aparelho": "Mahindra Scorpio diesel",
+     "sistema": "ECU Bosch EDC16C39 · regulador de 5 V",
+     "sintoma": "Não acende o check e o scanner não comunica depois de curto ou inversão de polaridade",
+     "medicoes": "Componentes de 5 V em curto à massa · 12 V na memória 95320 em vez de 5 V",
+     "causa": "Regulador de 5 V rachado e queimado e díodos em curto",
+     "solucao": "Por reparar no vídeo: trocar díodos e drivers principais",
+     "confirmado": "Não confirmado: o vídeo termina sem a reparação",
+     "ok": false,
+     "canal": "MALLMATRONIC AUTOMOTRIZ",
+     "video": "EAixsXE4kvw",
+     "t": 292
+    },
+    {
+     "aparelho": "Volkswagen Golf V · EDC16U34",
+     "sistema": "Centralina de motor · memória EEPROM",
+     "sintoma": "O carro deixou de arrancar depois de uma tentativa anterior de cópia de dados",
+     "medicoes": "Sem números",
+     "causa": "Soldaduras más e curto entre pinos da memória, com um pino descolado",
+     "solucao": "Soldaduras refeitas e memória retirada para ler os dados",
+     "confirmado": "Não confirmado: o vídeo acaba com a leitura guardada",
+     "ok": false,
+     "canal": "Autodiag OBD",
+     "video": "OyPgIhjM4yU",
+     "t": 3
+    }
+   ]
+  },
+  "edc17": {
+   "total": 5,
+   "causas": [
+    [
+     "sensor / atuador / bobina",
+     3
+    ],
+    [
+     "módulo / centralina",
+     1
+    ],
+    [
+     "líquido / corrosão / sujidade",
+     1
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Nissan Juke · EDC17C42",
+     "sistema": "Centralina de motor · processador TC1767 com a placa torta e fissurada",
+     "sintoma": "Placa dobrada e partida · centralina inutilizável",
+     "medicoes": "Sem números",
+     "causa": "Dano mecânico da placa (dobra e fissura)",
+     "solucao": "Processador transplantado para uma placa boa para recuperar os dados e passá-los a outra centralina",
+     "confirmado": "Processador reconhecido e dados recuperados e escritos",
+     "ok": true,
+     "canal": "Autodiag OBD",
+     "video": "N4Noh4670Vw",
+     "t": 4
+    },
+    {
+     "aparelho": "Volkswagen Transporter T5 Bosch EDC17CP20",
+     "sistema": "Centralina do motor original e dadora",
+     "sintoma": "Na bancada a original não comunica com o programador",
+     "medicoes": "Sem medições",
+     "causa": "Não apurada (centralina ou ligação)",
+     "solucao": "Dadora adaptada ao carro (passos não registados por segurança)",
+     "confirmado": "Não confirmado · o autor só diz que 'deve arrancar'",
+     "ok": false,
+     "canal": "Aki's Garage",
+     "video": "NChhkxbRwDE",
+     "t": 177
+    },
+    {
+     "aparelho": "Camião T King diesel",
+     "sistema": "ECU Bosch EDC17 · conector e pinos do microprocessador",
+     "sintoma": "Não liga, todos os códigos apontam para a centralina",
+     "medicoes": "Sem medições",
+     "causa": "Sulfatação e entrada de água na centralina montada debaixo do chassis",
+     "solucao": "Limpeza e verificação de pinos (continua no vídeo)",
+     "confirmado": "Não confirmado: o vídeo acaba antes da reparação",
+     "ok": false,
+     "canal": "MALLMATRONIC AUTOMOTRIZ",
+     "video": "QvSg6xCh1rY",
+     "t": 97
+    },
+    {
+     "aparelho": "Opel Corsa D (Vauxhall) 1.3 diesel · Bosch EDC17C59",
+     "sistema": "Centralina do motor · D-flash e P-flash",
+     "sintoma": "Motivo da troca não dito",
+     "medicoes": "Sem medições",
+     "causa": "Não dita",
+     "solucao": "dados transferidos para módulo igual · passos não registados (imobilizador)",
+     "confirmado": "Sem teste no carro no vídeo",
+     "ok": false,
+     "canal": "Aki's Garage",
+     "video": "EAq-RajTxL4",
+     "t": 271
+    },
+    {
+     "aparelho": "Ford Fiesta 2016 · 1.5 TDCi · Bosch EDC17C70",
+     "sistema": "Centralina do motor",
+     "sintoma": "Centralina original sem comunicação com dois programadores diferentes",
+     "medicoes": "Sem medições",
+     "causa": "Não apurada",
+     "solucao": "Centralina usada de sucata · o vídeo mostra alteração de VIN e desativação do imobilizador · passos não registados",
+     "confirmado": "Sem teste no carro no vídeo",
+     "ok": false,
+     "canal": "Aki's Garage",
+     "video": "hSbPxObg3_o",
+     "t": 11
+    }
+   ]
+  },
+  "me7": {
+   "total": 6,
+   "causas": [
+    [
+     "conector / cabo / chicote",
+     2
+    ],
+    [
+     "pista / solda / mecânica da placa",
+     1
+    ],
+    [
+     "alimentação / bateria / carregador / massa",
+     1
+    ],
+    [
+     "módulo / centralina",
+     1
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Veículo não identificado (Bosch ME7.5.10)",
+     "sistema": "Centralina ME7.5.10 · pino 54 massa dos sensores de temperatura e MAP",
+     "sintoma": "Perda de aceleração intermitente",
+     "medicoes": "Pista rompida por baixo de duas resistências ligada ao pino 54 · sem massa nos sensores",
+     "causa": "Pista rompida que cortava a massa dos sensores de temperatura da água e do ar e do MAP",
+     "solucao": "Fio de ponte no teste e pista refeita",
+     "confirmado": "Aceleração a 100 % no simulador",
+     "ok": true,
+     "canal": "Thiago Leal - DiagMódulos",
+     "video": "KwmAiiJKkh4",
+     "t": 131
+    },
+    {
+     "aparelho": "GM Agile/Montana · ECU ME7.9.8",
+     "sistema": "Painel de instrumentos (memória do imobilizador) · ECU ME7.9.8",
+     "sintoma": "Luz do imobilizador sempre a piscar com o chip já programado",
+     "medicoes": "Ponteiro da temperatura acompanha a água (a centralina comunica com o painel) · falhas VIN B1016 · identificação do transponder · transponder não programado",
+     "causa": "Ficheiro de memória do painel corrompido (sensível a tensões baixas e oscilações da bateria) · posições das chaves a zero",
+     "solucao": "Ficheiro do painel corrigido e painel voltado a montar",
+     "confirmado": "Kit casado e motor funcionou no simulador de bancada",
+     "ok": true,
+     "canal": "Thiago Leal - DiagMódulos",
+     "video": "UpBKpUj4N3Q",
+     "t": 63
+    },
+    {
+     "aparelho": "Volkswagen Gol G4 (Bosch ME 7.5.20)",
+     "sistema": "Painel em bancada (imobilizador em caixa separada)",
+     "sintoma": "— (ligação em bancada)",
+     "medicoes": "30 no pino 23 · 15 no 3 · massas 9 e 24 (transcrição automática, confirmar)",
+     "causa": "—",
+     "solucao": "Linha 30 e depois 15 num simulador de bancada",
+     "confirmado": "Ponteiros e odómetro 100 % · aviso do imobilizador não aparece sem a caixa",
+     "ok": true,
+     "canal": "Ferrão Chaveiro",
+     "video": "lhnkQqanFFY",
+     "t": 252
+    },
+    {
+     "aparelho": "Opel Corsa (Vauxhall) 2009 · 1.4 gasolina · Bosch ME7.6.2",
+     "sistema": "Centralina do motor · flash e EEPROM",
+     "sintoma": "Falhas de ignição · centralina já enviada a um serviço de testes que não a reparou",
+     "medicoes": "Sem medições",
+     "causa": "Centralina avariada, segundo o autor (diagnóstico não mostrado)",
+     "solucao": "dados transferidos para módulo igual · passos não registados (imobilizador)",
+     "confirmado": "No carro: arranca, fecho centralizado funciona, sem falhas de ignição nem luz do motor",
+     "ok": true,
+     "canal": "Aki's Garage",
+     "video": "N__QEFEAc24",
+     "t": 673
+    },
+    {
+     "aparelho": "Volkswagen Golf",
+     "sistema": "ECU ME7.5.10 · pista do pino 54 (retorno comum de sensores)",
+     "sintoma": "Motor não arranca, códigos de sensores",
+     "medicoes": "Cerca de 13 V na pista",
+     "causa": "Pista queimada por cablagem em curto",
+     "solucao": "Pista refeita e isolada com máscara UV",
+     "confirmado": "Não confirmado: sem teste final no carro",
+     "ok": false,
+     "canal": "Autodiag OBD",
+     "video": "tVcH-H3SuK4",
+     "t": 253
+    },
+    {
+     "aparelho": "Fiat 500 1.4 gasolina",
+     "sistema": "ECU ME7.9.10 · linha LIN do alternador (pino A15)",
+     "sintoma": "Alternador não comunica e a bateria não carrega",
+     "medicoes": "Curto do pino 15 à massa mantido depois de reparar três pistas · sem componente quente na câmara térmica",
+     "causa": "Curto entre camadas da placa",
+     "solucao": "Três pistas reparadas mas sem sucesso · proposta troca para outra centralina",
+     "confirmado": "Não confirmado: sem reparação",
+     "ok": false,
+     "canal": "Autodiag OBD",
+     "video": "JuPyB7cPHPI",
+     "t": 452
+    }
+   ]
+  },
+  "med17": {
+   "total": 6,
+   "causas": [
+    [
+     "sensor / atuador / bobina",
+     3
+    ],
+    [
+     "módulo / centralina",
+     2
+    ],
+    [
+     "alimentação / bateria / carregador / massa",
+     1
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Mini Cooper (ano não indicado)",
+     "sistema": "DME Bosch (provável MEVD17.2) · chip de gestão de alimentação",
+     "sintoma": "Códigos 2BD2, 2BD3 e 2BD4 (alimentação de referência dos sensores)",
+     "medicoes": "3,3 V · 5 V · 6 V (5,9 V) iguais à unidade de comparação · chip a 70 °C contra 53 °C na unidade boa · duas saídas do chip quase em curto à massa · curto desaparece com a pata do chip levantada",
+     "causa": "Chip de gestão de alimentação com curto interno nas saídas de referência",
+     "solucao": "Chip substituído por um de uma unidade dadora",
+     "confirmado": "Leitura de curto desapareceu · devolvida ao cliente para teste (resultado no carro não mostrado)",
+     "ok": true,
+     "canal": "Keyworks ECU Repair",
+     "video": "h-DsCy0xkx4",
+     "t": 1034
+    },
+    {
+     "aparelho": "Mini Cooper R56 1.6 · Bosch MED17.2",
+     "sistema": "Centralina do motor (substituição por usada com o mesmo número Bosch)",
+     "sintoma": "Avaria da original não descrita",
+     "medicoes": "Sem medições",
+     "causa": "Não descrita",
+     "solucao": "Centralina usada adaptada ao carro (clonagem: passos não registados por segurança)",
+     "confirmado": "Só verificação em bancada · não confirmado no carro",
+     "ok": true,
+     "canal": "Aki's Garage",
+     "video": "BpZMif_lNGA",
+     "t": 3
+    },
+    {
+     "aparelho": "Volkswagen Golf 6",
+     "sistema": "ECU MED17.5.5 · chip Bosch 30651 (injeção)",
+     "sintoma": "Não comunica no diagnóstico e o motor não arranca",
+     "medicoes": "Cerca de 1 A na bancada, 4x o normal · chip a aquecer · curto de 0,009 V",
+     "causa": "Chip de injeção em curto",
+     "solucao": "Chip retirado com pré-aquecimento a 250 °C e a encomendar",
+     "confirmado": "Não confirmado: depois de retirar o chip já não havia curto mas o chip novo não foi montado no vídeo",
+     "ok": false,
+     "canal": "Autodiag OBD",
+     "video": "6prfzdUqTP4",
+     "t": 359
+    },
+    {
+     "aparelho": "BMW",
+     "sistema": "ECU MEVD17.2 · Valvetronic",
+     "sintoma": "Valvetronic sem funcionar e o motor em modo de emergência",
+     "medicoes": "",
+     "causa": "Placa multicamada queimada com componentes carbonizados",
+     "solucao": "Sem reparação",
+     "confirmado": "Não confirmado: sem reparação",
+     "ok": false,
+     "canal": "Autodiag OBD",
+     "video": "xNxul8stYV4",
+     "t": 4
+    },
+    {
+     "aparelho": "Ford Fiesta 2017 · 1.0 gasolina · Bosch MED17.0.1",
+     "sistema": "Centralina do motor · EEPROM e flash",
+     "sintoma": "Motivo da troca não dito",
+     "medicoes": "Sem medições",
+     "causa": "Não dita",
+     "solucao": "dados transferidos para módulo igual · passos não registados (imobilizador)",
+     "confirmado": "Sem teste no carro no vídeo",
+     "ok": false,
+     "canal": "Aki's Garage",
+     "video": "n32MGY17T0Q",
+     "t": 437
+    },
+    {
+     "aparelho": "Skoda Fabia 2016 · 1.2 TSI gasolina · Bosch MED17.5.25",
+     "sistema": "Centralina do motor · D-flash e P-flash",
+     "sintoma": "Motivo da troca não dito",
+     "medicoes": "Sem medições",
+     "causa": "Não dita",
+     "solucao": "dados transferidos para módulo igual · passos não registados (imobilizador)",
+     "confirmado": "Sem teste no carro no vídeo",
+     "ok": false,
+     "canal": "Aki's Garage",
+     "video": "7pvMuZZl5IQ",
+     "t": 129
+    }
+   ]
+  },
+  "mg1": {
+   "total": 1,
+   "causas": [
+    [
+     "conector / cabo / chicote",
+     1
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Citroën Dispatch 2020 1.5 diesel (Bosch MD1CS003)",
+     "sistema": "Injetor de AdBlue / SCR",
+     "sintoma": "Luz do motor e de serviço · aviso de arranque impossível em 200 milhas · injetor de AdBlue em curto · outras oficinas só faziam reset",
+     "medicoes": "Código do injetor fica após a reposição das emissões (transcrição automática, confirmar)",
+     "causa": "Não diagnosticada (injetor e cablagem não medidos)",
+     "solucao": "Desativação do AdBlue por software (passos não registados · ilegal em Portugal)",
+     "confirmado": "Sem luz nem códigos",
+     "ok": false,
+     "canal": "Aki's Garage",
+     "video": "nkz_Dnf-kig",
+     "t": 315
+    }
+   ]
+  },
+  "pcr21": {
+   "total": 1,
+   "causas": [
+    [
+     "sensor / atuador / bobina",
+     1
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Skoda Octavia 1.6 TDI",
+     "sistema": "ECU PCR2.1 · driver do relé de comando do motor (pino A69)",
+     "sintoma": "Motor não arranca, sem massa para o relé do motor",
+     "medicoes": "0,098 V no pino na avariada · 13,78 V na centralina boa · marcas de queimado no chip",
+     "causa": "Chip que ativa o relé queimado",
+     "solucao": "Chip trocado de placa dadora com solda de baixo ponto de fusão",
+     "confirmado": "Passou a haver massa no relé na bancada (13,8 V)",
+     "ok": true,
+     "canal": "Autodiag OBD",
+     "video": "6un7EPuzMLU",
+     "t": 162
+    }
+   ]
+  },
+  "simos": {
+   "total": 1,
+   "causas": [
+    [
+     "sensor / atuador / bobina",
+     1
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Volkswagen Jetta · Siemens Simos 12.2",
+     "sistema": "Comando dos injetores (simulação em bancada)",
+     "sintoma": "Pega com falhas e corta ao subir a rotação",
+     "medicoes": "Osciloscópio: picos de acionamento sem tempo de injeção com carga genérica · com carga real chega a ~5000 rpm e picos de 65 V (transcrição automática, confirmar)",
+     "causa": "Carga de injetor genérica no simulador (centralina boa)",
+     "solucao": "Selecionar a carga real do injetor do sistema",
+     "confirmado": "Simulação sem falhas",
+     "ok": true,
+     "canal": "Chiptronic",
+     "video": "yZR-hTuKgeQ",
+     "t": 130
+    }
+   ]
+  },
+  "iaw": {
+   "total": 8,
+   "causas": [
+    [
+     "programação / software / codificação",
+     3
+    ],
+    [
+     "módulo / centralina",
+     2
+    ],
+    [
+     "líquido / corrosão / sujidade",
+     1
+    ],
+    [
+     "MOSFET / transístor",
+     1
+    ],
+    [
+     "sensor / atuador / bobina",
+     1
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Fiat com centralina IAW 7GF (Doblo 1.8 / Uno / Siena, modelo não confirmado)",
+     "sistema": "ECM IAW 7GF · comunicação",
+     "sintoma": "Sem comunicação no carro nem no simulador, módulo como morto",
+     "medicoes": "Comunicava com a DC706 na bancada via CAN · alimentação 14,3 a 14,4 V",
+     "causa": "Módulo danificado por água (lavagem do carro) e dados copiados para um segundo módulo que passaram o defeito",
+     "solucao": "Módulo carregado com outro ficheiro de outra versão através do programador de bancada",
+     "confirmado": "Voltou a comunicar com o scanner e a ler falhas",
+     "ok": true,
+     "canal": "Thiago Leal - DiagMódulos",
+     "video": "xZ7psZJqs8I",
+     "t": 1216
+    },
+    {
+     "aparelho": "Carro com centralina Magneti Marelli IAW 7GF (4 cilindros)",
+     "sistema": "IAW 7GF · driver de ignição do cilindro 4 (VB525SP)",
+     "sintoma": "Falha no cilindro 4 · luz de injeção · código P0354",
+     "medicoes": "Caneta de pulso: pulso nos cilindros 1 a 3 e nenhum no 4 (pino 5 da ficha) · driver fora da placa sem defeito visível nas medições externas",
+     "causa": "Driver de ignição do cilindro 4 queimado · causa habitual segundo o autor: fio de massa ao bloco por ligar depois de mexer na tampa do cabeçote",
+     "solucao": "Driver substituído por soldadura com ferro e soprador",
+     "confirmado": "Pulso do cilindro 4 voltou · luz apagada · sem códigos",
+     "ok": true,
+     "canal": "Thiago Leal - DiagMódulos",
+     "video": "S0J21SiLf3Q",
+     "t": 45
+    },
+    {
+     "aparelho": "Volkswagen Gol / Fox (IAW 4GV)",
+     "sistema": "Centralina IAW 4GV · EEPROM ST 95320",
+     "sintoma": "Corpo de borboleta (TBI) não aciona",
+     "medicoes": "TBI não aciona ao ligar a chave",
+     "causa": "Dados da EEPROM do imobilizador incorretos",
+     "solucao": "EEPROM retirada, dados corrigidos e soldada de novo",
+     "confirmado": "TBI aciona no simulador depois de arrefecer",
+     "ok": true,
+     "canal": "Thiago Leal - DiagMódulos",
+     "video": "Fr8egjViUfM",
+     "t": 50
+    },
+    {
+     "aparelho": "Ford Fiesta 1.0",
+     "sistema": "Centralina Magneti Marelli IAW 4CFR · driver de bobina A",
+     "sintoma": "Falha de sinal do primário da bobina A · corte dos injetores 1 e 4",
+     "medicoes": "Antes do reparo a bobina A não puxava corrente no teste de simulador (legenda automática, por confirmar)",
+     "causa": "Driver da bobina A queimado",
+     "solucao": "Driver substituído e kit de ignição (cabos · bobina · velas) a trocar",
+     "confirmado": "Depois da troca as duas bobinas puxam corrente no simulador",
+     "ok": true,
+     "canal": "Thiago Leal - DiagMódulos",
+     "video": "HAymWBbmHvM",
+     "t": 204
+    },
+    {
+     "aparelho": "Fiat · Magneti Marelli IAW 4GF",
+     "sistema": "Componentes de potência das bobinas 1-4 e 2-3 (simulação em bancada)",
+     "sintoma": "Não liberta a partida",
+     "medicoes": "Comando do processador presente na entrada do componente · saída da bobina a zero com carga errada · com a carga certa aparece o tempo de carga e o pico",
+     "causa": "Carga de bobina errada no simulador (centralina boa)",
+     "solucao": "Selecionar a carga real da bobina",
+     "confirmado": "Acionamento correto das quatro bobinas",
+     "ok": true,
+     "canal": "Chiptronic",
+     "video": "yZR-hTuKgeQ",
+     "t": 467
+    },
+    {
+     "aparelho": "Fiat Palio Weekend Magneti Marelli IAW 5NF",
+     "sistema": "Centralina 'morta' (suspeitas: drivers, regulador, condensadores, processador)",
+     "sintoma": "'Condenada' pelo eletricista · ao ligar a chave parece morta",
+     "medicoes": "Linha 30 sem consumo · com a 15 há 5 V mas o relé principal não atua · 140 mA e não arma (transcrição automática, confirmar)",
+     "causa": "Não determinada · a centralina tinha sido aberta, cortada e mexida várias vezes",
+     "solucao": "Nenhuma: o autor recusou a reparação pelo mau historial",
+     "confirmado": "Não aplicável",
+     "ok": false,
+     "canal": "Rogério Leite",
+     "video": "CX5Wlaiuo94",
+     "t": 1004
+    },
+    {
+     "aparelho": "Centralina IAW 4AFB (modelo sem identificação do carro)",
+     "sistema": "ECM · driver dos injetores",
+     "sintoma": "Três injetores sempre a injetar com a chave desligada",
+     "medicoes": "Injetores a injetar com a chave desligada",
+     "causa": "Driver dos injetores em curto",
+     "solucao": "Não mostrada",
+     "confirmado": "Não confirmado: diagnóstico na bancada",
+     "ok": false,
+     "canal": "Thiago Leal - DiagMódulos",
+     "video": "p59fM6DrOa4",
+     "t": 291
+    }
+   ]
+  },
+  "dcm6": {
+   "total": 1,
+   "causas": [
+    [
+     "conector / cabo / chicote",
+     1
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Volkswagen Polo 1.4 TDI",
+     "sistema": "ECU DCM6.2V · linhas de referência de 5 V",
+     "sintoma": "Muitos erros de sensores (P0641 P0642) · cambota, árvore de cames, rail, MAP, MAF",
+     "medicoes": "5 V em cada pino de referência testado · 0 V nas massas · com consumidor (Power Probe) a tensão desce só 0,01 V (4,99 V)",
+     "causa": "Centralina boa · suspeita de cablagem ou sensor em curto",
+     "solucao": "Sem reparação na centralina · continuar a procurar na cablagem e nos sensores",
+     "confirmado": "Não confirmado: o curto não foi localizado no vídeo (t=415, 476)",
+     "ok": false,
+     "canal": "Autodiag OBD",
+     "video": "dAoRjeafnTM",
+     "t": 235
+    }
+   ]
+  },
+  "denso": {
+   "total": 3,
+   "causas": [
+    [
+     "sensor / atuador / bobina",
+     2
+    ],
+    [
+     "alimentação / bateria / carregador / massa",
+     1
+    ]
+   ],
+   "casos": [
+    {
+     "aparelho": "Toyota Camry · 2011 · 2AZ-FE 4 cil.",
+     "sistema": "Bobinas sobre a vela de 4 fios (IGT/IGF, transístor interno)",
+     "sintoma": "Centralinas a avariar em série: 5 V em curto após ~5 min · outra deu P0351-P0354 após 15 s e o motor calou",
+     "medicoes": "5 V→massa 2,3 Ω nas centralinas más (203 Ω nas boas) · IGT à massa 327-355 Ω · osciloscópio: pico na linha de 5 V antes do disparo do cil. 1 · troca 2↔3 move o pico para depois",
+     "causa": "Bobina NGK do cil. 2 (4 anos) com curto entre secundário e primário · só 10 kV · ponto quente",
+     "solucao": "4 bobinas Denso · centralina usada nova com reaprendizagem",
+     "confirmado": "Prova de estrada sem códigos · 4 meses depois sem problemas · análise do fabricante confirmou",
+     "ok": true,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "3rd4hirYCoI",
+     "t": 508
+    },
+    {
+     "aparelho": "Acura RDX · 2007 · 2.3 turbo · 112 000 mi (180 000 km)",
+     "sistema": "Alternador (aftermarket, controlo pela centralina)",
+     "sintoma": "Aviso de sistema de carga e luz de bateria acesos",
+     "medicoes": "14,1-14,2 V · queda no cabo positivo 84 mV · sinal L do alternador cai quando a luz acende",
+     "causa": "Alternador aftermarket (Bosch) suspeito",
+     "solucao": "Recomendado alternador Denso recondicionado",
+     "confirmado": "Não confirmado: recomendação ao dono",
+     "ok": false,
+     "canal": "Pine Hollow Auto Diagnostics",
+     "video": "T1fsmmgHutY",
+     "t": 982
+    },
+    {
+     "aparelho": "Mazda 6 2017 · 2.2 diesel · Denso",
+     "sistema": "Centralina do motor · flash e EEPROM",
+     "sintoma": "Motivo da troca não dito",
+     "medicoes": "Sem medições",
+     "causa": "Não dita",
+     "solucao": "dados transferidos para módulo igual · passos não registados (imobilizador)",
+     "confirmado": "Sem teste no carro no vídeo",
+     "ok": false,
+     "canal": "Aki's Garage",
+     "video": "2Wt8-h4zB6U",
+     "t": 302
+    }
+   ]
+  }
+ }
+}

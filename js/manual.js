@@ -80,6 +80,7 @@ function inline(s){
   var codes=[]; s=esc(s);
   s=s.replace(/`([^`]+)`/g,function(_,c){ codes.push(c); return "\u0000"+(codes.length-1)+"\u0000"; });
   s=s.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g,function(_,t,u){ return '<a href="'+u+'" target="_blank" rel="noopener noreferrer">'+t+'</a>'; });
+  s=s.replace(/\[([^\]]+)\]\((#[\w\/.\-]+)\)/g,'<a href="$2">$1</a>');
   s=s.replace(/\*\*([^*]+)\*\*/g,"<strong>$1</strong>");
   s=s.replace(/(^|[^*\w])\*([^*\s][^*]*?)\*(?=[^*\w]|$)/g,"$1<em>$2</em>");
   s=s.replace(/\u0000(\d+)\u0000/g,function(_,i){ return "<code>"+codes[+i]+"</code>"; });
@@ -153,7 +154,9 @@ function list(lines){
 function view(){ var h=decodeURIComponent((location.hash||"").replace(/^#\/?/,"")); var m;
   if(!h||h==="inicio") return {name:"inicio"};
   if(h==="material") return {name:"material"};
-  if((m=/^procurar\/(.*)$/.exec(h))) return {name:"procurar",q:m[1]};
+  if(h==="ecus") return {name:"ecus"};
+  if((m=/^ecu\/([\w-]+)$/.exec(h))) return {name:"ecu",id:m[1]};
+  if((m=/^procurar\/([^?]*)(?:\?(.*))?$/.exec(h))){ var f={}; (m[2]||"").split("&").forEach(function(kv){ var p=kv.split("="); if(p[0]&&p[1]) f[p[0]]=p[1]; }); return {name:"procurar",q:m[1],f:f}; }
   if((m=/^n(\d)$/.exec(h))) return {name:"nivel",n:+m[1]};
   if((m=/^l\/([\d.]+)(?:\/(.*))?$/.exec(h))) return {name:"licao",id:m[1],sec:m[2]};
   return {name:"inicio"}; }
@@ -166,9 +169,9 @@ function renderSide(){
       +lv.modulos.map(function(m){ return '<div class="toc-mod"><div class="mt">'+esc(m.id)+' · '+esc(m.t)+'</div>'
         +m.licoes.map(function(l){ var has=hasL(l[0]); return '<a href="'+(has?lessonUrl(l[0]):"#n"+lv.n)+'" class="'+(S.lidas[l[0]]?"lida":"")+(has?"":" vazia")+'"'+(l[0]===cur?' aria-current="page"':"")+'><span class="i">'+esc(l[0])+'</span><span>'+esc(l[1])+'</span></a>'; }).join("")+'</div>'; }).join("")
       +'</details>'; }).join("");
-  $("toc").innerHTML=h;
+  $("toc").innerHTML='<a class="toc-ecus" href="#ecus"'+(v.name==="ecus"||v.name==="ecu"?' aria-current="page"':'')+'>Referência por família de ECU</a>'+h;
   var a=$("toc").querySelector('[aria-current="page"]'); if(a && a.scrollIntoView){ var r=a.getBoundingClientRect(), sr=$("side").getBoundingClientRect(); if(r.top<sr.top||r.bottom>sr.bottom) a.scrollIntoView({block:"center"}); }
-  var tops=document.querySelectorAll("[data-top]"); for(var i=0;i<tops.length;i++){ if(tops[i].getAttribute("data-top")===v.name) tops[i].setAttribute("aria-current","page"); else tops[i].removeAttribute("aria-current"); }
+  var tops=document.querySelectorAll("[data-top]"); for(var i=0;i<tops.length;i++){ if(tops[i].getAttribute("data-top")===(v.name==="ecu"?"ecus":v.name)) tops[i].setAttribute("aria-current","page"); else tops[i].removeAttribute("aria-current"); }
 }
 
 function vInicio(){
@@ -206,27 +209,120 @@ function vMaterial(){
    +ESTRUTURA.map(function(lv){ return MAT[lv.n]&&MAT[lv.n].length?'<div class="sec"><h2>Nível '+lv.n+' · '+esc(lv.t)+'</h2>'+matTable(lv.n)+'</div>':''; }).join("")+'</div>';
 }
 function plain(s){ return String(s).replace(/```[\s\S]*?```/g," ").replace(/!\[([^\]]*)\]\([^)]*\)/g," $1 ").replace(/\[([^\]]+)\]\([^)]*\)/g,"$1").replace(/[#>*`|]/g," ").replace(/\[!\w+\]/g," ").replace(/\s+/g," "); }
-function buildIndex(){ INDEX=FLAT.filter(function(x){return x.has;}).map(function(x){ var c=C[x.id], t=plain(c.md); return {x:x, txt:t, n:norm(t), nt:norm(x.t+" "+(c.resumo||""))}; }); }
-function vProcurar(q){
-  if(!INDEX) buildIndex();
-  var terms=norm(q).split(/\s+/).filter(function(t){return t.length>1;});
+function casosTxt(cr){ return cr&&cr.casos?" "+cr.casos.map(function(k){ return [k.aparelho,k.sistema,k.sintoma,k.causa,k.solucao].join(" "); }).join(" "):""; }
+function buildIndex(){ INDEX=FLAT.filter(function(x){return x.has;}).map(function(x){ var c=C[x.id], t=plain(c.md)+casosTxt(c.casos); return {x:x, txt:t, n:norm(t), nt:norm(x.t+" "+(c.resumo||""))}; }); }
+/* sinónimos: escrever um encontra os outros */
+var SIN=[["fap","dpf","filtro de particulas"],["ecu","centralina","unidade de comando","calculador","dme","dde","ecm","pcm"],
+ ["bsi","bcm","uch","modulo de conforto","body control"],["quadrante","painel de instrumentos","cluster","combi","kombi"],
+ ["imobilizador","immo","antiarranque"],["esp","esc","dsc"],["mecatronica","tcm","egs"],
+ ["velas de incandescencia","velas de aquecimento","pre-aquecimento","pre aquecimento","glow"],
+ ["maf","medidor de massa de ar","caudalimetro"],["can","canbus","can-bus"],["obd","obd2","obdii","eobd"],
+ ["airbag","srs","acu"],["xenon","hid","balastro"],["adblue","scr","ureia"],["borboleta","corpo de borboleta","throttle"],
+ ["egr","recirculacao de gases"],["injetor","injector"],["turbo","sobrealimentacao"],["ralenti","marcha lenta"],
+ ["sonda lambda","sensor de oxigenio","lsu"],["cambota","virabrequim","ckp"],["arvore de cames","cmp"],
+ ["reballing","reball","rebolagem"],["dsg","s tronic","dq200","dq250"]];
+/* filtros: termos que identificam marca, fabricante da ECU */
+var FMARCA=[["vag","VAG",["vag","volkswagen","vw","golf","passat","audi","seat","skoda","pq35","ea189","tdi"]],
+ ["psa","PSA",["psa","peugeot","citroen","hdi","bsi"]],["bmw","BMW",["bmw","mini"]],["renault","Renault",["renault","dacia","dci","uch"]],
+ ["fiat","Fiat e Opel",["fiat","opel","multijet","alfa romeo","lancia"]],["ford","Ford",["ford","tdci"]],["mercedes","Mercedes",["mercedes"]],
+ ["jap","Japonesas",["toyota","mazda","honda","nissan","mitsubishi","subaru","suzuki"]]];
+var FFAB=[["bosch","Bosch",["bosch","edc15","edc16","edc17","med17","me7","mg1","md1"]],["continental","Siemens/Continental",["siemens","continental","sid80","simos","pcr2","vdo"]],
+ ["delphi","Delphi",["delphi","dcm3","dcm6"]],["marelli","Magneti Marelli",["marelli","mjd","iaw"]],["denso","Denso",["denso"]]];
+var RXC={};
+function rxw(a){ return RXC[a]||(RXC[a]=new RegExp("(^|[^a-z0-9])"+a.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"(?![a-z0-9])","g")); }
+function conta(txt,alt,exato){ if(!exato) return txt.split(alt).length-1; var m=txt.match(rxw(alt)); return m?m.length:0; }
+function termos(q){ var qn=" "+norm(q)+" ", out=[];
+  SIN.forEach(function(g){ g.forEach(function(a){ if(a.indexOf(" ")>0 && qn.indexOf(" "+a+" ")>=0){ out.push({t:a,alts:g}); qn=qn.replace(" "+a+" "," "); } }); });
+  qn.split(/\s+/).filter(function(t){return t.length>1;}).forEach(function(t){ var g=SIN.filter(function(gg){return gg.indexOf(t)>=0;})[0]; out.push({t:t,alts:g||[t]}); });
+  return out; }
+function contaTermo(txt,tm){ var c=0; tm.alts.forEach(function(a){ c+=conta(txt,a,a!==tm.t && a.length<=4); }); return c; }
+function temAlgum(txt,lst){ for(var i=0;i<lst.length;i++) if(conta(txt,lst[i],true)) return true; return false; }
+function ecuDe(q){ var qn=norm(q); return (ECUS||[]).filter(function(e){ return new RegExp(e.re).test(qn); }); }
+function urlProcurar(q,f){ var p=[]; for(var k in f) if(f[k]) p.push(k+"="+f[k]); return "#procurar/"+encodeURIComponent(q)+(p.length?"?"+p.join("&"):""); }
+function chips(lab,key,lst,res,q,f){ var cur=f[key]||"";
+  var h='<div class="chips"><span class="cl">'+lab+'</span>';
+  var g={}; for(var k in f) g[k]=f[k]; g[key]=""; h+='<a class="chip'+(cur?"":" on")+'" href="'+urlProcurar(q,g)+'">Todas</a>';
+  lst.forEach(function(o){ var n=res.filter(function(r){ return o.ok(r.r); }).length; if(!n && cur!==o.k) return; var g2={}; for(var k in f) g2[k]=f[k]; g2[key]=o.k;
+    h+='<a class="chip'+(cur===o.k?" on":"")+'" href="'+urlProcurar(q,g2)+'">'+esc(o.l)+' <span>'+n+'</span></a>'; });
+  return h+'</div>'; }
+function vProcurar(q,f){
+  f=f||{}; if(!INDEX) buildIndex(); if($("q") && document.activeElement!==$("q")) $("q").value=q;
+  var terms=termos(q);
   var h='<div class="wrap" style="max-width:860px"><div class="crumb"><a href="#inicio">Início</a> / Pesquisa</div><h1 style="font-size:2.3rem;margin-bottom:14px">Pesquisa: «'+esc(q)+'»</h1>';
   if(!terms.length) return h+'<p class="muted">Escreve pelo menos uma palavra com duas letras.</p></div>';
-  var res=INDEX.map(function(r){ var sc=0; for(var i=0;i<terms.length;i++){ var c=r.n.split(terms[i]).length-1; if(!c && r.nt.indexOf(terms[i])<0) return null; sc+=c+(r.nt.indexOf(terms[i])>=0?20:0); } return {r:r,sc:sc}; }).filter(Boolean).sort(function(a,b){return b.sc-a.sc;});
-  if(!res.length) return h+'<p class="muted">Sem resultados nas lições já escritas.</p></div>';
-  return h+'<p class="muted">'+res.length+' lições</p><ul class="res">'+res.slice(0,60).map(function(o){ var r=o.r, p=r.n.indexOf(terms[0]); var a=Math.max(0,p-90), sn=r.txt.substr(a,240);
-    var snH=esc(sn); terms.forEach(function(t){ var nn=norm(sn), out="", last=0, k; while((k=nn.indexOf(t,last))>=0){ out+=esc(sn.slice(last,k))+"<mark>"+esc(sn.substr(k,t.length))+"</mark>"; last=k+t.length; } if(last){ out+=esc(sn.slice(last)); snH=out; } });
+  var sin=terms.filter(function(t){return t.alts.length>1;});
+  if(sin.length) h+='<p class="muted" style="margin-top:-6px">Também procurei: '+sin.map(function(t){ return t.alts.filter(function(a){return a!==t.t;}).map(esc).join(", "); }).join(" · ")+'</p>';
+  ecuDe(q).forEach(function(e){ h+='<a class="ecucard" href="#ecu/'+e.id+'"><span class="eyebrow">Página de referência</span><strong>'+esc(e.nome)+'</strong><span>Micro, método de leitura, ferramentas, integrados, lições e casos reais desta família →</span></a>'; });
+  var res=INDEX.map(function(r){ var sc=0; for(var i=0;i<terms.length;i++){ var c=contaTermo(r.n,terms[i]), ti=contaTermo(r.nt,terms[i]); if(!c && !ti) return null; sc+=c+(ti?20:0); } return {r:r,sc:sc}; }).filter(Boolean).sort(function(a,b){return b.sc-a.sc;});
+  var lm=FMARCA.map(function(o){ return {k:o[0],l:o[1],ok:function(r){ return temAlgum(r.n,o[2]); }}; }),
+      lf=FFAB.map(function(o){ return {k:o[0],l:o[1],ok:function(r){ return temAlgum(r.n,o[2]); }}; }),
+      ln=ESTRUTURA.map(function(lv){ return {k:String(lv.n),l:"N"+lv.n,ok:function(r){ return r.x.lv.n===lv.n; }}; });
+  var todos=res, grupos=[["m",lm],["e",lf],["n",ln]];
+  function filtra(lst,excepto){ grupos.forEach(function(p){ if(p[0]!==excepto && f[p[0]]){ var o=p[1].filter(function(z){return z.k===f[p[0]];})[0]; if(o) lst=lst.filter(function(r){ return o.ok(r.r); }); } }); return lst; }
+  res=filtra(todos,null);
+  if(todos.length) h+='<div class="filtros">'+chips("Marca",'m',lm,filtra(todos,'m'),q,f)+chips("Fabricante da ECU",'e',lf,filtra(todos,'e'),q,f)+chips("Nível",'n',ln,filtra(todos,'n'),q,f)+'</div>';
+  if(!res.length) return h+'<p class="muted">Sem resultados'+(todos.length?' com estes filtros':'')+'.</p></div>';
+  var t0=terms[0];
+  return h+'<p class="muted">'+res.length+' lições</p><ul class="res">'+res.slice(0,60).map(function(o){ var r=o.r, p=-1, alt=t0.t;
+    t0.alts.forEach(function(a){ var k=r.n.indexOf(a); if(k>=0&&(p<0||k<p)){ p=k; alt=a; } });
+    var a=Math.max(0,p-90), sn=r.txt.substr(a,240), snH=esc(sn);
+    var marcar=[]; terms.forEach(function(t){ t.alts.forEach(function(x){ marcar.push(x); }); });
+    var nn=norm(sn), out="", last=0, re=new RegExp(marcar.map(function(x){return x.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");}).join("|"),"g"), mm;
+    while((mm=re.exec(nn))){ if(!mm[0].length){ re.lastIndex++; continue; } out+=esc(sn.slice(last,mm.index))+"<mark>"+esc(sn.substr(mm.index,mm[0].length))+"</mark>"; last=mm.index+mm[0].length; }
+    if(last){ out+=esc(sn.slice(last)); snH=out; }
     return '<li><a href="'+lessonUrl(r.x.id)+'">'+esc(r.x.id)+' · '+esc(r.x.t)+'</a> <span class="muted" style="font-size:.85rem">Nível '+r.x.lv.n+'</span><div class="sn">'+(a>0?"…":"")+snH+'…</div></li>'; }).join("")+'</ul></div>';
+}
+/* casos reais da base de conhecimento */
+function mmss(t){ t=+t||0; return Math.floor(t/60)+":"+("0"+(t%60)).slice(-2); }
+function rCasos(cr,ctx){
+  if(!cr||!cr.casos||!cr.casos.length) return "";
+  var h='<section class="sec casosreais"><h2 id="casos-reais">Casos reais da base</h2>'
+   +'<p class="muted">'+cr.total+' caso'+(cr.total===1?'':'s')+' '+ctx+' na base de conhecimento, tirados de vídeos de reparação (transcrição automática). Aqui estão os '+cr.casos.length+' mais completos. A escolha é automática, por tema e palavras-chave: alguns casos são de carros de outros mercados ou de sistemas vizinhos.</p>';
+  if(cr.causas&&cr.causas.length) h+='<div class="chips"><span class="cl">Causas mais frequentes</span>'+cr.causas.map(function(c){ return '<span class="chip">'+esc(c[0])+' <span>'+c[1]+'</span></span>'; }).join("")+'</div>';
+  h+=cr.casos.map(function(k){
+    var dl=[["Sistema",k.sistema],["Medições",k.medicoes],["Causa",k.causa],["Solução",k.solucao],["Como se confirmou",k.confirmado]].filter(function(x){return x[1];});
+    return '<details class="casoreal"><summary><span class="ap">'+esc(k.aparelho||"Veículo não identificado")+'</span><span class="si">'+esc(k.sintoma)+'</span>'
+      +'<span class="pill '+(k.ok?'ok':'nc')+'">'+(k.ok?'causa confirmada no vídeo':'causa não confirmada')+'</span></summary>'
+      +'<dl>'+dl.map(function(x){ return '<dt>'+x[0]+'</dt><dd>'+esc(x[1])+'</dd>'; }).join("")+'</dl>'
+      +'<p class="fonte">Fonte: '+esc(k.canal||"vídeo")+', <a href="https://www.youtube.com/watch?v='+encodeURIComponent(k.video)+'&t='+(+k.t||0)+'s" target="_blank" rel="noopener noreferrer">vídeo ao minuto '+mmss(k.t)+'</a></p></details>'; }).join("");
+  return h+'</section>';
+}
+/* páginas de referência por família de ECU */
+function vEcus(){
+  var fabs=[]; (ECUS||[]).forEach(function(e){ if(fabs.indexOf(e.fab)<0) fabs.push(e.fab); });
+  return '<div class="wrap" style="max-width:1000px"><div class="crumb"><a href="#inicio">Início</a> / ECUs</div><h1 style="font-size:2.6rem;margin-bottom:10px">Referência por família de ECU</h1>'
+   +'<p class="lede">Uma página por família, para ter à mão com a ECU na bancada: micro, método de leitura e ferramentas (da matriz do <a href="#l/6.10.2">6.10.2</a>), integrados referidos no <a href="#l/6.10.1">6.10.1</a>, as lições que falam dela e casos reais da base. A pesquisa também abre estas páginas: escreve, por exemplo, «EDC17C46» ou «SID807».</p>'
+   +fabs.map(function(fb){ return '<div class="sec"><h2>'+esc(fb)+'</h2><div class="grid">'+ECUS.filter(function(e){return e.fab===fb;}).map(function(e){
+      return '<a class="card" href="#ecu/'+e.id+'"><span class="eyebrow">'+esc(e.tipo)+'</span><h2>'+esc(e.nome)+'</h2><p>'+e.nlicoes+' lições'+(e.casos?' · '+e.casos.total+' caso'+(e.casos.total===1?'':'s')+' reais':'')+'</p></a>'; }).join("")+'</div></div>'; }).join("")+'</div>';
+}
+function tabela(rows){ if(!rows.length) return ""; var cab=rows[0].cab;
+  return '<div class="prose"><div class="tw"><table><thead><tr>'+cab.map(function(c){return '<th>'+inline(c)+'</th>';}).join("")+'</tr></thead><tbody>'+rows.map(function(r){ return '<tr>'+r.cel.map(function(c){return '<td>'+inline(c)+'</td>';}).join("")+'</tr>'; }).join("")+'</tbody></table></div></div>'; }
+function vEcu(id){
+  var e=(ECUS||[]).filter(function(x){return x.id===id;})[0]; if(!e) return vEcus();
+  var rx=new RegExp(e.re,"g");
+  var h='<div class="wrap" style="max-width:1000px"><div class="crumb"><a href="#inicio">Início</a> / <a href="#ecus">ECUs</a> / '+esc(e.nome)+'</div>'
+   +'<span class="eyebrow">'+esc(e.fab)+' · '+esc(e.tipo)+'</span><h1 style="font-size:2.6rem;margin:6px 0 10px">'+esc(e.nome)+'</h1>'
+   +'<p class="lede">Página montada a partir do resto do manual: não traz informação nova, junta o que está espalhado. Confirma sempre a variante pela etiqueta e pela placa.</p>';
+  h+='<div class="sec"><h2>Micro, leitura e ferramentas</h2>'+e.linhas.map(function(l){ return '<div class="card ecudl"><dl>'+l.cab.map(function(c,i){ return '<dt>'+inline(c)+'</dt><dd>'+inline(l.cel[i]||"")+'</dd>'; }).join("")+'</dl></div>'; }).join("")
+   +'<p class="muted">Da matriz do <a href="#l/6.10.2">6.10.2 Ferramentas e métodos por família de ECU</a>, com os riscos de cada método.</p></div>';
+  if(e.ics.length) h+='<div class="sec"><h2>Integrados referidos</h2>'+tabela(e.ics)+'<p class="muted">Linhas do <a href="#l/6.10.1">6.10.1</a> que mencionam esta família.</p></div>';
+  if(e.licoes.length) h+='<div class="sec"><h2>Onde aparece no manual</h2><ul class="res">'+e.licoes.map(function(l){ var x=BYID[l.id]; if(!x) return "";
+      var sn=esc(l.sn);
+      var nn=norm(l.sn), out="", last=0, mm; rx.lastIndex=0; while((mm=rx.exec(nn))){ if(!mm[0].length){ rx.lastIndex++; continue; } out+=esc(l.sn.slice(last,mm.index))+"<mark>"+esc(l.sn.substr(mm.index,mm[0].length))+"</mark>"; last=mm.index+mm[0].length; } if(last){ out+=esc(l.sn.slice(last)); sn=out; }
+      return '<li><a href="'+lessonUrl(l.id)+'">'+esc(l.id)+' · '+esc(x.t)+'</a> <span class="muted" style="font-size:.85rem">'+l.n+' menç'+(l.n===1?'ão':'ões')+'</span><div class="sn">'+sn+'</div></li>'; }).join("")+'</ul>'
+      +(e.nlicoes>e.licoes.length?'<p class="muted">Mais '+(e.nlicoes-e.licoes.length)+' lições: <a href="'+urlProcurar(e.nome.split(" ").slice(-1)[0],{})+'">pesquisar</a>.</p>':'')+'</div>';
+  h+=rCasos(e.casos,"que referem esta família");
+  return h+'</div>';
 }
 function vLicao(id){
   var x=BYID[id], c=C[id]; if(!x||!c) return vInicio();
   var r=md(c.md), prev=nextOf(id,-1), next=nextOf(id,1), lida=!!S.lidas[id];
-  var toc=r.heads.filter(function(hh){return hh.l===2;});
+  var toc=r.heads.filter(function(hh){return hh.l===2;}); if(c.casos&&c.casos.casos&&c.casos.casos.length) toc=toc.concat([{id:"casos-reais",t:"Casos reais da base"}]);
   return '<div class="wrap"><div class="lesson"><article>'
    +'<div class="crumb"><a href="#n'+x.lv.n+'">Nível '+x.lv.n+' · '+esc(x.lv.t)+'</a> / '+esc(x.m.id)+' '+esc(x.m.t)+'</div>'
    +'<h1>'+esc(c.titulo||x.t)+'</h1>'+(c.resumo?'<p class="lede">'+inline(c.resumo)+'</p>':'')
    +'<div class="meta"><span class="pill">Lição '+esc(id)+'</span>'+(c.leitura?'<span>'+esc(c.leitura)+' de leitura</span>':'')+'<button type="button" class="readbtn'+(lida?" on":"")+'" data-lida="'+esc(id)+'">'+(lida?"✓ Lida":"Marcar como lida")+'</button></div>'
-   +'<div class="prose">'+r.html+'</div>'
+   +'<div class="prose">'+r.html+'</div>'+rCasos(c.casos,"desta área")
    +'<div class="pager">'+(prev?'<a href="'+lessonUrl(prev.id)+'"><span class="d">Anterior</span>'+esc(prev.id)+' '+esc(prev.t)+'</a>':'')
    +(next?'<a class="nx" href="'+lessonUrl(next.id)+'" data-next="'+esc(id)+'"><span class="d">Seguinte'+(lida?'':' · marca esta como lida')+'</span>'+esc(next.id)+' '+esc(next.t)+'</a>':'')+'</div>'
    +'</article><nav class="ltoc" aria-label="Secções da lição">'+(toc.length?'<div class="lab">Nesta lição</div>'+toc.map(function(hh){ return '<a href="#l/'+id+'/'+hh.id+'" data-sec="'+hh.id+'">'+inline(hh.t)+'</a>'; }).join(""):'')+'</nav></div></div>';
@@ -234,18 +330,21 @@ function vLicao(id){
 
 var lastKey=null;
 function render(){
-  var v=view(), key=v.name+":"+(v.id||v.n||v.q||""), h;
+  var v=view(), key=v.name+":"+(v.id||v.n||v.q||"")+(v.f?JSON.stringify(v.f):""), h;
   if(v.name==="licao" && BYID[v.id] && hasL(v.id) && !nivelPronto(lvOf(v.id))){ $("main").innerHTML='<div class="wrap"><p class="muted">A carregar…</p></div>'; lastKey=null; carregarNivel(lvOf(v.id),render); renderSide(); return; }
   if(v.name==="procurar" && META && ESTRUTURA.some(function(l){return !nivelPronto(l.n);})){ $("main").innerHTML='<div class="wrap"><p class="muted">A preparar a pesquisa em todas as lições…</p></div>'; lastKey=null; carregarTodos(render); renderSide(); return; }
   if(v.name==="licao") h=vLicao(v.id);
   else if(v.name==="nivel") h=vNivel(v.n);
   else if(v.name==="material") h=vMaterial();
-  else if(v.name==="procurar") h=vProcurar(v.q);
+  else if(v.name==="procurar") h=vProcurar(v.q,v.f);
+  else if(v.name==="ecus") h=vEcus();
+  else if(v.name==="ecu") h=vEcu(v.id);
   else h=vInicio();
   var sameLesson = v.name==="licao" && key===lastKey;
   if(!sameLesson){ $("main").innerHTML=h; if(!v.sec) window.scrollTo(0,0); }
   lastKey=key;
   if(v.name==="licao" && BYID[v.id] && C[v.id]){ setUltimo(v.id); document.title=v.id+" "+BYID[v.id].t+" · Eletrónica automóvel"; }
+  else if(v.name==="ecu"){ var ee=(ECUS||[]).filter(function(x){return x.id===v.id;})[0]; document.title=(ee?ee.nome+" · ":"")+"Eletrónica automóvel"; }
   else document.title="Manual de eletrónica automóvel";
   if(v.sec){ var el=document.getElementById(v.sec); if(el) el.scrollIntoView(); }
   renderSide(); document.body.classList.remove("menu"); spy();

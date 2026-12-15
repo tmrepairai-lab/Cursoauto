@@ -47,6 +47,68 @@ def conteudo():
         out[lid] = {"titulo": meta.get("titulo", ""), "resumo": meta.get("resumo", ""), "leitura": meta.get("leitura", ""), "md": body.strip()}
     return dict(sorted(out.items(), key=lambda kv: lesson_key(kv[0])))
 
+import unicodedata
+
+def norm1(s):
+    """Minúsculas sem acentos, com o mesmo comprimento do texto original (para recortar excertos)."""
+    return "".join((unicodedata.normalize("NFD", c)[0] if c else c).lower() for c in s)
+
+def casos_reais():
+    p = os.path.join(ROOT, "casos-reais.json")
+    return json.loads(read(p)) if os.path.exists(p) else {"licoes": {}, "ecus": {}}
+
+def com_casos(cont, cr):
+    """Junta a cada lição do N6 os casos reais escolhidos por casos_reais.py."""
+    for lid, v in cr.get("licoes", {}).items():
+        if lid in cont: cont[lid]["casos"] = v
+    return cont
+
+def texto_simples(md):
+    t = re.sub(r"```.*?```", " ", md, flags=re.S)
+    t = re.sub(r"!\[([^\]]*)\]\([^)]*\)", r" \1 ", t)
+    t = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", t)
+    t = re.sub(r"\[!\w+\]", " ", t)
+    t = re.sub(r"[#>*`|]", " ", t)
+    return re.sub(r"\s+", " ", t)
+
+def linhas_tabela(md):
+    """Devolve (cabeçalho, células) de todas as linhas de tabela de um texto Markdown."""
+    out, head, prev = [], None, None
+    for ln in md.split("\n"):
+        ln = ln.strip()
+        if not ln.startswith("|"): prev = None; head = None if not ln else head; continue
+        cells = [c.strip() for c in ln.strip("|").split("|")]
+        if all(re.fullmatch(r":?-{2,}:?", c) for c in cells):
+            head = prev; continue
+        if head: out.append((head, cells))
+        prev = cells
+    return out
+
+def paginas_ecu(cont, cr):
+    """Uma página por família de ECU: linhas da matriz do 6.10.2, integrados do 6.10.1, lições e casos reais."""
+    p = os.path.join(ROOT, "ecus.json")
+    if not os.path.exists(p): return []
+    fams = json.loads(read(p))["familias"]
+    matriz = linhas_tabela(cont.get("6.10.2", {}).get("md", ""))
+    ics = linhas_tabela(cont.get("6.10.1", {}).get("md", ""))
+    textos = {lid: texto_simples(v["md"]) for lid, v in cont.items()}
+    out = []
+    for f in fams:
+        rx = re.compile(f["re"])
+        linhas = [{"cab": h, "cel": c} for h, c in matriz if any(c[0].startswith(l) for l in f["linhas"])]
+        ic = [{"cab": h, "cel": c} for h, c in ics if rx.search(norm1(" ".join(c)))]
+        lic = []
+        for lid, t in textos.items():
+            n = norm1(t); ms = list(rx.finditer(n))
+            if not ms: continue
+            a = max(0, ms[0].start() - 110)
+            lic.append({"id": lid, "n": len(ms), "sn": ("…" if a else "") + t[a:a + 260].strip() + "…"})
+        lic.sort(key=lambda x: -x["n"])
+        out.append({"id": f["id"], "nome": f["nome"], "fab": f["fab"], "tipo": f["tipo"], "linhas": linhas, "ics": ic,
+                    "licoes": lic[:15], "nlicoes": len(lic), "casos": cr.get("ecus", {}).get(f["id"]),
+                    "re": f["re"]})
+    return out
+
 def diagramas():
     out = {}
     for p in sorted(glob.glob(os.path.join(ROOT, "diagramas", "*.svg"))):
@@ -136,9 +198,9 @@ def js(obj):
 def clean_imgs(imgs):
     return {k: {a: b for a, b in v.items() if a != "ficheiro"} for k, v in imgs.items()}
 
-def base_data(imgs, fts):
+def base_data(imgs, fts, ecus):
     mat, form = material()
-    return "\n".join(["var IMAGENS=" + js(clean_imgs(imgs)) + ";", "var FOTOS=" + js(fts) + ";",
+    return "\n".join(["var IMAGENS=" + js(clean_imgs(imgs)) + ";", "var FOTOS=" + js(fts) + ";", "var ECUS=" + js(ecus) + ";",
                       "var MATERIAL=" + js(mat) + ";", "var FORMACAO=" + js(form) + ";"])
 
 def split_data(cont, diag):
@@ -175,7 +237,7 @@ HEAD = """<!DOCTYPE html>
 <header class="top">
   <button type="button" class="iconbtn" id="menu-btn" aria-label="Abrir o índice">☰ Índice</button>
   <a class="brand" href="#inicio">Eletrónica automóvel</a>
-  <nav class="topnav"><a href="#inicio" data-top="inicio">Início</a><a href="#material" data-top="material">Material</a></nav>
+  <nav class="topnav"><a href="#inicio" data-top="inicio">Início</a><a href="#ecus" data-top="ecus">ECUs</a><a href="#material" data-top="material">Material</a></nav>
   <span class="grow"></span>
   <span id="status" role="status"></span>
   <button type="button" class="iconbtn" id="theme-btn" aria-label="Mudar entre tema claro e escuro">◐</button>
@@ -197,7 +259,9 @@ def build_split(dest, img_prefix, foto_prefix, font_prefix, copy_assets):
     css = read(os.path.join(ROOT, "src", "manual.css"))
     est = read(os.path.join(ROOT, "estrutura.js"))
     app = read(os.path.join(ROOT, "src", "manual.js"))
-    cont, diag = conteudo(), diagramas()
+    cr = casos_reais()
+    cont, diag = com_casos(conteudo(), cr), diagramas()
+    ecus = paginas_ecu(cont, cr)
     imgs, fts = imagens("local", img_prefix), fotos(foto_prefix)
     licoes, files = split_data(cont, diag)
     for sub in ("css", "js"):
@@ -207,7 +271,7 @@ def build_split(dest, img_prefix, foto_prefix, font_prefix, copy_assets):
     fcss = fontes_css(font_prefix)
     if fcss: write(os.path.join(dest, "css", "fontes.css"), fcss)
     write(os.path.join(dest, "js", "estrutura.js"), est)
-    write(os.path.join(dest, "js", "dados.js"), licoes + "\n" + base_data(imgs, fts))
+    write(os.path.join(dest, "js", "dados.js"), licoes + "\n" + base_data(imgs, fts, ecus))
     for name, s in files.items(): write(os.path.join(dest, "js", name), s)
     write(os.path.join(dest, "js", "manual.js"), app)
     if copy_assets:
@@ -246,7 +310,8 @@ def main():
         css = read(os.path.join(ROOT, "src", "manual.css"))
         est = read(os.path.join(ROOT, "estrutura.js"))
         app = read(os.path.join(ROOT, "src", "manual.js"))
-        data = "var CONTEUDO=" + js(conteudo()) + ";\nvar DIAGRAMAS=" + js(diagramas()) + ";\n" + base_data(imagens("remote"), {})
+        cr = casos_reais(); cont = com_casos(conteudo(), cr)
+        data = "var CONTEUDO=" + js(cont) + ";\nvar DIAGRAMAS=" + js(diagramas()) + ";\n" + base_data(imagens("remote"), {}, paginas_ecu(cont, cr))
         html = HEAD.replace("%FONTS%", GOOGLE_FONTS).replace("%CSS%", "<style>" + css + "</style>").replace("%JS%",
             "<script>" + est.replace("</", "<\\/") + "</script>\n<script>" + data + "</script>\n<script>" + app.replace("</", "<\\/") + "</script>")
         write(os.path.abspath(outp), html)
