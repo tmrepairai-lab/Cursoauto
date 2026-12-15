@@ -48,7 +48,10 @@ function lvCount(lv){ var t=0,h=0,r=0; lv.modulos.forEach(function(m){ m.licoes.
 /* ---------- armazenamento ---------- */
 function initStore(){
   var p=null;
-  try{ if(window.claude && typeof window.claude.use==="function") p=window.claude.use("db"); }catch(e){ p=null; }
+  /* Uma app que encaixe o manual (ex.: Repair Lab em /manual) pode dar a sua própria base com window.MANUAL_DB(),
+     com a mesma interface (collection().onSnapshot, doc().onSnapshot, doc().set). Senão, a do artefacto; senão, o browser. */
+  try{ if(typeof window.MANUAL_DB==="function") p=window.MANUAL_DB(); }catch(e){ p=null; }
+  try{ if(!p && window.claude && typeof window.claude.use==="function") p=window.claude.use("db"); }catch(e){ p=null; }
   if(!p){ startLocal(); return; }
   p.then(function(db){
     if(!db){ startLocal(); return; }
@@ -61,10 +64,12 @@ function initStore(){
       S.have={}; q.docs.forEach(function(d){ var x=d.data()||{}, lv=d.id.replace(/^n/,""); for(var k in x){ if(x[k]===true) S.have[lv+":"+k]=true; } });
       S.loaded.material=true; ready(); if(view().name==="material") render();
     }, function(){});
-    db.doc("state/leitura").onSnapshot(function(s){ var x=s.exists?(s.data()||{}):{}; S.ultimo=x.ultimo||null; S.loaded.meta=true; ready(); if(view().name==="inicio") render(); }, function(){});
+    db.doc("state/leitura").onSnapshot(function(s){ var x=s.exists?(s.data()||{}):{}; S.ultimo=x.ultimo||null; S.loaded.meta=true; ready();
+      /* Aberto por link direto a uma lição: o estado guardado chega depois e não pode repor a lição anterior. */
+      var v=view(); if(v.name==="licao" && BYID[v.id] && C[v.id]) setUltimo(v.id); else if(v.name==="inicio") render(); }, function(){});
   }, function(){ startLocal(); });
 }
-function ready(){ if(S.loaded.lidas && S.loaded.material && S.loaded.meta) setStatus("Progresso guardado na tua conta"); }
+function ready(){ if(S.loaded.lidas && S.loaded.material && S.loaded.meta) setStatus(window.MANUAL_DB_NOME||"Progresso guardado na tua conta"); }
 function startLocal(){ S.mode="local"; var d=lsGet()||{}; S.lidas=d.lidas||{}; S.have=d.have||{}; S.ultimo=d.ultimo||null; setStatus("Progresso guardado neste browser"); refresh(); }
 function save(col,id,data){
   if(S.mode==="local"){ lsSet(); return; }
